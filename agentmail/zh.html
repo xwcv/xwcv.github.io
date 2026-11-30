@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentMail · 本地优先的桌面邮箱</title><meta name="description" content="离线阅读邮件，让本地助手准备回复，在桌面端逐封审核后发送。">
+<link rel="canonical" href="https://xwcv.github.io/agentmail/zh.html"><link rel="alternate" hreflang="en" href="https://xwcv.github.io/agentmail/"><link rel="alternate" hreflang="zh-CN" href="https://xwcv.github.io/agentmail/zh.html"><link rel="alternate" hreflang="x-default" href="https://xwcv.github.io/agentmail/">
+<meta property="og:title" content="AgentMail · 本地优先的桌面邮箱"><meta property="og:description" content="离线阅读邮件，让本地助手准备回复，在桌面端逐封审核后发送。"><meta property="og:image" content="https://xwcv.github.io/agentmail/reader.png"><link rel="icon" href="icon.png"><link rel="stylesheet" href="release.css"></head>
+<body><a class="skip" href="#main">跳到正文</a><div class="top"><header class="wrap"><a class="brand" href="#main"><img src="icon.png" alt="">AgentMail</a><nav aria-label="主导航"><a href="#guide">助手指南</a><a class="repo-nav" href="https://github.com/xinggangw/AgentMail">GitHub ↗</a><a class="lang" lang="en" hreflang="en" href="index.html">English</a></nav></header></div>
+<main id="main" class="container"><section class="hero wrap"><div><span class="edition">桌面邮件客户端 / v0.3.5</span>
+<h1>你的邮件，<br><em>存在本机。</em></h1>
+<p class="intro">把邮件同步到电脑，断网也能阅读和搜索。让本地助手找出指定邮件、准备回复，再回到 AgentMail 审核草稿。</p>
+<div class="actions"><a class="btn primary" download href="AgentMail_0.3.5_aarch64.dmg">↓ 下载 macOS 版</a><a class="btn" download href="AgentMail_0.3.5_x64-setup.exe">↓ 下载 Windows 版</a></div><div class="meta"><a href="#install">兼容性与签名</a><a href="SHA256SUMS.txt">SHA-256</a></div></div>
+<figure><div class="preview"><a href="reader.png" aria-label="查看阅读界面大图"><img src="reader.png" width="2560" height="1600" alt="AgentMail 阅读界面，左侧为文件夹，中间为邮件列表，右侧为示例邮件正文。"></a></div><figcaption class="caption"><span>邮件阅读视图</span><span>模拟邮箱</span></figcaption></figure></section>
+<section class="guide" id="guide"><div class="wrap grid"><div><span class="tag">本地助手指南</span><h2>让助手帮你<br>处理邮件</h2><p>先在桌面端同步邮箱，并确保能运行命令行的助手可以调用 agentmail。接着可以给助手这样一项任务。</p>
+<blockquote class="prompt">“找到项目评审邮件，告诉我材料什么时候截止，再拟一封回复给我审核。”</blockquote>
+<p>助手搜索本地缓存，读取匹配的邮件，然后提交草稿。在桌面端打开「待审批」，核对收件人、正文和附件，再决定是否批准发送。</p>
+<details><summary>配置命令行工具</summary><p>安装 Rust 后，在源码仓库根目录执行下面的命令，再把生成的 src-tauri/target/release 目录加入助手可用的 PATH。</p><pre>cargo build --locked --release --manifest-path src-tauri/Cargo.toml -p agentmail-cli</pre></details></div>
+<div class="terminal"><div class="terminal-head"><b>agentmail CLI</b><span>命令示例</span></div><ol>
+<li><span>搜索已同步的收件箱</span><pre>agentmail search "评审材料" --folder inbox --limit 5 --json</pre></li>
+<li><span>阅读匹配的邮件 · 示例 UID 为 41</span><pre>agentmail read 41 --folder inbox</pre></li>
+<li><span>提交回复，等待审批</span><pre>agentmail draft --folder inbox --reply-to 41 --to lin@example.invalid --subject "Re: 项目评审" --body "我可以在周四前提交材料。"</pre></li></ol></div></div></section>
+<div class="wrap info"><section id="install"><h2>安装说明</h2><p>macOS 安装包适用于 Apple Silicon，采用临时签名，尚未通过 Apple 公证。Windows x64 安装包尚未签名。打开时系统可能提示无法验证开发者。</p><p>连接支持 IMAP/SMTP 的邮箱后，每个文件夹初次最多同步最近 200 封邮件，之后可以继续同步历史邮件。</p></section>
+<section><h2>本机数据与隐私</h2><p>邮件以可读文件缓存在本机，同一系统账户下的程序可以访问。如果助手使用云端模型，交给它的邮件内容可能离开设备。需要完全离线处理时，请使用本地模型并关闭助手的网络访问。</p><p>保存的密码由系统凭据库管理。邮件中的远程图片默认拦截。</p></section></div></main>
+<footer class="wrap"><span class="license">AgentMail · MIT</span><a href="https://github.com/xinggangw/AgentMail">GitHub 仓库 ↗</a><a href="AgentMail-0.3.5-clean-source.zip" download>下载源码包</a><a href="https://github.com/xinggangw/AgentMail/blob/main/docs/agent-interface.md">CLI 接口文档</a></footer>
+</body></html>

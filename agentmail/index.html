@@ -1,22 +1,24 @@
 <!doctype html>
-<html lang="zh-CN">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AgentMail · 本地优先的桌面邮件客户端</title>
-<meta name="description" content="下载 AgentMail，离线阅读、搜索邮件，用本地脚本或 AI 助手准备草稿，并在桌面端确认发送。">
-<link rel="canonical" href="https://xwcv.github.io/agentmail/">
-<link rel="icon" href="icon.png">
-<style>
-*{box-sizing:border-box}body{margin:0;color:#182235;background:#f6f8fa;font:16px/1.65 system-ui,sans-serif}main,footer{width:min(1060px,90%);margin:auto}header{display:flex;align-items:center;gap:12px;padding:32px 0;border-bottom:1px solid #cfd7dd}header img{border-radius:12px}header span{margin-left:auto;color:#526071}section{padding:clamp(32px,5vw,64px) 0 24px}h1{font-size:clamp(46px,8vw,84px);letter-spacing:-.06em;margin:0;line-height:1.12}h2{font-size:22px;margin:0 0 8px}p{max-width:66ch;margin:12px 0}nav{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 12px}a{color:#144f83;text-underline-offset:3px}a:focus-visible{outline:3px solid #b45000;outline-offset:3px}nav a{background:#174e75;color:white;text-decoration:none;border-radius:8px;padding:11px 18px;font-weight:600}nav a:hover{background:#0d3958}.note,figcaption{font-size:14px;color:#4c5b67}figure{margin:16px 0 0}figure img{display:block;width:100%;height:auto;border:1px solid #bdc8d0;border-radius:12px}figcaption{margin-top:8px}.details{display:grid;grid-template-columns:1fr 1fr;gap:42px;padding-bottom:44px}footer{border-top:1px solid #cfd7dd;padding:20px 0 32px}@media(max-width:620px){.details{grid-template-columns:1fr;gap:18px}nav a{flex:auto;text-align:center}}
-</style>
-<main class="container">
-<header><img src="icon.png" width="42" height="42" alt=""><strong>AgentMail</strong><span>版本 0.3.5</span></header>
-<section><h1>AgentMail</h1><h2>把邮件留在自己的电脑上</h2>
-<p>通过 IMAP 同步邮箱，断网也能阅读、搜索和写草稿。脚本和 AI 助手可以读取本地邮件、准备回复，由你在桌面端审核后发送。</p>
-<nav aria-label="下载安装包"><a href="AgentMail_0.3.5_aarch64.dmg" download>下载 macOS 版 · Apple Silicon</a><a href="AgentMail_0.3.5_x64-setup.exe" download>下载 Windows 版 · x64</a></nav>
-<p class="note">当前提供候选安装包。macOS 版使用临时签名，尚未通过 Apple 公证；Windows 版尚未签名。系统可能提示无法验证开发者。<a href="SHA256SUMS.txt">查看 SHA-256 校验值</a></p></section>
-<figure><img src="reader.png" alt="AgentMail 中文阅读界面，左侧为文件夹，中间为邮件列表，右侧显示所选邮件。"><figcaption>桌面端阅读视图，图中邮件均为模拟数据。</figcaption></figure>
-<section class="details"><div><h2>连接你的邮箱</h2><p>首次登录时选择服务商，或手动填写 IMAP 和 SMTP 配置。初次同步每个文件夹最近的最多 200 封邮件，需要时可继续同步历史邮件。</p></div>
-<div><h2>本地数据与隐私</h2><p>选择记住密码时，凭据存入系统凭据库。邮件正文和附件缓存在本机，同一系统账户下运行的程序可以读取。HTML 邮件中的外部图片默认被拦截。</p></div></section>
-</main><footer><a href="https://github.com/xinggangw/AgentMail">GitHub 源码仓库</a> · <a href="AgentMail-0.3.5-clean-source.zip" download>下载源码（MIT）</a></footer>
-</html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgentMail — Local-first desktop email</title><meta name="description" content="Read your mail offline, let a local agent prepare replies, and review every draft before it goes out.">
+<link rel="canonical" href="https://xwcv.github.io/agentmail/"><link rel="alternate" hreflang="en" href="https://xwcv.github.io/agentmail/"><link rel="alternate" hreflang="zh-CN" href="https://xwcv.github.io/agentmail/zh.html"><link rel="alternate" hreflang="x-default" href="https://xwcv.github.io/agentmail/">
+<meta property="og:title" content="AgentMail — Local-first desktop email"><meta property="og:description" content="Read your mail offline, let a local agent prepare replies, and review every draft before it goes out."><meta property="og:image" content="https://xwcv.github.io/agentmail/reader-en.png"><link rel="icon" href="icon.png"><link rel="stylesheet" href="release.css"></head>
+<body><a class="skip" href="#main">Skip to content</a><div class="top"><header class="wrap"><a class="brand" href="#main"><img src="icon.png" alt="">AgentMail</a><nav aria-label="Main navigation"><a href="#guide">Agent guide</a><a class="repo-nav" href="https://github.com/xinggangw/AgentMail">GitHub ↗</a><a class="lang" lang="zh-CN" hreflang="zh-CN" href="zh.html">中文</a></nav></header></div>
+<main id="main" class="container"><section class="hero wrap"><div><span class="edition">Desktop mail client / v0.3.5</span>
+<h1>Your mail.<br><em>Stored locally.</em></h1>
+<p class="intro">Keep a searchable copy of your mail on your computer. Ask your agent to find a message or write a reply, then review the draft in AgentMail.</p>
+<div class="actions"><a class="btn primary" download href="AgentMail_0.3.5_aarch64.dmg">↓ macOS download</a><a class="btn" download href="AgentMail_0.3.5_x64-setup.exe">↓ Windows download</a></div><div class="meta"><a href="#install">Compatibility & signing</a><a href="SHA256SUMS.txt">SHA-256</a></div></div>
+<figure><div class="preview"><a href="reader-en.png" aria-label="Open full-size reader screenshot"><img src="reader-en.png" width="2560" height="1600" alt="The AgentMail reader with folders, a message list, and an open example email."></a></div><figcaption class="caption"><span>Reader view</span><span>Sample mailbox</span></figcaption></figure></section>
+<section class="guide" id="guide"><div class="wrap grid"><div><span class="tag">Local agent guide</span><h2>Put your agent<br> on mail duty.</h2><p>Sync your account in the desktop app first. Give a terminal-capable agent access to the AgentMail CLI, then give it a task like this one.</p>
+<blockquote class="prompt">“Find the project review email, tell me when the materials are due, and draft a reply for me to check.”</blockquote>
+<p>The agent searches the local cache and reads the matching message. In the desktop approval queue, check the recipient, text and attachments before approving delivery.</p>
+<details><summary>Set up the CLI</summary><p>With Rust installed, run this in the source repository. Add the resulting src-tauri/target/release directory to the PATH available to your agent.</p><pre>cargo build --locked --release --manifest-path src-tauri/Cargo.toml -p agentmail-cli</pre></details></div>
+<div class="terminal"><div class="terminal-head"><b>agentmail CLI</b><span>Worked example</span></div><ol>
+<li><span>Search the synced inbox</span><pre>agentmail search "review" --folder inbox --limit 5 --json</pre></li>
+<li><span>Read the match · example UID 41</span><pre>agentmail read 41 --folder inbox</pre></li>
+<li><span>Queue a reply for approval</span><pre>agentmail draft --folder inbox --reply-to 41 --to lin@example.invalid --subject "Re: Project review" --body "I can send the materials by Thursday."</pre></li></ol></div></div></section>
+<div class="wrap info"><section id="install"><h2>Installation notes</h2><p>The macOS download is for Apple Silicon. It uses an ad hoc signature and has not been notarized by Apple. The Windows x64 installer is unsigned. Your system may show a publisher warning.</p><p>Connect an IMAP/SMTP account to sync the latest 200 messages per folder. You can load older mail later.</p></section>
+<section><h2>Privacy on your machine</h2><p>Mail is cached as readable files. Other programs running under your OS account can access them. If your agent uses a hosted model, mail you give it may leave your device. For local-only processing, use a local model with network access disabled.</p><p>Saved passwords use the system credential store. Remote images in mail are blocked by default.</p></section></div></main>
+<footer class="wrap"><span class="license">AgentMail · MIT</span><a href="https://github.com/xinggangw/AgentMail">Source on GitHub ↗</a><a href="AgentMail-0.3.5-clean-source.zip" download>Source archive</a><a href="https://github.com/xinggangw/AgentMail/blob/main/docs/agent-interface.md">CLI reference (中文)</a></footer>
+</body></html>

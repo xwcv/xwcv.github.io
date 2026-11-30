@@ -1,0 +1,3 @@
+c99a668bbba7974eaee1b8c23f168c24f8753452abdf5ee00127f55d49af5b98  AgentMail-0.3.5-clean-source.zip
+e5cc66d7f2f645e93cedede99318a31710f97bf331b805fbb8c1d3512a257aad  AgentMail_0.3.5_aarch64.dmg
+cfc28d9787b23930a362d353d043c6d5aa3970cca0a560e21e9827a5153b964b  AgentMail_0.3.5_x64-setup.exe

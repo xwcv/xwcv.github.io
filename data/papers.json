@@ -1,5 +1,34 @@
 [
   {
+    "id": "vgt-visual-generation-tuning",
+    "section": "major",
+    "year_group": "2027",
+    "li_html": "<li><p>\n    Jiahao Guo#, Sinan Du#, Jingfeng Yao, Wenyu Liu, Bo Li, Haoxiang Cao, Kun Gai, Changqian Yu, Xinggang Wang*. <strong>VGT: Unlocking Generative Potential in Vision-Language Models</strong>. AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>) 2027. <a href=\"https://arxiv.org/abs/2511.23469\">arxiv</a>, <a href=\"https://github.com/hustvl/VGT\">code</a>, <a href=\"bib/guo2025vgt.txt\">bib</a>.</p></li>",
+    "topics": [
+      "generative-model",
+      "multimodal-llm"
+    ]
+  },
+  {
+    "id": "faster-wam-efficient-inference-time-future-conditioning-for-robu",
+    "section": "major",
+    "year_group": "2027",
+    "li_html": "<li><p>\n    Weiheng Zhao, Haoyi Jiang, Xin Shi, Liu Liu, Zhizhong Su, Wei Sui, Fan Huang, Xinggang Wang. <strong>Faster-WAM: Efficient Inference-Time Future Conditioning for Robust World Action Models</strong>. AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>) 2027. <a href=\"https://arxiv.org/abs/2608.04404\">arxiv</a>, <a href=\"https://github.com/hustvl/FasterWAM\">code</a>, <a href=\"bib/zhao2026faster.txt\">bib</a>.</p></li>",
+    "topics": [
+      "world-model",
+      "embodied-ai"
+    ]
+  },
+  {
+    "id": "bridge3d-enabling-vision-language-action-models-to-see-and-act-i",
+    "section": "major",
+    "year_group": "2027",
+    "li_html": "<li><p>\n    Haoxuan Li, Sixu Yan, Lianghui Zhu, Xuanlai Tang, Shikang Wang, Xinggang Wang. <strong>Bridge3D: Enabling Vision-Language-Action Models to See and Act in 3D</strong>. AAAI Conference on Artificial Intelligence (<strong>AAAI</strong>) 2027. <a href=\"https://arxiv.org/abs/2609.24525\">arxiv</a>, <a href=\"https://github.com/hustvl/Bridge3D\">code</a>, <a href=\"https://hustvl.github.io/Bridge3D/\">project page</a>, <a href=\"bib/li2026bridge3d.txt\">bib</a>.</p></li>",
+    "topics": [
+      "embodied-ai"
+    ]
+  },
+  {
     "id": "infinitevl-synergizing-linear-and-sparse-attention-for-highly-ef",
     "section": "major",
     "year_group": "2026",
@@ -2076,15 +2105,6 @@
     ]
   },
   {
-    "id": "bridge3d-enabling-vision-language-action-models-to-see-and-act-i",
-    "section": "tech",
-    "year_group": "",
-    "li_html": "<li><p>\n  Haoxuan Li, Sixu Yan, Lianghui Zhu, Xuanlai Tang, Shikang Wang, Xinggang Wang. <strong>Bridge3D: Enabling Vision-Language-Action Models to See and Act in 3D</strong>. arXiv preprint <a href=\"https://arxiv.org/abs/2609.24525\">arXiv:2609.24525</a> (2026). <a href=\"https://github.com/hustvl/Bridge3D\">code</a>, <a href=\"https://hustvl.github.io/Bridge3D/\">project page</a>, <a href=\"bib/li2026bridge3d.txt\">bib</a>.</p></li>",
-    "topics": [
-      "embodied-ai"
-    ]
-  },
-  {
     "id": "adarobovlg-adaptive-vision-language-grasping-via-composable-foun",
     "section": "tech",
     "year_group": "",
@@ -2098,16 +2118,6 @@
     "section": "tech",
     "year_group": "",
     "li_html": "<li><p>\n  Shanglin Yuan#, Weiheng Zhao#, Xin Shi, Haoyi Jiang, Xianda Guo, Liu Liu, Wenyu Liu, Wei Sui, Xinggang Wang*. <strong>DreamWAM: Beyond RGB Future Prediction for World Action Models</strong>. arXiv preprint <a href=\"https://arxiv.org/abs/2608.04996\">arXiv:2608.04996</a> (2026). <a href=\"https://github.com/hustvl/DreamWAM\">code</a>, <a href=\"https://hustvl.github.io/DreamWAM/\">project page</a>, <a href=\"bib/yuan2026dreamwam.txt\">bib</a>.</p></li>",
-    "topics": [
-      "world-model",
-      "embodied-ai"
-    ]
-  },
-  {
-    "id": "faster-wam-efficient-inference-time-future-conditioning-for-robu",
-    "section": "tech",
-    "year_group": "",
-    "li_html": "<li><p>\n  Weiheng Zhao, Haoyi Jiang, Xin Shi, Liu Liu, Zhizhong Su, Wei Sui, Fan Huang, Xinggang Wang. <strong>Faster-WAM: Efficient Inference-Time Future Conditioning for Robust World Action Models</strong>. arXiv preprint <a href=\"https://arxiv.org/abs/2608.04404\">arXiv:2608.04404</a> (2026). <a href=\"https://github.com/hustvl/FasterWAM\">code</a>, <a href=\"bib/zhao2026faster.txt\">bib</a>.</p></li>",
     "topics": [
       "world-model",
       "embodied-ai"
@@ -2195,16 +2205,6 @@
     "li_html": "<li><p>\n  Xianfeng Wu, Yajing Bai#, Minghan Li, Xianzu Wu, Xueqi Zhao, Zhongyuan Lai, Wenyu Liu, Xinggang Wang*. <strong>4DLangVGGT: 4D Language-Visual Geometry Grounded Transformer</strong>. arXiv preprint <a href=\"https://arxiv.org/abs/2512.05060\">arXiv:2512.05060</a> (2025). <a href=\"https://github.com/hustvl/4DLangVGGT\">code</a>, <a href=\"https://hustvl.github.io/4DLangVGGT/\">project page</a>, <a href=\"bib/wu20254dlangvggt.txt\">bib</a>.</p></li>",
     "topics": [
       "3d-4d-vision"
-    ]
-  },
-  {
-    "id": "vgt-visual-generation-tuning",
-    "section": "tech",
-    "year_group": "",
-    "li_html": "<li><p>\n  Jiahao Guo#, Sinan Du#, Jingfeng Yao, Wenyu Liu, Bo Li, Haoxiang Cao, Kun Gai, Chun Yuan, Kai Wu, Xinggang Wang*. <strong>VGT: Visual Generation Tuning</strong>. arXiv preprint <a href=\"https://arxiv.org/abs/2511.23469\">arXiv:2511.23469</a> (2025). <a href=\"https://github.com/hustvl/VGT\">code</a>, <a href=\"bib/guo2025vgt.txt\">bib</a>.</p></li>",
-    "topics": [
-      "generative-model",
-      "multimodal-llm"
     ]
   },
   {

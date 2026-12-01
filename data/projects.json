@@ -26,11 +26,19 @@
   {
     "id": "transharness",
     "pub_id": "transharness-from-benchmark-overfitting-to-transferable-har",
-    "href": "https://arxiv.org/abs/2611.33757",
+    "href": "https://hustvl.github.io/TransHarness/",
     "links": [
       {
         "label": "pdf",
         "href": "https://arxiv.org/abs/2611.33757"
+      },
+      {
+        "label": "code",
+        "href": "https://github.com/hustvl/TransHarness"
+      },
+      {
+        "label": "project page",
+        "href": "https://hustvl.github.io/TransHarness/"
       }
     ],
     "description_en": "Transferable harness evolution that learns intervention policies from success-failure contrasts, improving coding agents beyond their evolution benchmarks.",
@@ -70,6 +78,7 @@
   {
     "id": "fvq",
     "pub_id": "can-discrete-tokens-serve-as-semantically-lossless-represen",
+    "short_name": "Factorized VQ",
     "href": "https://doctor-james.github.io/FVQ-Page/",
     "links": [
       {

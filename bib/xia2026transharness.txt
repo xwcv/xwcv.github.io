@@ -1,0 +1,8 @@
+@misc{xia2026transharness,
+  title={TransHarness: From Benchmark Overfitting to Transferable Harness Evolution},
+  author={Tianze Xia and Zimo Wang and Heng Tong and Zhaoxiang Liu and Shiguo Lian and Fan Huang and Wenyu Liu and Yunchao Wei and Xinggang Wang},
+  year={2026},
+  eprint={2611.33757},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV}
+}

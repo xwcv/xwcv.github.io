@@ -1,5 +1,33 @@
 [
   {
+    "id": "met",
+    "pub_id": "native-scalable-memory-models-with-transformers",
+    "href": "https://hustvl.github.io/MeT/",
+    "links": [
+      {
+        "label": "pdf",
+        "href": "https://arxiv.org/abs/2611.37432"
+      },
+      {
+        "label": "code",
+        "href": "https://github.com/hustvl/MeT"
+      },
+      {
+        "label": "project page",
+        "href": "https://hustvl.github.io/MeT/"
+      }
+    ],
+    "description_en": "Memory Transformer maintains a recurrent state across the feature hierarchy — updated from spatial features and returned through residual readouts — making persistent context an independently scalable resource of vision Transformers.",
+    "description_cn": "Memory Transformer：在特征层级中维护循环状态——由空间特征更新、经残差读出——让持久上下文成为视觉 Transformer 可独立扩展的资源维度。",
+    "media": {
+      "src": "res/proj/met.jpg",
+      "alt_en": "MeT: framewise ViT without recurrent state vs Memory Transformer with native recurrent state",
+      "alt_cn": "MeT：无循环状态的逐帧 ViT 与原生循环状态的 Memory Transformer 对比",
+      "gallery_alt_en": "MeT: native scalable memory models with Transformers",
+      "gallery_alt_cn": "MeT：原生可扩展的 Transformer 记忆模型"
+    }
+  },
+  {
     "id": "molt",
     "pub_id": "mixture-of-loops-transformer",
     "href": "https://github.com/hustvl/MoLT",

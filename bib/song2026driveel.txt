@@ -1,0 +1,8 @@
+@misc{song2026driveel,
+  title={DriveEL: Learning to Drive from Experience},
+  author={Yuehao Song and Yueting Zhu and Kaicheng Zhang and Shaoyu Chen and Hao Gao and Hui Sun and Qian Zhang and Xinggang Wang},
+  year={2026},
+  eprint={2612.01252},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV}
+}

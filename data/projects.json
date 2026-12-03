@@ -1,5 +1,25 @@
 [
   {
+    "id": "driveel",
+    "pub_id": "driveel-learning-to-drive-from-experience",
+    "href": "https://arxiv.org/abs/2612.01252",
+    "links": [
+      {
+        "label": "pdf",
+        "href": "https://arxiv.org/abs/2612.01252"
+      }
+    ],
+    "description_en": "The first experience learning framework for autonomous driving: extracts reusable driving principles from on-policy trajectories via an LLM-based pipeline and internalizes them into the policy with a two-stage training strategy.",
+    "description_cn": "首个面向自动驾驶的经验学习框架：通过基于 LLM 的经验提取流水线从在轨轨迹中提炼可复用的驾驶原则，并经两阶段训练将其内化进策略模型。",
+    "media": {
+      "src": "res/proj/driveel.png",
+      "alt_en": "DriveEL: experience learning vs reasoning-based and reflection-based driving paradigms",
+      "alt_cn": "DriveEL：经验学习与基于推理、基于反思的驾驶范式对比",
+      "gallery_alt_en": "DriveEL: learning to drive from experience",
+      "gallery_alt_cn": "DriveEL：从经验中学习驾驶"
+    }
+  },
+  {
     "id": "met",
     "pub_id": "native-scalable-memory-models-with-transformers",
     "href": "https://hustvl.github.io/MeT/",

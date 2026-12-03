@@ -1,0 +1,8 @@
+@misc{xu2026native,
+  title={Native Scalable Memory Models with Transformers},
+  author={Ziyang Xu and Lucia Cascone and Aniello Castiglione and Michele Nappi and Wenyu Liu and Xinggang Wang},
+  year={2026},
+  eprint={2611.37432},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV}
+}

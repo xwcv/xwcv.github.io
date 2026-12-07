@@ -2,7 +2,7 @@
 import datetime
 import re
 import xml.etree.ElementTree as ET
-from sitegen import ROOT, escape, gallery_name, read, sync_assets
+from sitegen import ROOT, escape, gallery_name, load, read, sync_assets
 
 BASE_URL = "https://xwcv.github.io/"
 NAV_ITEMS = {
@@ -93,10 +93,56 @@ def build_sitemap(outputs):
     return "\n".join(lines) + "\n"
 
 
+IMPACT_GROUPS = [
+    ("Product & model integrations", "产品与模型集成",
+     "Publicly documented use in a released product or model.", "面向公开发布的产品或模型，有具体组件采用证据。"),
+    ("Engineering tools & reference implementations", "工程工具链与参考实现",
+     "Documented integrations in developer tools, model libraries, cloud examples and reference pipelines.", "覆盖开发者工具、模型库、云端参考方案和工程流程。"),
+    ("Clinical translation", "临床转化",
+     "Clinical evidence, distinguished from routine deployment and regulatory approval.", "临床研究证据与常规部署、监管审批分别表述。"),
+    ("Industry research collaborations", "产业联合研发",
+     "Public joint research and code releases; not necessarily deployed products.", "公开联合研发与代码发布，不等同于量产或商用。"),
+]
+
+
+def render_industry(source, lang, cases):
+    """Regenerate the bilingual evidence list from one data source."""
+    cn = lang == "cn"
+    title_idx = 1 if cn else 0
+    description_idx = 3 if cn else 2
+    grouped = [[case for case in cases if case["group"] == i] for i in range(len(IMPACT_GROUPS))]
+    lines = ['<div class="impact-stats" aria-label="' + ("按证据分类" if cn else "Browse by evidence type") + '">']
+    for i, group in enumerate(IMPACT_GROUPS):
+        lines.append(f'<a href="#impact-{i}"><span>{escape(group[title_idx])} · {len(grouped[i])}</span></a>')
+    lines.extend(['</div>', '</header>'])
+    for i, group in enumerate(IMPACT_GROUPS):
+        lines.append(f'<section class="impact-section" id="impact-{i}" aria-labelledby="impact-heading-{i}"><h2 id="impact-heading-{i}">{escape(group[title_idx])}</h2><p>{escape(group[description_idx])}</p><div class="impact-grid">')
+        for case in grouped[i]:
+            lines.extend([
+                '<article class="impact-card">',
+                '<span class="impact-venue">' + escape(case["venue"]) + '</span>',
+                '<h3>' + escape(case["project"]) + '</h3>',
+                '<div class="impact-org">' + escape(case["org"]) + '</div>',
+                '<p>' + escape(case["zh" if cn else "en"]) + '</p>',
+                '<div class="impact-links">' + ''.join('<a href="' + escape(link[2]) + '">' + escape(link[title_idx]) + ' ↗</a>' for link in case["sources"]) + '</div>',
+                '</article>',
+            ])
+        lines.append('</div></section>')
+    pattern = r'<!-- IMPACT:START -->.*?<!-- IMPACT:END -->'
+    replacement = '<!-- IMPACT:START -->\n' + '\n'.join(lines) + '\n<!-- IMPACT:END -->'
+    result, count = re.subn(pattern, lambda _: replacement, source, flags=re.S)
+    if count != 1:
+        raise ValueError("industry page must have one content region")
+    return result
+
+
 def sync_chrome_and_sitemap(outputs, config, papers, projects):
     outputs.setdefault("group.html", read("group.html"))
     outputs.setdefault("group_cn.html", read("group_cn.html"))
     outputs.setdefault("404.html", read("404.html"))
+    cases = load("industry.json")
+    for path in ("industry.html", "industry_cn.html"):
+        outputs[path] = render_industry(read(path), language(path), cases)
     for path in list(outputs):
         if not path.endswith(".html"):
             continue

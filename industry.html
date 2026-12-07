@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Industry Impact - Xinggang Wang</title>
+<meta name="description" content="Selected examples of how research by my collaborators and me is used in industry, open-source engineering and clinical research, alongside publicly documented joint research. Each entry links to its evidence and distinguishes actual integration, reference implementations, clinical validation and collaboration.">
+<meta name="author" content="Xinggang Wang">
+<meta property="og:title" content="Industry Impact - Xinggang Wang">
+<meta property="og:description" content="Selected examples of how research by my collaborators and me is used in industry, open-source engineering and clinical research, alongside publicly documented joint research. Each entry links to its evidence and distinguishes actual integration, reference implementations, clinical validation and collaboration.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://xwcv.github.io/industry.html">
+<meta property="og:url" content="https://xwcv.github.io/industry.html">
+<meta property="og:image" content="https://xwcv.github.io/res/og-card.png">
+<link rel="canonical" href="https://xwcv.github.io/industry.html">
+<link rel="alternate" hreflang="en" href="https://xwcv.github.io/industry.html">
+<link rel="alternate" hreflang="zh-CN" href="https://xwcv.github.io/industry_cn.html">
+<link rel="alternate" hreflang="x-default" href="https://xwcv.github.io/industry.html">
+<link rel="icon" type="image/png" href="res/logo.png">
+<link rel="stylesheet" type="text/css" href="res/xwcv.css?v=20261128-2">
+<script src="res/site.js?v=20261201-1" defer></script>
+<style>
+.impact-intro{padding:32px 28px;border:1px solid var(--border);border-radius:16px;background:var(--white);box-shadow:var(--shadow-md);margin:24px 0 20px}
+.impact-kicker,.impact-label,.impact-venue{font-family:var(--font-sans);font-size:12px;letter-spacing:.025em;color:var(--muted)}
+.impact-intro h1{font-family:var(--font-sans);font-size:clamp(24px,4vw,36px);color:var(--primary);line-height:1.2;margin:7px 0 12px}
+.impact-intro p{max-width:72ch;color:var(--text-light);margin:0}
+.impact-stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.impact-stats a{display:block;border:1px solid var(--border);border-radius:8px;padding:5px 9px;color:var(--text-light);text-decoration:none}
+.impact-stats strong{display:block;font-family:var(--font-sans);font-size:22px;color:var(--accent);line-height:1.2}
+.impact-stats span{display:block;font:12px/1.5 var(--font-sans)}
+.impact-section{margin:26px 0;scroll-margin-top:calc(var(--nav-h) + 16px)}
+.impact-section>p{color:var(--text-light);margin:0 0 12px}
+.impact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.impact-card{display:flex;flex-direction:column;min-width:0;padding:17px 18px;border-radius:12px;background:var(--white);border:1px solid var(--border);box-shadow:var(--shadow-sm)}
+.impact-card h3{font-family:var(--font-sans);font-size:17px;line-height:1.4;color:var(--primary);margin:5px 0 2px}
+.impact-card .impact-org{font-family:var(--font-sans);font-weight:600;color:var(--accent);font-size:13px;margin:0 0 6px}
+.impact-card p{margin:0 0 13px;line-height:1.65;color:var(--text-light)}
+.impact-links{display:flex;flex-wrap:wrap;gap:5px 8px;margin-top:auto}
+.impact-links a{font:12px/1.4 var(--font-sans);padding:5px 8px;border:1px solid var(--border);border-radius:6px;color:var(--accent);text-decoration:none;overflow-wrap:anywhere}
+.impact-links a:hover{background:var(--accent-soft);border-color:var(--accent)}
+.impact-note{border-top:1px solid var(--border);margin:22px 0 30px;padding-top:12px;color:var(--muted);font-size:13px}
+@media(max-width:640px){.impact-intro{padding:20px 16px}.impact-grid{grid-template-columns:1fr}.impact-card{padding:15px}.impact-section{margin:20px 0}}
+</style>
+</head>
+<body>
+<nav class="topnav" aria-label="Main navigation"><div class="container"><a href="index.html">HOME</a><a href="pubs.html">PUBLICATIONS</a><a href="projs.html">PROJECTS</a><a href="group.html">GROUP</a><a class="lang" data-lang-switch href="industry_cn.html" lang="zh">中文</a><button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></nav>
+<main class="container">
+<header class="impact-intro">
+<p class="impact-kicker">HUST Vision Lab · Xinggang Wang</p>
+<h1>Industry Impact</h1>
+<p>Selected examples of how research by my collaborators and me is used in industry, open-source engineering and clinical research, alongside publicly documented joint research. Each entry links to its evidence and distinguishes actual integration, reference implementations, clinical validation and collaboration.</p>
+<!-- IMPACT:START -->
+<div class="impact-stats" aria-label="Browse by evidence type">
+<a href="#impact-0"><span>Product &amp; model integrations · 3</span></a>
+<a href="#impact-1"><span>Engineering tools &amp; reference implementations · 7</span></a>
+<a href="#impact-2"><span>Clinical translation · 1</span></a>
+<a href="#impact-3"><span>Industry research collaborations · 4</span></a>
+</div>
+</header>
+<section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><h2 id="impact-heading-0">Product &amp; model integrations</h2><p>Publicly documented use in a released product or model.</p><div class="impact-grid">
+<article class="impact-card">
+<span class="impact-venue">ECCV 2026</span>
+<h3>Moebius</h3>
+<div class="impact-org">CNAPS Studio</div>
+<p>CNAPS Studio offers Moebius as a dedicated image-editing model for mask-based object removal in its creative workflow platform.</p>
+<div class="impact-links"><a href="https://docs.cnaps.ai/moebius">Product documentation ↗</a><a href="https://docs.cnaps.ai/release-note/v1-2-0">Release notes ↗</a><a href="https://hustvl.github.io/Moebius/">Original project ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">Image and Vision Computing 2024</span>
+<h3>EVA-02</h3>
+<div class="impact-org">Jina AI</div>
+<p>The released jina-clip-v2 multimodal embedding model uses EVA02-L14 as its visual encoder and is available through Jina AI’s embedding API.</p>
+<div class="impact-links"><a href="https://huggingface.co/jinaai/jina-clip-v2">Model card &amp; API ↗</a><a href="https://github.com/baaivision/EVA">Original project ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">CVPR 2023</span>
+<h3>EVA</h3>
+<div class="impact-org">Salesforce Research</div>
+<p>Salesforce’s released BLIP-2 implementation in LAVIS employs an EVA vision encoder, providing visual representations for its vision–language models.</p>
+<div class="impact-links"><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py">LAVIS BLIP-2 implementation ↗</a><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py">EVA encoder implementation ↗</a></div>
+</article>
+</div></section>
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><h2 id="impact-heading-1">Engineering tools &amp; reference implementations</h2><p>Documented integrations in developer tools, model libraries, cloud examples and reference pipelines.</p><div class="impact-grid">
+<article class="impact-card">
+<span class="impact-venue">ECCV 2022</span>
+<h3>ByteTrack</h3>
+<div class="impact-org">Ultralytics · Roboflow</div>
+<p>ByteTrack is supported as a tracking option in Ultralytics YOLO. Roboflow’s Supervision documentation also provides a workflow using ByteTrackTracker from the trackers package.</p>
+<div class="impact-links"><a href="https://docs.ultralytics.com/modes/track">Ultralytics tracking docs ↗</a><a href="https://supervision.roboflow.com/latest/how_to/track_objects/">Roboflow Supervision ↗</a><a href="https://github.com/FoundationVision/ByteTrack">Original project ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">ECCV 2022 · IJCV 2021</span>
+<h3>ByteTrack · FairMOT</h3>
+<div class="impact-org">Amazon Web Services</div>
+<p>AWS published a SageMaker reference workflow for training and deploying ByteTrack on custom data, building on its earlier FairMOT example. This is a developer reference solution, not a claim about AWS’s internal products.</p>
+<div class="impact-links"><a href="https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/">AWS technical article ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">IJCV 2021 · ECCV 2022</span>
+<h3>FairMOT · ByteTrack</h3>
+<div class="impact-org">Baidu PaddlePaddle</div>
+<p>PaddleDetection includes FairMOT and ByteTrack in its PP-Tracking toolkit, with model configurations and deployment documentation for multi-object tracking.</p>
+<div class="impact-links"><a href="https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/mot/README.md">PP-Tracking documentation ↗</a><a href="https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md">Deployment documentation ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">CVPR 2024</span>
+<h3>YOLO-World</h3>
+<div class="impact-org">Ultralytics · Replicate</div>
+<p>Ultralytics provides YOLO-World model support for open-vocabulary object detection. Community-hosted YOLO-World models are also available via Replicate’s inference API.</p>
+<div class="impact-links"><a href="https://docs.ultralytics.com/models/yolo-world">Ultralytics YOLO-World ↗</a><a href="https://replicate.com/zsxkib/yolo-world">Community API model ↗</a><a href="https://github.com/AILab-CVC/YOLO-World">Original project ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">CVPR 2024</span>
+<h3>4D Gaussian Splatting</h3>
+<div class="impact-org">Backblaze Labs</div>
+<p>Backblaze’s open-source volumetric-capture reference pipeline uses HUSTVL’s 4DGaussians implementation as its CUDA reconstruction engine, connecting capture, training, and artifacts with B2 object storage. It is a reference sample rather than a verified production deployment.</p>
+<div class="impact-links"><a href="https://www.backblaze.com/labs/projects/4d-gaussian-splatting-volumetric-capture/">Official Backblaze project ↗</a><a href="https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture">Reference code ↗</a><a href="https://github.com/hustvl/4DGaussians">Original project ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">CVPR 2023 · Image and Vision Computing 2024</span>
+<h3>EVA · EVA-02</h3>
+<div class="impact-org">Hugging Face timm · OpenCLIP</div>
+<p>EVA-family image encoders and pretrained model configurations are supported in timm and OpenCLIP, making the architectures accessible across the open-source model ecosystem.</p>
+<div class="impact-links"><a href="https://huggingface.co/docs/timm/en/models/eva">timm EVA models ↗</a><a href="https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json">OpenCLIP model configuration ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">ICCV 2019 · CVPR 2019</span>
+<h3>CCNet · Mask Scoring R-CNN</h3>
+<div class="impact-org">OpenMMLab</div>
+<p>OpenMMLab’s MMSegmentation and MMDetection libraries include implementations of CCNet and Mask Scoring R-CNN, respectively, as reusable vision components.</p>
+<div class="impact-links"><a href="https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet">MMSegmentation CCNet ↗</a><a href="https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn">MMDetection Mask Scoring R-CNN ↗</a></div>
+</article>
+</div></section>
+<section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><h2 id="impact-heading-2">Clinical translation</h2><p>Clinical evidence, distinguished from routine deployment and regulatory approval.</p><div class="impact-grid">
+<article class="impact-card">
+<span class="impact-venue">Nature Medicine 2026</span>
+<h3>GenDSA-V2</h3>
+<div class="impact-org">Clinical research partners · Neusoft Medical Systems</div>
+<p>GenDSA-V2 was evaluated in a randomized controlled trial involving 1,068 patients for intraoperative radiation-dose reduction in digital subtraction angiography. The publication includes clinical and medical-device industry collaborators; clinical validation is distinguished from regulatory approval or routine commercial deployment.</p>
+<div class="impact-links"><a href="https://doi.org/10.1038/s41591-025-04042-6">Clinical trial publication ↗</a><a href="https://github.com/ZrH42/GenDSA-V2">Original project ↗</a></div>
+</article>
+</div></section>
+<section class="impact-section" id="impact-3" aria-labelledby="impact-heading-3"><h2 id="impact-heading-3">Industry research collaborations</h2><p>Public joint research and code releases; not necessarily deployed products.</p><div class="impact-grid">
+<article class="impact-card">
+<span class="impact-venue">ICLR 2026 · arXiv 2026</span>
+<h3>ReCogDrive · UniDriveVLA</h3>
+<div class="impact-org">Xiaomi EV</div>
+<p>Joint research on vision–language–action models for autonomous driving, with publicly released code and research checkpoints in Xiaomi Research’s repositories. Public evidence establishes research collaboration, not deployment in a production vehicle.</p>
+<div class="impact-links"><a href="https://github.com/xiaomi-research/recogdrive">ReCogDrive ↗</a><a href="https://github.com/xiaomi-research/UniDriveVLA">UniDriveVLA ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">ICCV 2023 · ICLR 2026 · IJCV 2026</span>
+<h3>VAD · VADv2 · Senna</h3>
+<div class="impact-org">Horizon Robotics</div>
+<p>Research with Horizon Robotics on vectorized end-to-end driving representations, probabilistic planning, and vision–language-model-assisted driving planning.</p>
+<div class="impact-links"><a href="https://github.com/hustvl/VAD">VAD &amp; VADv2 ↗</a><a href="https://github.com/hustvl/Senna">Senna ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">ECCV 2026</span>
+<h3>VTP</h3>
+<div class="impact-org">MiniMax</div>
+<p>Joint research on scalable visual tokenizer pretraining for generation, with code and pretrained weights released through MiniMax’s official GitHub repository.</p>
+<div class="impact-links"><a href="https://github.com/MiniMax-AI/VTP">MiniMax VTP repository ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">ECCV 2026</span>
+<h3>Moebius</h3>
+<div class="impact-org">vivo AI Lab</div>
+<p>Joint research on compact, efficient image inpainting with vivo AI Lab. The research release targets reduced model size and computation; it does not establish that Moebius ships in a specific phone.</p>
+<div class="impact-links"><a href="https://hustvl.github.io/Moebius/">Project and affiliations ↗</a><a href="https://github.com/hustvl/Moebius">Code ↗</a></div>
+</article>
+</div></section>
+<!-- IMPACT:END -->
+<p class="impact-note">Note: This is a selected, publicly documented list. Tool support, research collaboration, and clinical evidence do not imply commercial relationships or deployment at scale. Credit belongs to the respective research teams and all paper authors. Evidence checked: December 7, 2026.</p>
+</main>
+<footer class="bottombar"><a href="https://github.com/xwcv/xwcv.github.io">xwcv theme</a> · © 2026 Xinggang Wang · Last updated: December 2026</footer>
+</body>
+</html>

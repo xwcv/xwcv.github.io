@@ -45,6 +45,35 @@
   },
   {
     "group": 0,
+    "project": "EVA-02",
+    "venue": "Image and Vision Computing 2024",
+    "org": "Microsoft Research · Tongji University",
+    "en": "Microsoft Research and Tongji University build LLM2CLIP on EVA-02 visual encoders and release EVA02 model weights. LLM2CLIP received an Outstanding Paper Award at AAAI 2026.",
+    "zh": "微软研究院与同济大学基于 EVA-02 视觉编码器构建 LLM2CLIP，并公开发布相应模型权重。LLM2CLIP 获 AAAI 2026 杰出论文奖。",
+    "sources": [
+      [
+        "Microsoft model card",
+        "微软官方模型卡",
+        "https://huggingface.co/microsoft/LLM2CLIP-EVA02-L-14-336"
+      ],
+      [
+        "Microsoft Research project",
+        "微软研究院项目页",
+        "https://www.microsoft.com/en-us/research/project/llm2clip/"
+      ],
+      [
+        "AAAI 2026 award list",
+        "AAAI 2026 获奖名单",
+        "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/"
+      ]
+    ],
+    "media": {
+      "headline": "LLM2CLIP",
+      "sub": "AAAI 2026 Outstanding Paper"
+    }
+  },
+  {
+    "group": 0,
     "project": "ViTMatte",
     "venue": "Information Fusion 2024",
     "org": "Foundry · Nuke",
@@ -169,12 +198,46 @@
         "SDK model examples",
         "SDK 模型示例",
         "https://github.com/Ascend/DrivingSDK/tree/master/model_examples"
+      ],
+      [
+        "MapTRv2 official example",
+        "MapTRv2 官方适配实例",
+        "https://github.com/Ascend/DrivingSDK/blob/master/model_examples/MapTRv2/README.md"
       ]
     ],
     "media": {
       "src": "res/proj/maptr.jpg",
       "en": "MapTR research illustration",
       "zh": "MapTR 原研究示意图"
+    }
+  },
+  {
+    "group": 1,
+    "project": "VAD",
+    "venue": "ICCV 2023",
+    "org": "Autoware Foundation",
+    "en": "Autoware Universe includes a released VAD package as a trajectory generator in its end-to-end planning architecture. Its official documentation lists the VAD integration in version 0.53.1, with a CARLA-trained model; it is not enabled by default.",
+    "zh": "Autoware Universe 已公开发布 VAD 模型软件包，将其纳入端到端规划架构作为轨迹生成器。官方文档确认 0.53.1 版集成基于 CARLA 训练的 VAD 模型，默认启动配置尚未启用。",
+    "sources": [
+      [
+        "Autoware architecture",
+        "Autoware 架构文档",
+        "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md"
+      ],
+      [
+        "Official simulator support",
+        "官方仿真支持清单",
+        "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/home/roadmap/timelines/carla-simulator-support.md"
+      ],
+      [
+        "Development roadmap",
+        "开发路线图",
+        "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md"
+      ]
+    ],
+    "media": {
+      "headline": "Autoware Universe",
+      "sub": "VAD · Released integration"
     }
   },
   {
@@ -357,6 +420,30 @@
     "media": {
       "headline": "OpenMMLab",
       "sub": "Model configurations"
+    }
+  },
+  {
+    "group": 1,
+    "project": "ByteTrack",
+    "venue": "ECCV 2022",
+    "org": "OpenMMLab · MMTracking / MMDetection",
+    "en": "OpenMMLab incorporates ByteTrack in MMTracking and MMDetection, with official algorithm implementations, model-zoo entries and pretrained checkpoints.",
+    "zh": "OpenMMLab 的 MMTracking 与 MMDetection 集成 ByteTrack，提供官方算法实现、模型库条目和预训练权重。",
+    "sources": [
+      [
+        "MMTracking model documentation",
+        "MMTracking 模型文档",
+        "https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/bytetrack/README.md"
+      ],
+      [
+        "MMDetection model documentation",
+        "MMDetection 模型文档",
+        "https://github.com/open-mmlab/mmdetection/blob/main/configs/bytetrack/README.md"
+      ]
+    ],
+    "media": {
+      "headline": "MMTracking",
+      "sub": "ByteTrack · Model zoo"
     }
   },
   {

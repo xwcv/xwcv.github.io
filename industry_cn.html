@@ -31,39 +31,58 @@
 <link rel="stylesheet" type="text/css" href="res/xwcv.css?v=20261128-2">
 <script src="res/site.js?v=20261201-1" defer></script>
 <style>
-.impact-intro{padding:32px 28px;border:1px solid var(--border);border-radius:16px;background:var(--white);box-shadow:var(--shadow-md);margin:24px 0 20px}
-.impact-kicker,.impact-label,.impact-venue{font-family:var(--font-sans);font-size:12px;letter-spacing:.025em;color:var(--muted)}
-.impact-intro h1{font-family:var(--font-sans);font-size:clamp(24px,4vw,36px);color:var(--primary);line-height:1.2;margin:7px 0 12px}
-.impact-intro p{max-width:72ch;color:var(--text-light);margin:0}
-.impact-stats{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
-.impact-stats a{display:block;border:1px solid var(--border);border-radius:8px;padding:5px 9px;color:var(--text-light);text-decoration:none}
-.impact-stats strong{display:block;font-family:var(--font-sans);font-size:22px;color:var(--accent);line-height:1.2}
-.impact-stats span{display:block;font:12px/1.5 var(--font-sans)}
-.impact-section{margin:26px 0;scroll-margin-top:calc(var(--nav-h) + 16px)}
-.impact-section>p{color:var(--text-light);margin:0 0 12px}
+.impact-intro,.impact-featured{font-family:var(--font-sans)}
+.impact-intro{padding:24px 26px 20px;margin:20px 0 14px;background:var(--white);border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow-sm)}
+.impact-kicker,.impact-venue,.impact-source-label{color:var(--muted);font-size:11px;letter-spacing:.025em}
+.impact-intro h1{font-size:clamp(26px,4vw,34px);line-height:1.15;color:var(--primary);margin:6px 0 10px}
+.impact-intro p{font-size:13px;line-height:1.65;color:var(--text-light);max-width:78ch;margin:0}
+.impact-overview{display:flex;gap:24px;align-items:stretch;margin-top:17px;padding-top:15px;border-top:1px solid var(--border)}
+.impact-total{display:flex;min-width:108px;flex-direction:column;justify-content:center;gap:2px}
+.impact-total strong{font-size:34px;line-height:1;color:var(--primary);font-variant-numeric:tabular-nums}
+.impact-total span{font-size:11px;color:var(--muted)}
+.impact-stats{flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.impact-stats a{padding:8px 9px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--text-light);display:flex;flex-direction:column;gap:3px;min-width:0;overflow-wrap:anywhere}
+.impact-stats a:hover,.impact-feature:hover{border-color:var(--accent);background:var(--accent-soft)}
+.impact-stats strong{font-size:20px;line-height:1.15;color:var(--accent);font-variant-numeric:tabular-nums}
+.impact-stats span{font-size:11px;line-height:1.35}
+.impact-featured{padding:15px 18px 17px;margin:0 0 20px;background:var(--white);border:1px solid var(--border);border-radius:12px}
+.impact-featured-label{font-size:10px;font-weight:650;color:var(--muted);letter-spacing:.1em;margin:0 0 10px}
+.impact-featured-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.impact-feature{display:flex;flex-direction:column;justify-content:space-between;gap:5px;min-width:0;background:var(--well);padding:11px 10px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--text)}
+.impact-feature>span{font-weight:600;color:var(--primary);font-size:12px}
+.impact-feature strong{font-size:14px;line-height:1.3;color:var(--accent);overflow-wrap:anywhere}
+.impact-feature small{color:var(--text-light);font-size:10px;line-height:1.35}
+.impact-section{margin:20px 0;scroll-margin-top:calc(var(--nav-h) + 16px);font-family:var(--font-sans)}
+.impact-section-head{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--border);padding-bottom:8px;margin-bottom:6px}
+.impact-section-head h2{margin:0;padding-bottom:0;border-bottom:0;flex:1}
+.impact-section-head>span{font-size:12px;line-height:1.4;color:var(--accent);background:var(--accent-soft);padding:3px 9px;border-radius:20px;font-weight:600}
+.impact-section>p{font-size:12px;color:var(--text-light);margin:0 0 12px}
 .impact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.impact-card{display:flex;flex-direction:column;min-width:0;padding:17px 18px;border-radius:12px;background:var(--white);border:1px solid var(--border);box-shadow:var(--shadow-sm)}
-.impact-card h3{font-family:var(--font-sans);font-size:17px;line-height:1.4;color:var(--primary);margin:5px 0 2px}
-.impact-card .impact-org{font-family:var(--font-sans);font-weight:600;color:var(--accent);font-size:13px;margin:0 0 6px}
-.impact-card p{margin:0 0 13px;line-height:1.65;color:var(--text-light)}
-.impact-links{display:flex;flex-wrap:wrap;gap:5px 8px;margin-top:auto}
-.impact-links a{font:12px/1.4 var(--font-sans);padding:5px 8px;border:1px solid var(--border);border-radius:6px;color:var(--accent);text-decoration:none;overflow-wrap:anywhere}
-.impact-links a:hover{background:var(--accent-soft);border-color:var(--accent)}
-.impact-note{border-top:1px solid var(--border);margin:22px 0 30px;padding-top:12px;color:var(--muted);font-size:13px}
-@media(max-width:640px){.impact-intro{padding:20px 16px}.impact-grid{grid-template-columns:1fr}.impact-card{padding:15px}.impact-section{margin:20px 0}}
-
-.impact-grid{gap:18px}
-.impact-card{padding:0 18px 18px;overflow:hidden}
-.impact-card>.impact-venue{margin-top:15px}
-.impact-media{margin:0 -18px;padding:12px 14px 0;background:#f6f8fb;border-bottom:1px solid var(--border)}
-.impact-media img{display:block;width:100%;height:162px;object-fit:contain;background:#fff;border-radius:6px}
-.impact-media figcaption{font:10px/1.5 var(--font-sans);color:#64748b;text-align:center;padding:5px 0 7px}
-.impact-evidence-visual{margin:0 -18px;padding:16px 20px;min-height:184px;display:flex;flex-direction:column;justify-content:center;gap:7px;background:linear-gradient(125deg,#eaf0f7,#f7f9fc);color:#183c67;border-bottom:1px solid var(--border);position:relative}
-.impact-evidence-visual:after{content:"";position:absolute;right:20px;top:24px;width:52px;height:52px;border:1px solid #b5c6dc;border-radius:50%;box-shadow:0 0 0 10px rgba(132,162,197,.09)}
-.impact-evidence-visual strong{font:700 clamp(20px,3vw,29px)/1.2 var(--font-sans);max-width:85%;z-index:1}
-.impact-evidence-visual span{font:13px/1.4 var(--font-sans);z-index:1}
-.impact-evidence-visual .impact-evidence-kicker{font-size:10px;letter-spacing:.12em;color:#526e8d}
-@media(max-width:640px){.impact-card{padding:0 15px 15px}.impact-media,.impact-evidence-visual{margin-left:-15px;margin-right:-15px}.impact-media img{height:155px}.impact-evidence-visual{min-height:155px}}
+.impact-card{display:flex;flex-direction:column;min-width:0;padding:15px 15px 12px;background:var(--white);border:1px solid var(--border);border-radius:10px;box-shadow:var(--shadow-sm);transition:border-color .15s ease,box-shadow .15s ease}
+.impact-card:hover{border-color:var(--accent);box-shadow:var(--shadow)}
+.impact-card-heading{display:flex;align-items:center;gap:10px;min-width:0;min-height:85px;scroll-margin-top:calc(var(--nav-h) + 22px);margin-bottom:11px}
+.impact-card-heading:target{outline:2px solid var(--accent);outline-offset:5px;border-radius:5px}
+.impact-card-title{flex:1;min-width:0;overflow-wrap:anywhere}
+.impact-card h3{font-family:var(--font-sans);font-size:16px;line-height:1.3;color:var(--primary);margin:0 0 5px}
+.impact-project{font-size:13px;font-weight:650;color:var(--accent);line-height:1.35;margin:0 0 3px}
+.impact-venue{font-size:10px;line-height:1.35;display:block}
+.impact-media{margin:0;flex:0 0 117px;min-width:0;background:var(--well);padding:4px;border:1px solid var(--border);border-radius:7px}
+.impact-media img{display:block;width:100%;height:72px;object-fit:contain;background:#fff;border-radius:4px}
+.impact-media figcaption{font:9px/1.5 var(--font-sans);color:var(--muted);text-align:center;padding-top:2px}
+.impact-evidence-visual{flex:0 0 108px;min-width:0;padding:8px;display:flex;flex-direction:column;justify-content:center;gap:3px;background:var(--accent-soft);border:1px solid var(--border);border-radius:7px;align-self:center}
+.impact-evidence-visual strong{color:var(--primary);font-size:13px;line-height:1.25;overflow-wrap:anywhere}
+.impact-evidence-visual span{font-size:10px;line-height:1.35;color:var(--muted);overflow-wrap:anywhere}
+.impact-card p{font-size:13px;line-height:1.63;color:var(--text-light);margin:0 0 12px}
+.impact-links{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 7px;margin-top:auto;padding-top:9px;border-top:1px solid var(--border)}
+.impact-source-label{flex-basis:100%;font-weight:600;font-size:10px;margin-bottom:1px}
+.impact-links a{font-size:11px;line-height:1.5;color:var(--accent);text-decoration:none;overflow-wrap:anywhere}
+.impact-links a:first-of-type{font-weight:650}
+.impact-links a:not(:last-child):after{content:" ·";color:var(--muted);font-weight:400}
+.impact-links a:hover{text-decoration:underline}
+.impact-note{font-family:var(--font-sans);border-top:1px solid var(--border);margin:20px 0 30px;padding-top:12px;color:var(--muted);font-size:12px}
+@media(max-width:720px){.impact-overview{gap:12px}.impact-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-grid{grid-template-columns:1fr}.impact-section{margin:16px 0}}
+@media(max-width:400px){.impact-intro{padding:18px 16px}.impact-overview{display:block}.impact-total{flex-direction:row;align-items:baseline;justify-content:flex-start;margin-bottom:8px;gap:8px}.impact-featured{padding:12px}.impact-card{padding:13px}.impact-media{flex-basis:100px}.impact-evidence-visual{flex-basis:96px}}
+@media(prefers-reduced-motion:reduce){.impact-card{transition:none}}
 </style>
 </head>
 <body>
@@ -74,227 +93,286 @@
 <h1>产业应用与转化</h1>
 <p>精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发案例。每条案例附原始出处，区分产品采用、工程参考、临床验证与合作研究。</p>
 <!-- IMPACT:START -->
+<div class="impact-overview"><div class="impact-total"><strong>26</strong><span>公开证据案例</span></div>
 <div class="impact-stats" aria-label="按证据分类">
-<a href="#impact-0"><span>产品与模型集成 · 11</span></a>
-<a href="#impact-1"><span>工程工具链与参考实现 · 10</span></a>
-<a href="#impact-2"><span>临床转化 · 1</span></a>
-<a href="#impact-3"><span>产业联合研发 · 4</span></a>
-</div>
+<a href="#impact-0"><strong>11</strong><span>产品与模型集成</span></a>
+<a href="#impact-1"><strong>10</strong><span>工程工具链与参考实现</span></a>
+<a href="#impact-2"><strong>1</strong><span>临床转化</span></a>
+<a href="#impact-3"><strong>4</strong><span>产业联合研发</span></a>
+</div></div>
 </header>
-<section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><h2 id="impact-heading-0">产品与模型集成</h2><p>面向公开发布的产品或模型，有具体组件采用证据。</p><div class="impact-grid">
+<aside class="impact-featured" aria-label="重点案例"><div class="impact-featured-label">重点案例</div><div class="impact-featured-grid">
+<a class="impact-feature" href="#case-65ef95024a5c"><span>AlphaFold 2</span><strong>Nature 2021 · CCNet</strong><small>跨学科成果采用 <span aria-hidden="true">↘</span></small></a>
+<a class="impact-feature" href="#case-0298d81093db"><span>Google Cloud</span><strong>Vertex AI · ByteTrack</strong><small>官方云平台模型目录 <span aria-hidden="true">↘</span></small></a>
+<a class="impact-feature" href="#case-26bf2e265cfd"><span>Huawei Ascend</span><strong>昇腾 950 · MapTRv2</strong><small>五项驾驶模型官方适配 <span aria-hidden="true">↘</span></small></a>
+<a class="impact-feature" href="#case-84009ea219e9"><span>Microsoft Research</span><strong>LLM2CLIP · EVA-02</strong><small>AAAI 2026 杰出论文奖 <span aria-hidden="true">↘</span></small></a>
+</div></aside>
+<section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><div class="impact-section-head"><h2 id="impact-heading-0">产品与模型集成</h2><span>11</span></div><p>面向公开发布的产品或模型，有具体组件采用证据。</p><div class="impact-grid">
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/ccnet.png" alt="CCNet 原研究示意图" loading="lazy" decoding="async"><figcaption>CCNet 原研究示意图</figcaption></figure>
-<span class="impact-venue">ICCV 2019</span>
-<h3>CCNet</h3>
-<div class="impact-org">Google DeepMind · AlphaFold 2</div>
+<div class="impact-card-heading" id="case-65ef95024a5c">
+<div class="impact-card-title"><h3>Google DeepMind · AlphaFold 2</h3>
+<div class="impact-project">CCNet</div>
+<span class="impact-venue">ICCV 2019</span></div>
+<figure class="impact-media"><a href="res/proj/ccnet.png" target="_blank" rel="noopener" aria-label="查看原研究图: CCNet 原研究示意图"><img src="res/proj/ccnet.png" alt="CCNet 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>AlphaFold 2 采用轴向注意力，并在 2021 年 Nature 原论文的方法描述中明确引用 CCNet（参考文献 31）作为该注意力机制的来源，体现了十字交叉注意力的跨领域影响。</p>
-<div class="impact-links"><a href="https://doi.org/10.1038/s41586-021-03819-2">AlphaFold Nature 原论文（参考文献31） ↗</a><a href="https://arxiv.org/abs/1811.11721">CCNet 原论文 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://doi.org/10.1038/s41586-021-03819-2">AlphaFold Nature 原论文（参考文献31） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/1811.11721">CCNet 原论文 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>Vertex AI</strong><span>ByteTrack · Model Garden</span></div>
-<span class="impact-venue">ECCV 2022</span>
-<h3>ByteTrack</h3>
-<div class="impact-org">Google Cloud · Vertex AI</div>
+<div class="impact-card-heading" id="case-0298d81093db">
+<div class="impact-card-title"><h3>Google Cloud · Vertex AI</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>Vertex AI</strong><span>ByteTrack · Model Garden</span></div>
+</div>
 <p>Google Cloud 将 ByteTrack Video Object Tracking 正式收录于 Vertex AI Model Garden 官方模型目录，并提供模型卡片和 Colab 入口，支持视频批量预测。</p>
-<div class="impact-links"><a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/model-garden/available-models?hl=zh-cn">Google Cloud 官方模型目录 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/model-garden/available-models?hl=zh-cn">Google Cloud 官方模型目录 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>LLM2CLIP</strong><span>AAAI 2026 Outstanding Paper</span></div>
-<span class="impact-venue">Image and Vision Computing 2024</span>
-<h3>EVA-02</h3>
-<div class="impact-org">Microsoft Research · Tongji University</div>
+<div class="impact-card-heading" id="case-84009ea219e9">
+<div class="impact-card-title"><h3>Microsoft Research · Tongji University</h3>
+<div class="impact-project">EVA-02</div>
+<span class="impact-venue">Image and Vision Computing 2024</span></div>
+<div class="impact-evidence-visual"><strong>LLM2CLIP</strong><span>AAAI 2026 Outstanding Paper</span></div>
+</div>
 <p>微软研究院与同济大学基于 EVA-02 视觉编码器构建 LLM2CLIP，并公开发布相应模型权重。LLM2CLIP 获 AAAI 2026 杰出论文奖。</p>
-<div class="impact-links"><a href="https://huggingface.co/microsoft/LLM2CLIP-EVA02-L-14-336">微软官方模型卡 ↗</a><a href="https://www.microsoft.com/en-us/research/project/llm2clip/">微软研究院项目页 ↗</a><a href="https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/">AAAI 2026 获奖名单 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://huggingface.co/microsoft/LLM2CLIP-EVA02-L-14-336">微软官方模型卡 <span aria-hidden="true">↗</span></a><a href="https://www.microsoft.com/en-us/research/project/llm2clip/">微软研究院项目页 <span aria-hidden="true">↗</span></a><a href="https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/">AAAI 2026 获奖名单 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/vitmatte.png" alt="ViTMatte 原研究示意图" loading="lazy" decoding="async"><figcaption>ViTMatte 原研究示意图</figcaption></figure>
-<span class="impact-venue">Information Fusion 2024</span>
-<h3>ViTMatte</h3>
-<div class="impact-org">Foundry · Nuke</div>
+<div class="impact-card-heading" id="case-6d0435c03e64">
+<div class="impact-card-title"><h3>Foundry · Nuke</h3>
+<div class="impact-project">ViTMatte</div>
+<span class="impact-venue">Information Fusion 2024</span></div>
+<figure class="impact-media"><a href="res/proj/vitmatte.png" target="_blank" rel="noopener" aria-label="查看原研究图: ViTMatte 原研究示意图"><img src="res/proj/vitmatte.png" alt="ViTMatte 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>Foundry 将 ViTMatte 纳入专业影视特效合成软件 Nuke 16 的官方 Cattery 模型库，发布原生 .cat 格式的 ViTMatte-B 和 ViTMatte-S，用于高质量 Alpha 抠图，支持头发、毛发和运动模糊等复杂细节的处理。</p>
-<div class="impact-links"><a href="https://community.foundry.com/cattery/38821/vitmatte">Foundry Cattery 模型页面 ↗</a><a href="https://colorway.foundry.com/ai-solutions">Foundry 官方 AI 产品介绍 ↗</a><a href="https://github.com/hustvl/ViTMatte">原项目 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://community.foundry.com/cattery/38821/vitmatte">Foundry Cattery 模型页面 <span aria-hidden="true">↗</span></a><a href="https://colorway.foundry.com/ai-solutions">Foundry 官方 AI 产品介绍 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/ViTMatte">原项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/moebius.jpg" alt="Moebius 原研究示意图" loading="lazy" decoding="async"><figcaption>Moebius 原研究示意图</figcaption></figure>
-<span class="impact-venue">ECCV 2026</span>
-<h3>Moebius</h3>
-<div class="impact-org">CNAPS Studio</div>
+<div class="impact-card-heading" id="case-a5914e12dca2">
+<div class="impact-card-title"><h3>CNAPS Studio</h3>
+<div class="impact-project">Moebius</div>
+<span class="impact-venue">ECCV 2026</span></div>
+<figure class="impact-media"><a href="res/proj/moebius.jpg" target="_blank" rel="noopener" aria-label="查看原研究图: Moebius 原研究示意图"><img src="res/proj/moebius.jpg" alt="Moebius 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>CNAPS Studio 将 Moebius 集成为创意工作流平台中的独立图像编辑模型，用于基于掩码的物体移除。</p>
-<div class="impact-links"><a href="https://docs.cnaps.ai/moebius">产品文档 ↗</a><a href="https://docs.cnaps.ai/release-note/v1-2-0">版本公告 ↗</a><a href="https://hustvl.github.io/Moebius/">原项目 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://docs.cnaps.ai/moebius">产品文档 <span aria-hidden="true">↗</span></a><a href="https://docs.cnaps.ai/release-note/v1-2-0">版本公告 <span aria-hidden="true">↗</span></a><a href="https://hustvl.github.io/Moebius/">原项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/eva.png" alt="EVA-02 原研究示意图" loading="lazy" decoding="async"><figcaption>EVA-02 原研究示意图</figcaption></figure>
-<span class="impact-venue">Image and Vision Computing 2024</span>
-<h3>EVA-02</h3>
-<div class="impact-org">Jina AI</div>
+<div class="impact-card-heading" id="case-c1a7af43c211">
+<div class="impact-card-title"><h3>Jina AI</h3>
+<div class="impact-project">EVA-02</div>
+<span class="impact-venue">Image and Vision Computing 2024</span></div>
+<figure class="impact-media"><a href="res/proj/eva.png" target="_blank" rel="noopener" aria-label="查看原研究图: EVA-02 原研究示意图"><img src="res/proj/eva.png" alt="EVA-02 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>Jina AI 发布的 jina-clip-v2 多模态嵌入模型采用 EVA02-L14 作为视觉编码器，并通过其 embedding API 提供服务。</p>
-<div class="impact-links"><a href="https://huggingface.co/jinaai/jina-clip-v2">模型卡与 API ↗</a><a href="https://github.com/baaivision/EVA">原项目 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://huggingface.co/jinaai/jina-clip-v2">模型卡与 API <span aria-hidden="true">↗</span></a><a href="https://github.com/baaivision/EVA">原项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>BLIP-2</strong><span>EVA vision encoder</span></div>
-<span class="impact-venue">CVPR 2023</span>
-<h3>EVA</h3>
-<div class="impact-org">Salesforce Research</div>
+<div class="impact-card-heading" id="case-83f20b5ec003">
+<div class="impact-card-title"><h3>Salesforce Research</h3>
+<div class="impact-project">EVA</div>
+<span class="impact-venue">CVPR 2023</span></div>
+<div class="impact-evidence-visual"><strong>BLIP-2</strong><span>EVA vision encoder</span></div>
+</div>
 <p>Salesforce Research 发布的 LAVIS 中 BLIP-2 实现使用 EVA 视觉编码器，为视觉语言模型提供图像表征。</p>
-<div class="impact-links"><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py">BLIP-2 实现 ↗</a><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py">EVA 编码器实现 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py">BLIP-2 实现 <span aria-hidden="true">↗</span></a><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py">EVA 编码器实现 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/yoloworld.png" alt="YOLO-World 原研究示意图" loading="lazy" decoding="async"><figcaption>YOLO-World 原研究示意图</figcaption></figure>
-<span class="impact-venue">CVPR 2024</span>
-<h3>YOLO-World</h3>
-<div class="impact-org">Ultralytics · Replicate</div>
+<div class="impact-card-heading" id="case-93c0a49687e7">
+<div class="impact-card-title"><h3>Ultralytics · Replicate</h3>
+<div class="impact-project">YOLO-World</div>
+<span class="impact-venue">CVPR 2024</span></div>
+<figure class="impact-media"><a href="res/proj/yoloworld.png" target="_blank" rel="noopener" aria-label="查看原研究图: YOLO-World 原研究示意图"><img src="res/proj/yoloworld.png" alt="YOLO-World 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>YOLO-World 已正式集成到 Ultralytics YOLO 软件中，其预训练权重直接移植自原项目，并提供开放词汇目标检测的完整软件支持。Replicate 亦托管社区发布的 YOLO-World 模型，提供推理 API。</p>
-<div class="impact-links"><a href="https://docs.ultralytics.com/models/yolo-world">Ultralytics 模型文档 ↗</a><a href="https://replicate.com/zsxkib/yolo-world">社区 API 模型 ↗</a><a href="https://github.com/AILab-CVC/YOLO-World">原项目 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://docs.ultralytics.com/models/yolo-world">Ultralytics 模型文档 <span aria-hidden="true">↗</span></a><a href="https://replicate.com/zsxkib/yolo-world">社区 API 模型 <span aria-hidden="true">↗</span></a><a href="https://github.com/AILab-CVC/YOLO-World">原项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>SAS ESP</strong><span>2025 LTS</span></div>
-<span class="impact-venue">ECCV 2022</span>
-<h3>ByteTrack</h3>
-<div class="impact-org">SAS</div>
+<div class="impact-card-heading" id="case-5c339ccc8c43">
+<div class="impact-card-title"><h3>SAS</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>SAS ESP</strong><span>2025 LTS</span></div>
+</div>
 <p>SAS Event Stream Processing 于 2025 年 5 月长期支持版本将 ByteTrack 纳入 Object Tracker 模块。官方产品手册明确说明其实现，并推荐在大多数情形下使用 ByteTrack 而非 IoU 方法。</p>
-<div class="impact-links"><a href="https://documentation.sas.com/api/collections/espcdc/v_077/docsets/espcreatewindows/content/espcreatewindows.pdf?locale=ol#page=128">官方产品手册（第122–125页） ↗</a><a href="https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19">长期支持版本公告（2025年5月） ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://documentation.sas.com/api/collections/espcdc/v_077/docsets/espcreatewindows/content/espcreatewindows.pdf?locale=ol#page=128">官方产品手册（第122–125页） <span aria-hidden="true">↗</span></a><a href="https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19">长期支持版本公告（2025年5月） <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>CogVLM-17B</strong><span>EVA2-CLIP-E</span></div>
-<span class="impact-venue">Image and Vision Computing 2024</span>
-<h3>EVA-02</h3>
-<div class="impact-org">Zhipu AI · Tsinghua University</div>
+<div class="impact-card-heading" id="case-c57cb0c4bae4">
+<div class="impact-card-title"><h3>Zhipu AI · Tsinghua University</h3>
+<div class="impact-project">EVA-02</div>
+<span class="impact-venue">Image and Vision Computing 2024</span></div>
+<div class="impact-evidence-visual"><strong>CogVLM-17B</strong><span>EVA2-CLIP-E</span></div>
+</div>
 <p>智谱 AI 与清华大学公开发布的 CogVLM-17B 使用预训练 EVA2-CLIP-E 视觉编码器，原论文明确记载。证据支持该公开研究模型的采用，不代表后续商业模型同样使用。</p>
-<div class="impact-links"><a href="https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wang-et-al-CogVLM.pdf#page=4">CogVLM 论文（第2.1节） ↗</a><a href="https://github.com/zai-org/CogVLM/blob/main/README.md">官方模型仓库 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wang-et-al-CogVLM.pdf#page=4">CogVLM 论文（第2.1节） <span aria-hidden="true">↗</span></a><a href="https://github.com/zai-org/CogVLM/blob/main/README.md">官方模型仓库 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>Eagle</strong><span>EVA-02 vision tower</span></div>
-<span class="impact-venue">Image and Vision Computing 2024</span>
-<h3>EVA-02</h3>
-<div class="impact-org">NVIDIA Research</div>
+<div class="impact-card-heading" id="case-8796ab6502f3">
+<div class="impact-card-title"><h3>NVIDIA Research</h3>
+<div class="impact-project">EVA-02</div>
+<span class="impact-venue">Image and Vision Computing 2024</span></div>
+<div class="impact-evidence-visual"><strong>Eagle</strong><span>EVA-02 vision tower</span></div>
+</div>
 <p>NVIDIA Research 的 Eagle 多模态模型引入基于检测任务预训练的 EVA-02 视觉分支，官方实现提供对应权重获取说明。这是 Eagle 开放研究模型中的实际集成。</p>
-<div class="impact-links"><a href="https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md">Eagle 官方实现 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md">Eagle 官方实现 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><h2 id="impact-heading-1">工程工具链与参考实现</h2><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程工具链与参考实现</h2><span>10</span></div><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/maptr.jpg" alt="MapTR 原研究示意图" loading="lazy" decoding="async"><figcaption>MapTR 原研究示意图</figcaption></figure>
-<span class="impact-venue">ICLR 2023 · IJCV 2025 · CVPR 2025 · ICCV 2023 · IJCV 2026</span>
-<h3>MapTR · MapTRv2 · DiffusionDrive · VAD · Senna</h3>
-<div class="impact-org">Huawei Ascend · Driving SDK</div>
+<div class="impact-card-heading" id="case-26bf2e265cfd">
+<div class="impact-card-title"><h3>Huawei Ascend · Driving SDK</h3>
+<div class="impact-project">MapTR · MapTRv2 · DiffusionDrive · VAD · Senna</div>
+<span class="impact-venue">ICLR 2023 · IJCV 2025 · CVPR 2025 · ICCV 2023 · IJCV 2026</span></div>
+<figure class="impact-media"><a href="res/proj/maptr.jpg" target="_blank" rel="noopener" aria-label="查看原研究图: MapTR 原研究示意图"><img src="res/proj/maptr.jpg" alt="MapTR 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>华为昇腾 Driving SDK 官方支持团队五项驾驶模型：MapTR、MapTRv2 和 DiffusionDrive 已通过版本测试发布且持续维护；VAD 和 Senna 已通过开发自验，作为参考模型保留。 华为官方适配文档进一步确认 MapTRv2 和 DiffusionDrive 已支持 Ascend 950 系列产品，并公布 MapTRv2 在 Atlas 950 SuperPoD 上的八卡训练测试结果。</p>
-<div class="impact-links"><a href="https://github.com/Ascend/DrivingSDK/blob/master/docs/zh/models/support_list.md">官方模型清单 ↗</a><a href="https://github.com/Ascend/DrivingSDK/tree/master/model_examples">SDK 模型示例 ↗</a><a href="https://github.com/Ascend/DrivingSDK/blob/master/model_examples/MapTRv2/README.md">MapTRv2 官方适配实例 ↗</a><a href="https://gitcode.com/Ascend/DrivingSDK/blob/master/model_examples/MapTRv2/README.md">MapTRv2 昇腾950适配 ↗</a><a href="https://gitcode.com/Ascend/DrivingSDK/blob/branch_v26.1.0/model_examples/DiffusionDrive/README.md">DiffusionDrive 昇腾950适配 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/Ascend/DrivingSDK/blob/master/docs/zh/models/support_list.md">官方模型清单 <span aria-hidden="true">↗</span></a><a href="https://github.com/Ascend/DrivingSDK/tree/master/model_examples">SDK 模型示例 <span aria-hidden="true">↗</span></a><a href="https://github.com/Ascend/DrivingSDK/blob/master/model_examples/MapTRv2/README.md">MapTRv2 官方适配实例 <span aria-hidden="true">↗</span></a><a href="https://gitcode.com/Ascend/DrivingSDK/blob/master/model_examples/MapTRv2/README.md">MapTRv2 昇腾950适配 <span aria-hidden="true">↗</span></a><a href="https://gitcode.com/Ascend/DrivingSDK/blob/branch_v26.1.0/model_examples/DiffusionDrive/README.md">DiffusionDrive 昇腾950适配 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>Autoware Universe</strong><span>VAD · Released integration</span></div>
-<span class="impact-venue">ICCV 2023</span>
-<h3>VAD</h3>
-<div class="impact-org">Autoware Foundation</div>
+<div class="impact-card-heading" id="case-5988ec381eda">
+<div class="impact-card-title"><h3>Autoware Foundation</h3>
+<div class="impact-project">VAD</div>
+<span class="impact-venue">ICCV 2023</span></div>
+<div class="impact-evidence-visual"><strong>Autoware Universe</strong><span>VAD · Released integration</span></div>
+</div>
 <p>Autoware Universe 已公开发布 VAD 模型软件包，将其纳入端到端规划架构作为轨迹生成器。官方文档确认 0.53.1 版集成基于 CARLA 训练的 VAD 模型，默认启动配置尚未启用。</p>
-<div class="impact-links"><a href="https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md">Autoware 架构文档 ↗</a><a href="https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/home/roadmap/timelines/carla-simulator-support.md">官方仿真支持清单 ↗</a><a href="https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md">开发路线图 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md">Autoware 架构文档 <span aria-hidden="true">↗</span></a><a href="https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/home/roadmap/timelines/carla-simulator-support.md">官方仿真支持清单 <span aria-hidden="true">↗</span></a><a href="https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md">开发路线图 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/bytetrack.jpg" alt="ByteTrack 原研究示意图" loading="lazy" decoding="async"><figcaption>ByteTrack 原研究示意图</figcaption></figure>
-<span class="impact-venue">ECCV 2022</span>
-<h3>ByteTrack</h3>
-<div class="impact-org">Ultralytics · Roboflow</div>
+<div class="impact-card-heading" id="case-1dfb20f40b78">
+<div class="impact-card-title"><h3>Ultralytics · Roboflow</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<figure class="impact-media"><a href="res/proj/bytetrack.jpg" target="_blank" rel="noopener" aria-label="查看原研究图: ByteTrack 原研究示意图"><img src="res/proj/bytetrack.jpg" alt="ByteTrack 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>Ultralytics YOLO 将 ByteTrack 纳入内置跟踪算法；Roboflow 的 Supervision 文档也提供基于 trackers 软件包中 ByteTrackTracker 的工作流。</p>
-<div class="impact-links"><a href="https://docs.ultralytics.com/modes/track">Ultralytics 跟踪文档 ↗</a><a href="https://supervision.roboflow.com/latest/how_to/track_objects/">Roboflow Supervision ↗</a><a href="https://github.com/FoundationVision/ByteTrack">原项目 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://docs.ultralytics.com/modes/track">Ultralytics 跟踪文档 <span aria-hidden="true">↗</span></a><a href="https://supervision.roboflow.com/latest/how_to/track_objects/">Roboflow Supervision <span aria-hidden="true">↗</span></a><a href="https://github.com/FoundationVision/ByteTrack">原项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/fairmot.jpg" alt="ByteTrack 原研究示意图" loading="lazy" decoding="async"><figcaption>ByteTrack 原研究示意图</figcaption></figure>
-<span class="impact-venue">ECCV 2022 · IJCV 2021</span>
-<h3>ByteTrack · FairMOT</h3>
-<div class="impact-org">Amazon Web Services</div>
+<div class="impact-card-heading" id="case-574ed4f355a0">
+<div class="impact-card-title"><h3>Amazon Web Services</h3>
+<div class="impact-project">ByteTrack · FairMOT</div>
+<span class="impact-venue">ECCV 2022 · IJCV 2021</span></div>
+<figure class="impact-media"><a href="res/proj/fairmot.jpg" target="_blank" rel="noopener" aria-label="查看原研究图: ByteTrack 原研究示意图"><img src="res/proj/fairmot.jpg" alt="ByteTrack 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>AWS 发布了利用 SageMaker 训练和部署 ByteTrack 的参考工作流，并在此前发布过 FairMOT 的部署案例。这是面向开发者的参考方案，不代表 AWS 内部产品采用。</p>
-<div class="impact-links"><a href="https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/">AWS 技术文章 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/">AWS 技术文章 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>PP-Tracking</strong><span>Model library</span></div>
-<span class="impact-venue">IJCV 2021 · ECCV 2022</span>
-<h3>FairMOT · ByteTrack</h3>
-<div class="impact-org">Baidu PaddlePaddle</div>
+<div class="impact-card-heading" id="case-181ae5e54ddb">
+<div class="impact-card-title"><h3>Baidu PaddlePaddle</h3>
+<div class="impact-project">FairMOT · ByteTrack</div>
+<span class="impact-venue">IJCV 2021 · ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>PP-Tracking</strong><span>Model library</span></div>
+</div>
 <p>百度飞桨 PaddleDetection 的 PP-Tracking 工具链纳入 FairMOT 和 ByteTrack，并提供多目标跟踪模型配置与部署文档。</p>
-<div class="impact-links"><a href="https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/mot/README.md">PP-Tracking 文档 ↗</a><a href="https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md">部署文档 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/mot/README.md">PP-Tracking 文档 <span aria-hidden="true">↗</span></a><a href="https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md">部署文档 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/4dgs.jpg" alt="4D Gaussian Splatting 原研究示意图" loading="lazy" decoding="async"><figcaption>4D Gaussian Splatting 原研究示意图</figcaption></figure>
-<span class="impact-venue">CVPR 2024</span>
-<h3>4D Gaussian Splatting</h3>
-<div class="impact-org">Backblaze Labs</div>
+<div class="impact-card-heading" id="case-141b0d317a6c">
+<div class="impact-card-title"><h3>Backblaze Labs</h3>
+<div class="impact-project">4D Gaussian Splatting</div>
+<span class="impact-venue">CVPR 2024</span></div>
+<figure class="impact-media"><a href="res/proj/4dgs.jpg" target="_blank" rel="noopener" aria-label="查看原研究图: 4D Gaussian Splatting 原研究示意图"><img src="res/proj/4dgs.jpg" alt="4D Gaussian Splatting 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>Backblaze Labs 的开源体积视频采集参考流程采用 HUSTVL 的 4DGaussians 实现作为 CUDA 动态重建引擎，并将采集、训练和产物与 B2 对象存储集成。目前属于参考实现，而非已证实的生产部署。</p>
-<div class="impact-links"><a href="https://www.backblaze.com/labs/projects/4d-gaussian-splatting-volumetric-capture/">Backblaze 官方项目 ↗</a><a href="https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture">参考代码 ↗</a><a href="https://github.com/hustvl/4DGaussians">原项目 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://www.backblaze.com/labs/projects/4d-gaussian-splatting-volumetric-capture/">Backblaze 官方项目 <span aria-hidden="true">↗</span></a><a href="https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture">参考代码 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">原项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>timm / OpenCLIP</strong><span>Model ecosystem</span></div>
-<span class="impact-venue">CVPR 2023 · Image and Vision Computing 2024</span>
-<h3>EVA · EVA-02</h3>
-<div class="impact-org">Hugging Face timm · OpenCLIP</div>
+<div class="impact-card-heading" id="case-0eaa10d3d383">
+<div class="impact-card-title"><h3>Hugging Face timm · OpenCLIP</h3>
+<div class="impact-project">EVA · EVA-02</div>
+<span class="impact-venue">CVPR 2023 · Image and Vision Computing 2024</span></div>
+<div class="impact-evidence-visual"><strong>timm / OpenCLIP</strong><span>Model ecosystem</span></div>
+</div>
 <p>timm 与 OpenCLIP 支持 EVA 系列视觉编码器及预训练模型配置，使该系列架构能够在开源模型生态中被复用。</p>
-<div class="impact-links"><a href="https://huggingface.co/docs/timm/en/models/eva">timm EVA 模型 ↗</a><a href="https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json">OpenCLIP 模型配置 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://huggingface.co/docs/timm/en/models/eva">timm EVA 模型 <span aria-hidden="true">↗</span></a><a href="https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json">OpenCLIP 模型配置 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>OpenMMLab</strong><span>Model configurations</span></div>
-<span class="impact-venue">ICCV 2019 · CVPR 2019</span>
-<h3>CCNet · Mask Scoring R-CNN</h3>
-<div class="impact-org">OpenMMLab</div>
+<div class="impact-card-heading" id="case-1d9dad28f94c">
+<div class="impact-card-title"><h3>OpenMMLab</h3>
+<div class="impact-project">CCNet · Mask Scoring R-CNN</div>
+<span class="impact-venue">ICCV 2019 · CVPR 2019</span></div>
+<div class="impact-evidence-visual"><strong>OpenMMLab</strong><span>Model configurations</span></div>
+</div>
 <p>OpenMMLab 的 MMSegmentation 和 MMDetection 工具库分别集成 CCNet 和 Mask Scoring R-CNN，提供可复用的视觉算法组件。</p>
-<div class="impact-links"><a href="https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet">MMSegmentation CCNet ↗</a><a href="https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn">MMDetection Mask Scoring R-CNN ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet">MMSegmentation CCNet <span aria-hidden="true">↗</span></a><a href="https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn">MMDetection Mask Scoring R-CNN <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>MMTracking</strong><span>ByteTrack · Model zoo</span></div>
-<span class="impact-venue">ECCV 2022</span>
-<h3>ByteTrack</h3>
-<div class="impact-org">OpenMMLab · MMTracking / MMDetection</div>
+<div class="impact-card-heading" id="case-f213fc3baf0f">
+<div class="impact-card-title"><h3>OpenMMLab · MMTracking / MMDetection</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>MMTracking</strong><span>ByteTrack · Model zoo</span></div>
+</div>
 <p>OpenMMLab 的 MMTracking 与 MMDetection 集成 ByteTrack，提供官方算法实现、模型库条目和预训练权重。</p>
-<div class="impact-links"><a href="https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/bytetrack/README.md">MMTracking 模型文档 ↗</a><a href="https://github.com/open-mmlab/mmdetection/blob/main/configs/bytetrack/README.md">MMDetection 模型文档 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/bytetrack/README.md">MMTracking 模型文档 <span aria-hidden="true">↗</span></a><a href="https://github.com/open-mmlab/mmdetection/blob/main/configs/bytetrack/README.md">MMDetection 模型文档 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/vim.png" alt="Vision Mamba 原研究示意图" loading="lazy" decoding="async"><figcaption>Vision Mamba 原研究示意图</figcaption></figure>
-<span class="impact-venue">ICML 2024</span>
-<h3>Vision Mamba</h3>
-<div class="impact-org">AMD ROCm</div>
+<div class="impact-card-heading" id="case-cd88f6c1fe0b">
+<div class="impact-card-title"><h3>AMD ROCm</h3>
+<div class="impact-project">Vision Mamba</div>
+<span class="impact-venue">ICML 2024</span></div>
+<figure class="impact-media"><a href="res/proj/vim.png" target="_blank" rel="noopener" aria-label="查看原研究图: Vision Mamba 原研究示意图"><img src="res/proj/vim.png" alt="Vision Mamba 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>AMD 发布了基于 ROCm 的 Vision Mamba 参考实施指南，将 HUSTVL Vim 代码通过 HIP 运行于 AMD Instinct MI210 GPU，并记录训练、推理和性能评估。这是硬件适配与评测案例，而非量产部署声明。</p>
-<div class="impact-links"><a href="https://rocm.blogs.amd.com/artificial-intelligence/vision-mamba/README.html">AMD ROCm 官方工程文章 ↗</a><a href="https://github.com/hustvl/Vim">原项目 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://rocm.blogs.amd.com/artificial-intelligence/vision-mamba/README.html">AMD ROCm 官方工程文章 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/Vim">原项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><h2 id="impact-heading-2">临床转化</h2><p>临床研究证据与常规部署、监管审批分别表述。</p><div class="impact-grid">
+<section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><div class="impact-section-head"><h2 id="impact-heading-2">临床转化</h2><span>1</span></div><p>临床研究证据与常规部署、监管审批分别表述。</p><div class="impact-grid">
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>1,068</strong><span>Clinical trial participants</span></div>
-<span class="impact-venue">Nature Medicine 2026</span>
-<h3>GenDSA-V2</h3>
-<div class="impact-org">Clinical research partners · Neusoft Medical Systems</div>
+<div class="impact-card-heading" id="case-b794c8485f02">
+<div class="impact-card-title"><h3>Clinical research partners · Neusoft Medical Systems</h3>
+<div class="impact-project">GenDSA-V2</div>
+<span class="impact-venue">Nature Medicine 2026</span></div>
+<div class="impact-evidence-visual"><strong>1,068</strong><span>Clinical trial participants</span></div>
+</div>
 <p>GenDSA-V2 在一项纳入 1,068 名患者的随机对照试验中得到验证，研究目标是降低数字减影血管造影术中的辐射剂量。论文包含临床与医疗设备企业合作者；临床验证不等同于监管审批或常规商业部署。</p>
-<div class="impact-links"><a href="https://doi.org/10.1038/s41591-025-04042-6">临床试验论文 ↗</a><a href="https://github.com/ZrH42/GenDSA-V2">原项目 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://doi.org/10.1038/s41591-025-04042-6">临床试验论文 <span aria-hidden="true">↗</span></a><a href="https://github.com/ZrH42/GenDSA-V2">原项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-3" aria-labelledby="impact-heading-3"><h2 id="impact-heading-3">产业联合研发</h2><p>公开联合研发与代码发布，不等同于量产或商用。</p><div class="impact-grid">
+<section class="impact-section" id="impact-3" aria-labelledby="impact-heading-3"><div class="impact-section-head"><h2 id="impact-heading-3">产业联合研发</h2><span>4</span></div><p>公开联合研发与代码发布，不等同于量产或商用。</p><div class="impact-grid">
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/recogdrive.jpg" alt="ReCogDrive 原研究示意图" loading="lazy" decoding="async"><figcaption>ReCogDrive 原研究示意图</figcaption></figure>
-<span class="impact-venue">ICLR 2026 · arXiv 2026</span>
-<h3>ReCogDrive · UniDriveVLA</h3>
-<div class="impact-org">Xiaomi EV</div>
+<div class="impact-card-heading" id="case-4fa672da86b3">
+<div class="impact-card-title"><h3>Xiaomi EV</h3>
+<div class="impact-project">ReCogDrive · UniDriveVLA</div>
+<span class="impact-venue">ICLR 2026 · arXiv 2026</span></div>
+<figure class="impact-media"><a href="res/proj/recogdrive.jpg" target="_blank" rel="noopener" aria-label="查看原研究图: ReCogDrive 原研究示意图"><img src="res/proj/recogdrive.jpg" alt="ReCogDrive 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>与小米汽车开展自动驾驶视觉语言动作模型联合研究，小米研究 GitHub 仓库公开了相关代码和研究权重。公开证据证明联合研发，不代表已在量产车辆部署。</p>
-<div class="impact-links"><a href="https://github.com/xiaomi-research/recogdrive">ReCogDrive ↗</a><a href="https://github.com/xiaomi-research/UniDriveVLA">UniDriveVLA ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/xiaomi-research/recogdrive">ReCogDrive <span aria-hidden="true">↗</span></a><a href="https://github.com/xiaomi-research/UniDriveVLA">UniDriveVLA <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/vadv2.png" alt="VAD 原研究示意图" loading="lazy" decoding="async"><figcaption>VAD 原研究示意图</figcaption></figure>
-<span class="impact-venue">ICCV 2023 · ICLR 2026 · IJCV 2026</span>
-<h3>VAD · VADv2 · Senna</h3>
-<div class="impact-org">Horizon Robotics</div>
+<div class="impact-card-heading" id="case-bf97beeb4a26">
+<div class="impact-card-title"><h3>Horizon Robotics</h3>
+<div class="impact-project">VAD · VADv2 · Senna</div>
+<span class="impact-venue">ICCV 2023 · ICLR 2026 · IJCV 2026</span></div>
+<figure class="impact-media"><a href="res/proj/vadv2.png" target="_blank" rel="noopener" aria-label="查看原研究图: VAD 原研究示意图"><img src="res/proj/vadv2.png" alt="VAD 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>与地平线联合开展矢量化端到端驾驶表征、概率规划以及视觉语言模型辅助驾驶规划研究。</p>
-<div class="impact-links"><a href="https://github.com/hustvl/VAD">VAD 与 VADv2 ↗</a><a href="https://github.com/hustvl/Senna">Senna ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/hustvl/VAD">VAD 与 VADv2 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/Senna">Senna <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<figure class="impact-media"><img src="res/proj/vtp.jpg" alt="VTP 原研究示意图" loading="lazy" decoding="async"><figcaption>VTP 原研究示意图</figcaption></figure>
-<span class="impact-venue">ECCV 2026</span>
-<h3>VTP</h3>
-<div class="impact-org">MiniMax</div>
+<div class="impact-card-heading" id="case-804f74e31218">
+<div class="impact-card-title"><h3>MiniMax</h3>
+<div class="impact-project">VTP</div>
+<span class="impact-venue">ECCV 2026</span></div>
+<figure class="impact-media"><a href="res/proj/vtp.jpg" target="_blank" rel="noopener" aria-label="查看原研究图: VTP 原研究示意图"><img src="res/proj/vtp.jpg" alt="VTP 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
 <p>与 MiniMax 联合研究面向生成的可扩展视觉 tokenizer 预训练，并通过 MiniMax 官方 GitHub 仓库公开代码和预训练权重。</p>
-<div class="impact-links"><a href="https://github.com/MiniMax-AI/VTP">MiniMax VTP 仓库 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/MiniMax-AI/VTP">MiniMax VTP 仓库 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
-<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>Moebius</strong><span>Joint research</span></div>
-<span class="impact-venue">ECCV 2026</span>
-<h3>Moebius</h3>
-<div class="impact-org">vivo AI Lab</div>
+<div class="impact-card-heading" id="case-5e376f99b22f">
+<div class="impact-card-title"><h3>vivo AI Lab</h3>
+<div class="impact-project">Moebius</div>
+<span class="impact-venue">ECCV 2026</span></div>
+<div class="impact-evidence-visual"><strong>Moebius</strong><span>Joint research</span></div>
+</div>
 <p>与 vivo AI Lab 联合研究轻量高效的图像修复模型，重点降低模型规模与计算开销；研究发布本身不能证明 Moebius 已搭载于某款手机。</p>
-<div class="impact-links"><a href="https://hustvl.github.io/Moebius/">项目及作者单位 ↗</a><a href="https://github.com/hustvl/Moebius">代码 ↗</a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://hustvl.github.io/Moebius/">项目及作者单位 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/Moebius">代码 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
 <!-- IMPACT:END -->

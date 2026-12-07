@@ -360,6 +360,43 @@ Huawei Ascend’s official Driving SDK supports five of our driving models. MapT
 The two first-party Ascend AtomGit documents explicitly record Ascend 950 model support. The GitHub activity page is client-rendered and excluded from the verified capture count. This supplements the existing Huawei case, not a new case.
 
 
+
+## 2026-12-07 — supplemental batch 08
+
+- [Source manifest (JSON)](manifest-2026-12-07-update-08.json): 5/6 original links captured; 0 supplemental sources; 5 pinned GitHub source files.
+- [Evidence digest (PDF)](evidence-digest-2026-12-07-update-08.pdf): one citation card per case.
+- Private bundle: `industry-evidence-2026-12-07-update-08.zip` · SHA-256: `19c3d30aa99382e02ea91a74b47d4f58174616067c9e3b2c39e365b576c949f5`.
+
+### New case
+
+### 27. Turbo-VAED — Sand.ai · SII-GAIR
+
+The open-source daVinci-MagiHuman audio-video generation model integrates Turbo-VAED as a video decoder. Its released inference pipeline calls the Turbo-VAED decoder, and the 1080p example enables it by default. The project explicitly acknowledges Turbo-VAED.
+
+Sand.ai 与 SII-GAIR 联合发布的开源音视频生成模型 daVinci-MagiHuman 集成 Turbo-VAED 作为视频解码器。公开推理代码直接调用该解码器，1080p 示例配置默认启用，并在项目中明确致谢 Turbo-VAED。
+
+- [Official project and acknowledgements](https://github.com/GAIR-NLP/daVinci-MagiHuman) · 2026-12-07T14:33:48+00:00 UTC · Saved · [Pinned source](https://github.com/GAIR-NLP/daVinci-MagiHuman/blob/209209b7086eba2020c5439265221495a8357322/README.md)
+  - Brief source excerpt: “Turbo-VAED”
+- [Released inference pipeline](https://github.com/SandAI-org/daVinci-MagiHuman/blob/main/inference/pipeline/video_generate.py) · 2026-12-07T14:33:48+00:00 UTC · Saved · [Pinned source](https://github.com/SandAI-org/daVinci-MagiHuman/blob/9eb51e31838c04dc4a5beb6ee17d7c00888ecacc/inference/pipeline/video_generate.py)
+  - Brief source excerpt: “self.turbo_vae.decode”
+- [1080p example configuration](https://github.com/GAIR-NLP/daVinci-MagiHuman/blob/main/example/sr_1080p/config.json) · 2026-12-07T14:33:48+00:00 UTC · Saved · [Pinned source](https://github.com/GAIR-NLP/daVinci-MagiHuman/blob/209209b7086eba2020c5439265221495a8357322/example/sr_1080p/config.json)
+  - Brief source excerpt: “"use_turbo_vae": true”
+- [ModelScope model page](https://www.modelscope.cn/models/GAIR/daVinci-MagiHuman) · 2026-12-07T14:33:48+00:00 UTC · Not captured
+
+### 28. MapTRv2 — HYGON · HCU
+
+HYGON's training cookbook lists MapTRv2 as validated on BW1000 and BW1100 HCU platforms. The BW1100 guide documents stable BF16 operation and a recommended eight-card training configuration.
+
+海光 HCU 训练适配文档将 MapTRv2 列为 BW1000 与 BW1100 平台均已验证的模型，BW1100 指南记录了 BF16 稳定运行及推荐的八卡训练配置。
+
+- [HYGON official validated model list](https://github.com/HYGON-AI/train-cookbook-das/blob/main/README.md) · 2026-12-07T14:33:48+00:00 UTC · Saved · [Pinned source](https://github.com/HYGON-AI/train-cookbook-das/blob/a32c884e070a5855821a9528743d8771ab7eda25/README.md)
+  - Brief source excerpt: “Maptrv2”
+- [BW1100 MapTRv2 adaptation guide](https://github.com/HYGON-AI/train-cookbook-das/blob/main/docs/model-framework/mmcv/BW1100/Maptrv2.md) · 2026-12-07T14:33:48+00:00 UTC · Saved · [Pinned source](https://github.com/HYGON-AI/train-cookbook-das/blob/a32c884e070a5855821a9528743d8771ab7eda25/docs/model-framework/mmcv/BW1100/Maptrv2.md)
+  - Brief source excerpt: “MapTRv2 原生支持 BF16，在 HCU 上运行稳定”
+
+Turbo-VAED integration is grounded in the released code and configuration; HYGON documents hardware validation. Neither establishes commercial production deployment.
+
+
 ## Maintenance
 
 1. Update `data/industry.json` for the public site. Verify each new claim against an authoritative source, and distinguish product adoption from collaboration.

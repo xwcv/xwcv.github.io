@@ -1,0 +1,356 @@
+{
+  "schema_version": 1,
+  "archive_date": "2026-12-07",
+  "batch": "update-02",
+  "site": "https://xwcv.github.io/industry.html",
+  "case_count": 4,
+  "source_count": 7,
+  "sources": [
+    {
+      "id": "documentation-sas-com-api-collections-espcdc-v-077-docsets-espcreatewindows-f962a4afc8",
+      "url": "https://documentation.sas.com/api/collections/espcdc/v_077/docsets/espcreatewindows/content/espcreatewindows.pdf?locale=ol#page=128",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Official product manual (pp. 122–125)"
+      ],
+      "web": {
+        "requested_url": "https://documentation.sas.com/api/collections/espcdc/v_077/docsets/espcreatewindows/content/espcreatewindows.pdf?locale=ol#page=128",
+        "final_url": "https://documentation.sas.com/api/collections/espcdc/v_077/docsets/espcreatewindows/content/espcreatewindows.pdf?locale=ol#page=128",
+        "retrieved_at": "2026-12-07T09:38:53+00:00",
+        "http_status": 200,
+        "content_type": "application/pdf;charset=UTF-8",
+        "status": "saved",
+        "file": "snapshots/documentation-sas-com-api-collections-espcdc-v-077-docsets-espcreatewindows-f962a4afc8/original.pdf",
+        "sha256": "9b21d1674fc9f3c65d4522ec4cba3ba23719dbbd610fe3da9961b5dbe548e932",
+        "bytes": 3969897
+      },
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "The Object Tracker window’s ByteTrack method is an implementation of the ByteTrack algorithm"
+        }
+      ]
+    },
+    {
+      "id": "documentation-sas-com-api-collections-espcdc-v-055-docsets-espwn-content-es-4438b32276",
+      "url": "https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "LTS release notes (May 2025)"
+      ],
+      "web": {
+        "requested_url": "https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19",
+        "final_url": "https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19",
+        "retrieved_at": "2026-12-07T09:38:53+00:00",
+        "http_status": 200,
+        "content_type": "application/pdf;charset=UTF-8",
+        "status": "saved",
+        "file": "snapshots/documentation-sas-com-api-collections-espcdc-v-055-docsets-espwn-content-es-4438b32276/original.pdf",
+        "sha256": "ef0e8a5bfb61a39310834d6cf162eb2bfea76b23bb99b5dcfd2a3328670bfa44",
+        "bytes": 1153358
+      }
+    },
+    {
+      "id": "keg-cs-tsinghua-edu-cn-persons-jietang-publications-neurips24-wang-et-al-co-92fa0f2fd7",
+      "url": "https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wang-et-al-CogVLM.pdf#page=4",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "CogVLM paper (Sec. 2.1)"
+      ],
+      "web": {
+        "requested_url": "https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wang-et-al-CogVLM.pdf#page=4",
+        "final_url": "https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wang-et-al-CogVLM.pdf#page=4",
+        "retrieved_at": "2026-12-07T09:38:53+00:00",
+        "http_status": 200,
+        "content_type": "application/pdf",
+        "status": "saved",
+        "file": "snapshots/keg-cs-tsinghua-edu-cn-persons-jietang-publications-neurips24-wang-et-al-co-92fa0f2fd7/original.pdf",
+        "sha256": "78367fdc22bc3f214aee2fbb32c127e2f4ac822af2bf9363710ea2c697d1a24f",
+        "bytes": 13515440
+      },
+      "evidence_fragments": [
+        {
+          "case": 2,
+          "quote": "We utilize pretrained EVA2-CLIP-E"
+        }
+      ]
+    },
+    {
+      "id": "github-com-zai-org-cogvlm-blob-main-readme-md-70c0e635f7",
+      "url": "https://github.com/zai-org/CogVLM/blob/main/README.md",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "Official model repository"
+      ],
+      "web": {
+        "requested_url": "https://github.com/zai-org/CogVLM/blob/main/README.md",
+        "final_url": "https://github.com/zai-org/CogVLM/blob/main/README.md",
+        "retrieved_at": "2026-12-07T09:38:53+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-zai-org-cogvlm-blob-main-readme-md-70c0e635f7/original.html",
+        "sha256": "3fc95b46fb25aa635728faf99dd1e42b76af9cc542aca44bcb49911950dda3f7",
+        "bytes": 375532,
+        "title": "CogVLM/README.md at main · zai-org/CogVLM · GitHub",
+        "reader_file": "snapshots/github-com-zai-org-cogvlm-blob-main-readme-md-70c0e635f7/original.reader.txt",
+        "text_chars": 18973
+      },
+      "github": {
+        "status": "saved",
+        "commit": "f7283b2c8d26cd7f932d9a5f7f5f9307f568195d",
+        "permalink": "https://github.com/zai-org/CogVLM/blob/f7283b2c8d26cd7f932d9a5f7f5f9307f568195d/README.md",
+        "repository": "zai-org/CogVLM",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/zai-org/CogVLM/f7283b2c8d26cd7f932d9a5f7f5f9307f568195d/README.md",
+          "final_url": "https://raw.githubusercontent.com/zai-org/CogVLM/f7283b2c8d26cd7f932d9a5f7f5f9307f568195d/README.md",
+          "retrieved_at": "2026-12-07T09:39:00+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-zai-org-cogvlm-blob-main-readme-md-70c0e635f7/pinned-source.txt",
+          "sha256": "845d0c7f8f13501791a18b61b3f312bdac112273ff742eded3c926b777f0e002",
+          "bytes": 28596
+        }
+      }
+    },
+    {
+      "id": "github-com-nvlabs-eagle-blob-main-eagle-readme-md-79abece877",
+      "url": "https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md",
+      "case_ids": [
+        3
+      ],
+      "labels": [
+        "Eagle official implementation"
+      ],
+      "web": {
+        "requested_url": "https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md",
+        "final_url": "https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md",
+        "retrieved_at": "2026-12-07T09:38:53+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-nvlabs-eagle-blob-main-eagle-readme-md-79abece877/original.html",
+        "sha256": "8d5be2d299e2d33b6ea80255918739f276fb43dbecf3596314a7a83339573caf",
+        "bytes": 373459,
+        "title": "Eagle/Eagle/README.md at main · NVlabs/Eagle · GitHub",
+        "reader_file": "snapshots/github-com-nvlabs-eagle-blob-main-eagle-readme-md-79abece877/original.reader.txt",
+        "text_chars": 14280
+      },
+      "github": {
+        "status": "saved",
+        "commit": "06edcff802dbdd167d196c7a1c5b44929e07d951",
+        "permalink": "https://github.com/NVlabs/EAGLE/blob/06edcff802dbdd167d196c7a1c5b44929e07d951/Eagle/README.md",
+        "repository": "NVlabs/EAGLE",
+        "path": "Eagle/README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/NVlabs/EAGLE/06edcff802dbdd167d196c7a1c5b44929e07d951/Eagle/README.md",
+          "final_url": "https://raw.githubusercontent.com/NVlabs/EAGLE/06edcff802dbdd167d196c7a1c5b44929e07d951/Eagle/README.md",
+          "retrieved_at": "2026-12-07T09:39:00+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-nvlabs-eagle-blob-main-eagle-readme-md-79abece877/pinned-source.txt",
+          "sha256": "b5d351d7b0aa4c6a598b404ee730cd0b3fc9f39655d77a5ae49c98de65355911",
+          "bytes": 21524
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 3,
+          "quote": "Please provide the pretrained model weights for EVA-02 vision tower pretrained on detection task."
+        }
+      ]
+    },
+    {
+      "id": "rocm-blogs-amd-com-artificial-intelligence-vision-mamba-readme-html-41ed321aaa",
+      "url": "https://rocm.blogs.amd.com/artificial-intelligence/vision-mamba/README.html",
+      "case_ids": [
+        4
+      ],
+      "labels": [
+        "AMD official ROCm engineering article"
+      ],
+      "web": {
+        "requested_url": "https://rocm.blogs.amd.com/artificial-intelligence/vision-mamba/README.html",
+        "final_url": "https://rocm.blogs.amd.com/artificial-intelligence/vision-mamba/README.html",
+        "retrieved_at": "2026-12-07T09:38:53+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/rocm-blogs-amd-com-artificial-intelligence-vision-mamba-readme-html-41ed321aaa/original.html",
+        "sha256": "ac179f85df61ce079f0f6cc5cf9c7d74c6a59168903fa4e967f6d1f5c16063c5",
+        "bytes": 102750,
+        "title": "Vision Mamba on AMD GPU with ROCm — ROCm Blogs",
+        "reader_file": "snapshots/rocm-blogs-amd-com-artificial-intelligence-vision-mamba-readme-html-41ed321aaa/original.reader.txt",
+        "text_chars": 17843
+      },
+      "evidence_fragments": [
+        {
+          "case": 4,
+          "quote": "Vision Mamba on AMD GPU with ROCm"
+        }
+      ]
+    },
+    {
+      "id": "github-com-hustvl-vim-d9bdf408cf",
+      "url": "https://github.com/hustvl/Vim",
+      "case_ids": [
+        4
+      ],
+      "labels": [
+        "Original project"
+      ],
+      "web": {
+        "requested_url": "https://github.com/hustvl/Vim",
+        "final_url": "https://github.com/hustvl/Vim",
+        "retrieved_at": "2026-12-07T09:38:57+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-hustvl-vim-d9bdf408cf/original.html",
+        "sha256": "92afb1d46067e06ef558c9fe447543bee48ef2ebf69b20ca6822ee4c55e1f96a",
+        "bytes": 257262,
+        "title": "GitHub - hustvl/Vim: [ICML 2024] Vision Mamba: Efficient Visual Representation Learning with Bidirectional State Space Model · GitHub",
+        "reader_file": "snapshots/github-com-hustvl-vim-d9bdf408cf/original.reader.txt",
+        "text_chars": 5387
+      },
+      "github": {
+        "status": "saved",
+        "commit": "dd0358ad1e42701f22afbefa0717cc8825cf9f45",
+        "permalink": "https://github.com/hustvl/Vim/blob/dd0358ad1e42701f22afbefa0717cc8825cf9f45/README.md",
+        "repository": "hustvl/Vim",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/hustvl/Vim/dd0358ad1e42701f22afbefa0717cc8825cf9f45/README.md",
+          "final_url": "https://raw.githubusercontent.com/hustvl/Vim/dd0358ad1e42701f22afbefa0717cc8825cf9f45/README.md",
+          "retrieved_at": "2026-12-07T09:39:02+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-hustvl-vim-d9bdf408cf/pinned-source.txt",
+          "sha256": "b7fd237a4783e8e1eaa19c4e2de864e2bfdba152685ced9e48ec0564ace58b4a",
+          "bytes": 6284
+        }
+      }
+    }
+  ],
+  "capture_method": "Unauthenticated HTTPS retrieval (HTML response body or published file), with derived reader text; GitHub file content also pinned to current commit. Images/scripts/stylesheets/embedded media not fetched separately. Not a notarized timestamp.",
+  "coverage": {
+    "linked_sources_saved": 7,
+    "linked_sources_total": 7,
+    "supplementary_sources_saved": 0,
+    "github_pins_saved": 3
+  },
+  "archive_bundle": {
+    "name": "industry-evidence-2026-12-07-update-02.zip",
+    "sha256": "b40feee22ed6c61a76963b20fbe674fc37bcf4a9d0c5b1dd7d61c65098de9f38",
+    "storage": "Private GitHub archive",
+    "bytes": 18214551
+  },
+  "cases": [
+    {
+      "group": 0,
+      "project": "ByteTrack",
+      "venue": "ECCV 2022",
+      "org": "SAS",
+      "en": "SAS Event Stream Processing added ByteTrack as an Object Tracker method in its May 2025 LTS release. Its product manual documents the implementation and recommends it over the IoU method in most cases.",
+      "zh": "SAS Event Stream Processing 于 2025 年 5 月长期支持版本将 ByteTrack 纳入 Object Tracker 模块。官方产品手册明确说明其实现，并推荐在大多数情形下使用 ByteTrack 而非 IoU 方法。",
+      "sources": [
+        [
+          "Official product manual (pp. 122–125)",
+          "官方产品手册（第122–125页）",
+          "https://documentation.sas.com/api/collections/espcdc/v_077/docsets/espcreatewindows/content/espcreatewindows.pdf?locale=ol#page=128"
+        ],
+        [
+          "LTS release notes (May 2025)",
+          "长期支持版本公告（2025年5月）",
+          "https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19"
+        ]
+      ],
+      "archive_case_id": "5c339ccc8c43",
+      "source_ids": [
+        "documentation-sas-com-api-collections-espcdc-v-077-docsets-espcreatewindows-f962a4afc8",
+        "documentation-sas-com-api-collections-espcdc-v-055-docsets-espwn-content-es-4438b32276"
+      ]
+    },
+    {
+      "group": 0,
+      "project": "EVA-02",
+      "venue": "Image and Vision Computing 2024",
+      "org": "Zhipu AI · Tsinghua University",
+      "en": "The publicly released CogVLM-17B uses a pretrained EVA2-CLIP-E visual encoder, as documented in the original paper. This establishes adoption in the released research model, not in later commercial models.",
+      "zh": "智谱 AI 与清华大学公开发布的 CogVLM-17B 使用预训练 EVA2-CLIP-E 视觉编码器，原论文明确记载。证据支持该公开研究模型的采用，不代表后续商业模型同样使用。",
+      "sources": [
+        [
+          "CogVLM paper (Sec. 2.1)",
+          "CogVLM 论文（第2.1节）",
+          "https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wang-et-al-CogVLM.pdf#page=4"
+        ],
+        [
+          "Official model repository",
+          "官方模型仓库",
+          "https://github.com/zai-org/CogVLM/blob/main/README.md"
+        ]
+      ],
+      "archive_case_id": "c57cb0c4bae4",
+      "source_ids": [
+        "keg-cs-tsinghua-edu-cn-persons-jietang-publications-neurips24-wang-et-al-co-92fa0f2fd7",
+        "github-com-zai-org-cogvlm-blob-main-readme-md-70c0e635f7"
+      ]
+    },
+    {
+      "group": 0,
+      "project": "EVA-02",
+      "venue": "Image and Vision Computing 2024",
+      "org": "NVIDIA Research",
+      "en": "NVIDIA Research’s Eagle multimodal model includes an EVA-02 detection-pretrained vision tower. The official implementation provides instructions for obtaining its checkpoint; this is evidence of integration in the released Eagle research model.",
+      "zh": "NVIDIA Research 的 Eagle 多模态模型引入基于检测任务预训练的 EVA-02 视觉分支，官方实现提供对应权重获取说明。这是 Eagle 开放研究模型中的实际集成。",
+      "sources": [
+        [
+          "Eagle official implementation",
+          "Eagle 官方实现",
+          "https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md"
+        ]
+      ],
+      "archive_case_id": "8796ab6502f3",
+      "source_ids": [
+        "github-com-nvlabs-eagle-blob-main-eagle-readme-md-79abece877"
+      ]
+    },
+    {
+      "group": 1,
+      "project": "Vision Mamba",
+      "venue": "ICML 2024",
+      "org": "AMD ROCm",
+      "en": "AMD published a Vision Mamba reference implementation guide running the HUSTVL Vim code with HIP on AMD Instinct MI210 GPUs, documenting training, inference and performance evaluation under ROCm. It is a hardware-porting and evaluation case, not a claim of production deployment.",
+      "zh": "AMD 发布了基于 ROCm 的 Vision Mamba 参考实施指南，将 HUSTVL Vim 代码通过 HIP 运行于 AMD Instinct MI210 GPU，并记录训练、推理和性能评估。这是硬件适配与评测案例，而非量产部署声明。",
+      "sources": [
+        [
+          "AMD official ROCm engineering article",
+          "AMD ROCm 官方工程文章",
+          "https://rocm.blogs.amd.com/artificial-intelligence/vision-mamba/README.html"
+        ],
+        [
+          "Original project",
+          "原项目",
+          "https://github.com/hustvl/Vim"
+        ]
+      ],
+      "archive_case_id": "cd88f6c1fe0b",
+      "source_ids": [
+        "rocm-blogs-amd-com-artificial-intelligence-vision-mamba-readme-html-41ed321aaa",
+        "github-com-hustvl-vim-d9bdf408cf"
+      ]
+    }
+  ]
+}

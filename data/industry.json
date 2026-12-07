@@ -308,5 +308,80 @@
         "https://github.com/hustvl/Moebius"
       ]
     ]
+  },
+  {
+    "group": 0,
+    "project": "ByteTrack",
+    "venue": "ECCV 2022",
+    "org": "SAS",
+    "en": "SAS Event Stream Processing added ByteTrack as an Object Tracker method in its May 2025 LTS release. Its product manual documents the implementation and recommends it over the IoU method in most cases.",
+    "zh": "SAS Event Stream Processing 于 2025 年 5 月长期支持版本将 ByteTrack 纳入 Object Tracker 模块。官方产品手册明确说明其实现，并推荐在大多数情形下使用 ByteTrack 而非 IoU 方法。",
+    "sources": [
+      [
+        "Official product manual (pp. 122–125)",
+        "官方产品手册（第122–125页）",
+        "https://documentation.sas.com/api/collections/espcdc/v_077/docsets/espcreatewindows/content/espcreatewindows.pdf?locale=ol#page=128"
+      ],
+      [
+        "LTS release notes (May 2025)",
+        "长期支持版本公告（2025年5月）",
+        "https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19"
+      ]
+    ]
+  },
+  {
+    "group": 0,
+    "project": "EVA-02",
+    "venue": "Image and Vision Computing 2024",
+    "org": "Zhipu AI · Tsinghua University",
+    "en": "The publicly released CogVLM-17B uses a pretrained EVA2-CLIP-E visual encoder, as documented in the original paper. This establishes adoption in the released research model, not in later commercial models.",
+    "zh": "智谱 AI 与清华大学公开发布的 CogVLM-17B 使用预训练 EVA2-CLIP-E 视觉编码器，原论文明确记载。证据支持该公开研究模型的采用，不代表后续商业模型同样使用。",
+    "sources": [
+      [
+        "CogVLM paper (Sec. 2.1)",
+        "CogVLM 论文（第2.1节）",
+        "https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wang-et-al-CogVLM.pdf#page=4"
+      ],
+      [
+        "Official model repository",
+        "官方模型仓库",
+        "https://github.com/zai-org/CogVLM/blob/main/README.md"
+      ]
+    ]
+  },
+  {
+    "group": 0,
+    "project": "EVA-02",
+    "venue": "Image and Vision Computing 2024",
+    "org": "NVIDIA Research",
+    "en": "NVIDIA Research’s Eagle multimodal model includes an EVA-02 detection-pretrained vision tower. The official implementation provides instructions for obtaining its checkpoint; this is evidence of integration in the released Eagle research model.",
+    "zh": "NVIDIA Research 的 Eagle 多模态模型引入基于检测任务预训练的 EVA-02 视觉分支，官方实现提供对应权重获取说明。这是 Eagle 开放研究模型中的实际集成。",
+    "sources": [
+      [
+        "Eagle official implementation",
+        "Eagle 官方实现",
+        "https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md"
+      ]
+    ]
+  },
+  {
+    "group": 1,
+    "project": "Vision Mamba",
+    "venue": "ICML 2024",
+    "org": "AMD ROCm",
+    "en": "AMD published a Vision Mamba reference implementation guide running the HUSTVL Vim code with HIP on AMD Instinct MI210 GPUs, documenting training, inference and performance evaluation under ROCm. It is a hardware-porting and evaluation case, not a claim of production deployment.",
+    "zh": "AMD 发布了基于 ROCm 的 Vision Mamba 参考实施指南，将 HUSTVL Vim 代码通过 HIP 运行于 AMD Instinct MI210 GPU，并记录训练、推理和性能评估。这是硬件适配与评测案例，而非量产部署声明。",
+    "sources": [
+      [
+        "AMD official ROCm engineering article",
+        "AMD ROCm 官方工程文章",
+        "https://rocm.blogs.amd.com/artificial-intelligence/vision-mamba/README.html"
+      ],
+      [
+        "Original project",
+        "原项目",
+        "https://github.com/hustvl/Vim"
+      ]
+    ]
   }
 ]

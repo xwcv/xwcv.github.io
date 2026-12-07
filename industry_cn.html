@@ -62,8 +62,8 @@
 <p>精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发案例。每条案例附原始出处，区分产品采用、工程参考、临床验证与合作研究。</p>
 <!-- IMPACT:START -->
 <div class="impact-stats" aria-label="按证据分类">
-<a href="#impact-0"><span>产品与模型集成 · 3</span></a>
-<a href="#impact-1"><span>工程工具链与参考实现 · 7</span></a>
+<a href="#impact-0"><span>产品与模型集成 · 6</span></a>
+<a href="#impact-1"><span>工程工具链与参考实现 · 8</span></a>
 <a href="#impact-2"><span>临床转化 · 1</span></a>
 <a href="#impact-3"><span>产业联合研发 · 4</span></a>
 </div>
@@ -89,6 +89,27 @@
 <div class="impact-org">Salesforce Research</div>
 <p>Salesforce Research 发布的 LAVIS 中 BLIP-2 实现使用 EVA 视觉编码器，为视觉语言模型提供图像表征。</p>
 <div class="impact-links"><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py">BLIP-2 实现 ↗</a><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py">EVA 编码器实现 ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">ECCV 2022</span>
+<h3>ByteTrack</h3>
+<div class="impact-org">SAS</div>
+<p>SAS Event Stream Processing 于 2025 年 5 月长期支持版本将 ByteTrack 纳入 Object Tracker 模块。官方产品手册明确说明其实现，并推荐在大多数情形下使用 ByteTrack 而非 IoU 方法。</p>
+<div class="impact-links"><a href="https://documentation.sas.com/api/collections/espcdc/v_077/docsets/espcreatewindows/content/espcreatewindows.pdf?locale=ol#page=128">官方产品手册（第122–125页） ↗</a><a href="https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19">长期支持版本公告（2025年5月） ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">Image and Vision Computing 2024</span>
+<h3>EVA-02</h3>
+<div class="impact-org">Zhipu AI · Tsinghua University</div>
+<p>智谱 AI 与清华大学公开发布的 CogVLM-17B 使用预训练 EVA2-CLIP-E 视觉编码器，原论文明确记载。证据支持该公开研究模型的采用，不代表后续商业模型同样使用。</p>
+<div class="impact-links"><a href="https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wang-et-al-CogVLM.pdf#page=4">CogVLM 论文（第2.1节） ↗</a><a href="https://github.com/zai-org/CogVLM/blob/main/README.md">官方模型仓库 ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">Image and Vision Computing 2024</span>
+<h3>EVA-02</h3>
+<div class="impact-org">NVIDIA Research</div>
+<p>NVIDIA Research 的 Eagle 多模态模型引入基于检测任务预训练的 EVA-02 视觉分支，官方实现提供对应权重获取说明。这是 Eagle 开放研究模型中的实际集成。</p>
+<div class="impact-links"><a href="https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md">Eagle 官方实现 ↗</a></div>
 </article>
 </div></section>
 <section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><h2 id="impact-heading-1">工程工具链与参考实现</h2><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
@@ -140,6 +161,13 @@
 <div class="impact-org">OpenMMLab</div>
 <p>OpenMMLab 的 MMSegmentation 和 MMDetection 工具库分别集成 CCNet 和 Mask Scoring R-CNN，提供可复用的视觉算法组件。</p>
 <div class="impact-links"><a href="https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet">MMSegmentation CCNet ↗</a><a href="https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn">MMDetection Mask Scoring R-CNN ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">ICML 2024</span>
+<h3>Vision Mamba</h3>
+<div class="impact-org">AMD ROCm</div>
+<p>AMD 发布了基于 ROCm 的 Vision Mamba 参考实施指南，将 HUSTVL Vim 代码通过 HIP 运行于 AMD Instinct MI210 GPU，并记录训练、推理和性能评估。这是硬件适配与评测案例，而非量产部署声明。</p>
+<div class="impact-links"><a href="https://rocm.blogs.amd.com/artificial-intelligence/vision-mamba/README.html">AMD ROCm 官方工程文章 ↗</a><a href="https://github.com/hustvl/Vim">原项目 ↗</a></div>
 </article>
 </div></section>
 <section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><h2 id="impact-heading-2">临床转化</h2><p>临床研究证据与常规部署、监管审批分别表述。</p><div class="impact-grid">

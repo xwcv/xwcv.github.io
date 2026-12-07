@@ -1,0 +1,1726 @@
+{
+  "schema_version": 1,
+  "archive_date": "2026-12-07",
+  "site": "https://xwcv.github.io/industry.html",
+  "case_count": 15,
+  "source_count": 35,
+  "sources": [
+    {
+      "id": "docs-cnaps-ai-moebius-2c199ca7ca",
+      "url": "https://docs.cnaps.ai/moebius",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Product documentation"
+      ],
+      "web": {
+        "requested_url": "https://docs.cnaps.ai/moebius",
+        "final_url": "https://docs.cnaps.ai/moebius",
+        "retrieved_at": "2026-12-07T09:15:03+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/docs-cnaps-ai-moebius-2c199ca7ca/original.html",
+        "sha256": "227a85fa46e9d0c5ec2167715ef7d0e83a90a97f00752fbffe31c29bec6d235e",
+        "bytes": 399853,
+        "title": "Moebius Removal With Automatic Masks — No Painting | CNAPS Studio",
+        "reader_file": "snapshots/docs-cnaps-ai-moebius-2c199ca7ca/original.reader.txt",
+        "text_chars": 9449
+      },
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "Moebius is a lightweight image inpainting model from HUST Vision Lab and VIVO AI Lab (ECCV 2026)."
+        }
+      ]
+    },
+    {
+      "id": "docs-cnaps-ai-release-note-v1-2-0-383fda1001",
+      "url": "https://docs.cnaps.ai/release-note/v1-2-0",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Release notes"
+      ],
+      "web": {
+        "requested_url": "https://docs.cnaps.ai/release-note/v1-2-0",
+        "final_url": "https://docs.cnaps.ai/release-note/v1-2-0",
+        "retrieved_at": "2026-12-07T09:15:03+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/docs-cnaps-ai-release-note-v1-2-0-383fda1001/original.html",
+        "sha256": "d788533949804399385b62fcb4d1ae2a7ee5b0d3eed532284a615ee146b5de5b",
+        "bytes": 340053,
+        "title": "CNAPS Studio v1.2.0 — Redesign & Audio Release",
+        "reader_file": "snapshots/docs-cnaps-ai-release-note-v1-2-0-383fda1001/original.reader.txt",
+        "text_chars": 7334
+      }
+    },
+    {
+      "id": "hustvl-github-io-moebius-616d8a1b7f",
+      "url": "https://hustvl.github.io/Moebius/",
+      "case_ids": [
+        1,
+        15
+      ],
+      "labels": [
+        "Original project",
+        "Project and affiliations"
+      ],
+      "web": {
+        "requested_url": "https://hustvl.github.io/Moebius/",
+        "final_url": "https://hustvl.github.io/Moebius/",
+        "retrieved_at": "2026-12-07T09:15:03+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/hustvl-github-io-moebius-616d8a1b7f/original.html",
+        "sha256": "c5695ddceb530ead5603995537079dfd5c46f3e4d97506e282b3942bded5a482",
+        "bytes": 47127,
+        "title": "Moebius Project Page Moebius: 0.2B Lightweight Image Inpainting Framework with 10B-Level Performance",
+        "reader_file": "snapshots/hustvl-github-io-moebius-616d8a1b7f/original.reader.txt",
+        "text_chars": 5387
+      },
+      "evidence_fragments": [
+        {
+          "case": 15,
+          "quote": "VIVO AI Lab"
+        }
+      ]
+    },
+    {
+      "id": "huggingface-co-jinaai-jina-clip-v2-b8e4f73f42",
+      "url": "https://huggingface.co/jinaai/jina-clip-v2",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "Model card & API"
+      ],
+      "web": {
+        "requested_url": "https://huggingface.co/jinaai/jina-clip-v2",
+        "final_url": "https://huggingface.co/jinaai/jina-clip-v2",
+        "retrieved_at": "2026-12-07T09:15:03+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/huggingface-co-jinaai-jina-clip-v2-b8e4f73f42/original.html",
+        "sha256": "6b5882edb3de6646b4f709396ce7f4453b673b70cdd0b0a1282fe2a7a3bc8994",
+        "bytes": 303330,
+        "title": "jinaai/jina-clip-v2 · Hugging Face",
+        "reader_file": "snapshots/huggingface-co-jinaai-jina-clip-v2-b8e4f73f42/original.reader.txt",
+        "text_chars": 14355
+      },
+      "evidence_fragments": [
+        {
+          "case": 2,
+          "quote": "the vision encoder EVA02-L14 (an efficient vision Transformer developed by BAAI)."
+        }
+      ]
+    },
+    {
+      "id": "github-com-baaivision-eva-0093214c5d",
+      "url": "https://github.com/baaivision/EVA",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "Original project"
+      ],
+      "web": {
+        "requested_url": "https://github.com/baaivision/EVA",
+        "final_url": "https://github.com/baaivision/EVA",
+        "retrieved_at": "2026-12-07T09:15:03+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-baaivision-eva-0093214c5d/original.html",
+        "sha256": "156f2c91d2360f6ba90d6dbc57078df645cd7bcfd409ee5d809a12252458a50f",
+        "bytes": 219258,
+        "title": "GitHub - baaivision/EVA: EVA Series: Visual Representation Fantasies from BAAI · GitHub",
+        "reader_file": "snapshots/github-com-baaivision-eva-0093214c5d/original.reader.txt",
+        "text_chars": 1878
+      },
+      "github": {
+        "status": "saved",
+        "commit": "5623d08bb08a8268c7bc18e1d9b8b4bd651fe4d9",
+        "permalink": "https://github.com/baaivision/EVA/blob/5623d08bb08a8268c7bc18e1d9b8b4bd651fe4d9/README.md",
+        "repository": "baaivision/EVA",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/baaivision/EVA/5623d08bb08a8268c7bc18e1d9b8b4bd651fe4d9/README.md",
+          "final_url": "https://raw.githubusercontent.com/baaivision/EVA/5623d08bb08a8268c7bc18e1d9b8b4bd651fe4d9/README.md",
+          "retrieved_at": "2026-12-07T09:15:10+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-baaivision-eva-0093214c5d/pinned-source.txt",
+          "sha256": "a89da83948bfa8b9989a4036742b64e7740a5c54d57887a50ab7ba9a177dac4a",
+          "bytes": 1886
+        }
+      }
+    },
+    {
+      "id": "github-com-salesforce-lavis-blob-main-lavis-models-blip2-models-blip2-py-9df5decd45",
+      "url": "https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py",
+      "case_ids": [
+        3
+      ],
+      "labels": [
+        "LAVIS BLIP-2 implementation"
+      ],
+      "web": {
+        "requested_url": "https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py",
+        "final_url": "https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py",
+        "retrieved_at": "2026-12-07T09:15:03+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-salesforce-lavis-blob-main-lavis-models-blip2-models-blip2-py-9df5decd45/original.html",
+        "sha256": "8d73a6f581df01bdcb877f44b0e18508cc2c36fc191846061f00ead510600d46",
+        "bytes": 375082,
+        "title": "LAVIS/lavis/models/blip2_models/blip2.py at main · salesforce/LAVIS · GitHub",
+        "reader_file": "snapshots/github-com-salesforce-lavis-blob-main-lavis-models-blip2-models-blip2-py-9df5decd45/original.reader.txt",
+        "text_chars": 10557
+      },
+      "github": {
+        "status": "saved",
+        "commit": "05cb670f47296522e24e7727e366b4a997d28582",
+        "permalink": "https://github.com/salesforce/LAVIS/blob/05cb670f47296522e24e7727e366b4a997d28582/lavis/models/blip2_models/blip2.py",
+        "repository": "salesforce/LAVIS",
+        "path": "lavis/models/blip2_models/blip2.py",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/salesforce/LAVIS/05cb670f47296522e24e7727e366b4a997d28582/lavis/models/blip2_models/blip2.py",
+          "final_url": "https://raw.githubusercontent.com/salesforce/LAVIS/05cb670f47296522e24e7727e366b4a997d28582/lavis/models/blip2_models/blip2.py",
+          "retrieved_at": "2026-12-07T09:15:11+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-salesforce-lavis-blob-main-lavis-models-blip2-models-blip2-py-9df5decd45/pinned-source.txt",
+          "sha256": "265755bbb90884e2906219816a834458fd7bcfb0b15d1490acca29423e5d512e",
+          "bytes": 11260
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 3,
+          "quote": "create_eva_vit_g"
+        }
+      ]
+    },
+    {
+      "id": "github-com-salesforce-lavis-blob-main-lavis-models-eva-vit-py-8273c45f52",
+      "url": "https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py",
+      "case_ids": [
+        3
+      ],
+      "labels": [
+        "EVA encoder implementation"
+      ],
+      "web": {
+        "requested_url": "https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py",
+        "final_url": "https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py",
+        "retrieved_at": "2026-12-07T09:15:06+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-salesforce-lavis-blob-main-lavis-models-eva-vit-py-8273c45f52/original.html",
+        "sha256": "78ad60816b7abfebd4797285ccea7b8047833846c8d6b137444985769abbff22",
+        "bytes": 513589,
+        "title": "LAVIS/lavis/models/eva_vit.py at main · salesforce/LAVIS · GitHub",
+        "reader_file": "snapshots/github-com-salesforce-lavis-blob-main-lavis-models-eva-vit-py-8273c45f52/original.reader.txt",
+        "text_chars": 18722
+      },
+      "github": {
+        "status": "saved",
+        "commit": "05cb670f47296522e24e7727e366b4a997d28582",
+        "permalink": "https://github.com/salesforce/LAVIS/blob/05cb670f47296522e24e7727e366b4a997d28582/lavis/models/eva_vit.py",
+        "repository": "salesforce/LAVIS",
+        "path": "lavis/models/eva_vit.py",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/salesforce/LAVIS/05cb670f47296522e24e7727e366b4a997d28582/lavis/models/eva_vit.py",
+          "final_url": "https://raw.githubusercontent.com/salesforce/LAVIS/05cb670f47296522e24e7727e366b4a997d28582/lavis/models/eva_vit.py",
+          "retrieved_at": "2026-12-07T09:15:11+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-salesforce-lavis-blob-main-lavis-models-eva-vit-py-8273c45f52/pinned-source.txt",
+          "sha256": "21c0aa5d1ec7e3e8d94cd98fac643b472864fdeb051b43706636c12e7ed863e5",
+          "bytes": 20008
+        }
+      }
+    },
+    {
+      "id": "docs-ultralytics-com-modes-track-864f328a68",
+      "url": "https://docs.ultralytics.com/modes/track",
+      "case_ids": [
+        4
+      ],
+      "labels": [
+        "Ultralytics tracking docs"
+      ],
+      "web": {
+        "requested_url": "https://docs.ultralytics.com/modes/track",
+        "final_url": "https://docs.ultralytics.com/modes/track",
+        "retrieved_at": "2026-12-07T09:15:06+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/docs-ultralytics-com-modes-track-864f328a68/original.html",
+        "sha256": "2841d1a23315df77f215bf0873509abf0ff11479da61387ab2bda4e033a91d3e",
+        "bytes": 1015833,
+        "title": "YOLO Multi-Object Tracking in Video | Ultralytics GitHub OpenAI Claude Google Kimi GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub",
+        "reader_file": "snapshots/docs-ultralytics-com-modes-track-864f328a68/original.reader.txt",
+        "text_chars": 58992
+      }
+    },
+    {
+      "id": "supervision-roboflow-com-latest-how-to-track-objects-013b5ad60b",
+      "url": "https://supervision.roboflow.com/latest/how_to/track_objects/",
+      "case_ids": [
+        4
+      ],
+      "labels": [
+        "Roboflow Supervision"
+      ],
+      "web": {
+        "requested_url": "https://supervision.roboflow.com/latest/how_to/track_objects/",
+        "final_url": "https://supervision.roboflow.com/latest/how_to/track_objects/",
+        "retrieved_at": "2026-12-07T09:15:06+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/supervision-roboflow-com-latest-how-to-track-objects-013b5ad60b/original.html",
+        "sha256": "89f8ddfc261dd4242f3f6feb9819f51da994d0098b316859e1ef214d1beac096",
+        "bytes": 332408,
+        "title": "Track Objects on Video - Supervision",
+        "reader_file": "snapshots/supervision-roboflow-com-latest-how-to-track-objects-013b5ad60b/original.reader.txt",
+        "text_chars": 34121
+      },
+      "evidence_fragments": [
+        {
+          "case": 4,
+          "quote": "which provides ByteTrackTracker"
+        }
+      ]
+    },
+    {
+      "id": "github-com-foundationvision-bytetrack-c8d8250e00",
+      "url": "https://github.com/FoundationVision/ByteTrack",
+      "case_ids": [
+        4
+      ],
+      "labels": [
+        "Original project"
+      ],
+      "web": {
+        "requested_url": "https://github.com/FoundationVision/ByteTrack",
+        "final_url": "https://github.com/FoundationVision/ByteTrack",
+        "retrieved_at": "2026-12-07T09:15:06+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-foundationvision-bytetrack-c8d8250e00/original.html",
+        "sha256": "0c5d5f941e399dbd85d082a355e0d7096f1fa8ad19729ed1f3e586f67bf0d20c",
+        "bytes": 341134,
+        "title": "GitHub - FoundationVision/ByteTrack: [ECCV 2022] ByteTrack: Multi-Object Tracking by Associating Every Detection Box · GitHub",
+        "reader_file": "snapshots/github-com-foundationvision-bytetrack-c8d8250e00/original.reader.txt",
+        "text_chars": 10565
+      },
+      "github": {
+        "status": "saved",
+        "commit": "d1bf0191adff59bc8fcfeaa0b33d3d1642552a99",
+        "permalink": "https://github.com/FoundationVision/ByteTrack/blob/d1bf0191adff59bc8fcfeaa0b33d3d1642552a99/README.md",
+        "repository": "FoundationVision/ByteTrack",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/FoundationVision/ByteTrack/d1bf0191adff59bc8fcfeaa0b33d3d1642552a99/README.md",
+          "final_url": "https://raw.githubusercontent.com/FoundationVision/ByteTrack/d1bf0191adff59bc8fcfeaa0b33d3d1642552a99/README.md",
+          "retrieved_at": "2026-12-07T09:15:15+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-foundationvision-bytetrack-c8d8250e00/pinned-source.txt",
+          "sha256": "126d307a421e4421aa9d3917e7849d1cf63c95f7b36864e1ca92a9d1a451c247",
+          "bytes": 15448
+        }
+      }
+    },
+    {
+      "id": "aws-amazon-com-blogs-machine-learning-implement-a-multi-object-tracking-sol-0c3369a03d",
+      "url": "https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/",
+      "case_ids": [
+        5
+      ],
+      "labels": [
+        "AWS technical article"
+      ],
+      "web": {
+        "requested_url": "https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/",
+        "final_url": "https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/",
+        "retrieved_at": "2026-12-07T09:15:08+00:00",
+        "http_status": 403,
+        "content_type": "text/html; charset=utf-8",
+        "status": "failed",
+        "error": "HTTP 403"
+      }
+    },
+    {
+      "id": "github-com-paddlepaddle-paddledetection-blob-release-2-9-configs-mot-readme-bd955d0c19",
+      "url": "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/mot/README.md",
+      "case_ids": [
+        6
+      ],
+      "labels": [
+        "PP-Tracking documentation"
+      ],
+      "web": {
+        "requested_url": "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/mot/README.md",
+        "final_url": "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/mot/README.md",
+        "retrieved_at": "2026-12-07T09:15:09+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-paddlepaddle-paddledetection-blob-release-2-9-configs-mot-readme-bd955d0c19/original.html",
+        "sha256": "b1defba9822a80423dfb0677ce3e28e38a269d5b2b08107b63fc32d15d315cdf",
+        "bytes": 311887,
+        "title": "PaddleDetection/configs/mot/README.md at release/2.9 · PaddlePaddle/PaddleDetection · GitHub",
+        "reader_file": "snapshots/github-com-paddlepaddle-paddledetection-blob-release-2-9-configs-mot-readme-bd955d0c19/original.reader.txt",
+        "text_chars": 7726
+      },
+      "github": {
+        "status": "saved",
+        "commit": "b25522a0f4bde8c80603f3ba5e3472059972e3b5",
+        "permalink": "https://github.com/PaddlePaddle/PaddleDetection/blob/b25522a0f4bde8c80603f3ba5e3472059972e3b5/configs/mot/README.md",
+        "repository": "PaddlePaddle/PaddleDetection",
+        "path": "configs/mot/README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/b25522a0f4bde8c80603f3ba5e3472059972e3b5/configs/mot/README.md",
+          "final_url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/b25522a0f4bde8c80603f3ba5e3472059972e3b5/configs/mot/README.md",
+          "retrieved_at": "2026-12-07T09:15:15+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-paddlepaddle-paddledetection-blob-release-2-9-configs-mot-readme-bd955d0c19/pinned-source.txt",
+          "sha256": "4a86265f2d42b7ac370009b6a19fed69ede3553a77ba686cd05d9ab87e33dd18",
+          "bytes": 14837
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 6,
+          "quote": "FairMOT"
+        }
+      ]
+    },
+    {
+      "id": "github-com-paddlepaddle-paddledetection-blob-release-2-9-deploy-python-read-572f7bf798",
+      "url": "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md",
+      "case_ids": [
+        6
+      ],
+      "labels": [
+        "Deployment documentation"
+      ],
+      "web": {
+        "requested_url": "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md",
+        "final_url": "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md",
+        "retrieved_at": "2026-12-07T09:15:10+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-paddlepaddle-paddledetection-blob-release-2-9-deploy-python-read-572f7bf798/original.html",
+        "sha256": "5f1d1832278aa28f52421e9fe59ca2eb14dd5eae1e83cebfd726d7a9751308c4",
+        "bytes": 232775,
+        "title": "PaddleDetection/deploy/python/README.md at release/2.9 · PaddlePaddle/PaddleDetection · GitHub",
+        "reader_file": "snapshots/github-com-paddlepaddle-paddledetection-blob-release-2-9-deploy-python-read-572f7bf798/original.reader.txt",
+        "text_chars": 4853
+      },
+      "github": {
+        "status": "saved",
+        "commit": "b25522a0f4bde8c80603f3ba5e3472059972e3b5",
+        "permalink": "https://github.com/PaddlePaddle/PaddleDetection/blob/b25522a0f4bde8c80603f3ba5e3472059972e3b5/deploy/python/README.md",
+        "repository": "PaddlePaddle/PaddleDetection",
+        "path": "deploy/python/README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/b25522a0f4bde8c80603f3ba5e3472059972e3b5/deploy/python/README.md",
+          "final_url": "https://raw.githubusercontent.com/PaddlePaddle/PaddleDetection/b25522a0f4bde8c80603f3ba5e3472059972e3b5/deploy/python/README.md",
+          "retrieved_at": "2026-12-07T09:15:18+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-paddlepaddle-paddledetection-blob-release-2-9-deploy-python-read-572f7bf798/pinned-source.txt",
+          "sha256": "3b9f9b9cbc96388aa5386d2b0dd432ffd0bd6b48c493190b165ea6467d38bfc8",
+          "bytes": 8268
+        }
+      }
+    },
+    {
+      "id": "docs-ultralytics-com-models-yolo-world-577ad03db2",
+      "url": "https://docs.ultralytics.com/models/yolo-world",
+      "case_ids": [
+        7
+      ],
+      "labels": [
+        "Ultralytics YOLO-World"
+      ],
+      "web": {
+        "requested_url": "https://docs.ultralytics.com/models/yolo-world",
+        "final_url": "https://docs.ultralytics.com/models/yolo-world",
+        "retrieved_at": "2026-12-07T09:15:13+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/docs-ultralytics-com-models-yolo-world-577ad03db2/original.html",
+        "sha256": "9df1f3da6354b8be49b8e20ef183675193ff639c9908401070c6b15d2eeb47a5",
+        "bytes": 1074627,
+        "title": "YOLO-World Model | Ultralytics GitHub OpenAI Claude Google Kimi GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub GitHub",
+        "reader_file": "snapshots/docs-ultralytics-com-models-yolo-world-577ad03db2/original.reader.txt",
+        "text_chars": 47129
+      },
+      "evidence_fragments": [
+        {
+          "case": 7,
+          "quote": "YOLO-World Model"
+        }
+      ]
+    },
+    {
+      "id": "replicate-com-zsxkib-yolo-world-a64b800d9e",
+      "url": "https://replicate.com/zsxkib/yolo-world",
+      "case_ids": [
+        7
+      ],
+      "labels": [
+        "Community API model"
+      ],
+      "web": {
+        "requested_url": "https://replicate.com/zsxkib/yolo-world",
+        "final_url": "https://replicate.com/zsxkib/yolo-world",
+        "retrieved_at": "2026-12-07T09:15:13+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/replicate-com-zsxkib-yolo-world-a64b800d9e/original.html",
+        "sha256": "909feaa0d066ebecab7c68a423703f70a2fa863a80739d5920798d87d68a12ad",
+        "bytes": 133039,
+        "title": "zsxkib/yolo-world | Run with an API on Replicate",
+        "reader_file": "snapshots/replicate-com-zsxkib-yolo-world-a64b800d9e/original.reader.txt",
+        "text_chars": 5982
+      }
+    },
+    {
+      "id": "github-com-ailab-cvc-yolo-world-5a316ffa88",
+      "url": "https://github.com/AILab-CVC/YOLO-World",
+      "case_ids": [
+        7
+      ],
+      "labels": [
+        "Original project"
+      ],
+      "web": {
+        "requested_url": "https://github.com/AILab-CVC/YOLO-World",
+        "final_url": "https://github.com/AILab-CVC/YOLO-World",
+        "retrieved_at": "2026-12-07T09:15:13+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-ailab-cvc-yolo-world-5a316ffa88/original.html",
+        "sha256": "15fc108ca05832e09cc303523f6b370fe45f0c115c1ef30da3398b1b9a91d832",
+        "bytes": 339148,
+        "title": "GitHub - AILab-CVC/YOLO-World: [CVPR 2024] Real-Time Open-Vocabulary Object Detection · GitHub",
+        "reader_file": "snapshots/github-com-ailab-cvc-yolo-world-5a316ffa88/original.reader.txt",
+        "text_chars": 11371
+      },
+      "github": {
+        "status": "saved",
+        "commit": "4f70adbaacf5685bd9ec5bea85f1f91057f6fc0b",
+        "permalink": "https://github.com/AILab-CVC/YOLO-World/blob/4f70adbaacf5685bd9ec5bea85f1f91057f6fc0b/README.md",
+        "repository": "AILab-CVC/YOLO-World",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/AILab-CVC/YOLO-World/4f70adbaacf5685bd9ec5bea85f1f91057f6fc0b/README.md",
+          "final_url": "https://raw.githubusercontent.com/AILab-CVC/YOLO-World/4f70adbaacf5685bd9ec5bea85f1f91057f6fc0b/README.md",
+          "retrieved_at": "2026-12-07T09:15:18+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-ailab-cvc-yolo-world-5a316ffa88/pinned-source.txt",
+          "sha256": "f553a1b9d04008f973ce9799fa706657a5318df34ba5d33af638e989dba159ba",
+          "bytes": 19064
+        }
+      }
+    },
+    {
+      "id": "www-backblaze-com-labs-projects-4d-gaussian-splatting-volumetric-capture-c4459548ec",
+      "url": "https://www.backblaze.com/labs/projects/4d-gaussian-splatting-volumetric-capture/",
+      "case_ids": [
+        8
+      ],
+      "labels": [
+        "Official Backblaze project"
+      ],
+      "web": {
+        "requested_url": "https://www.backblaze.com/labs/projects/4d-gaussian-splatting-volumetric-capture/",
+        "final_url": "https://www.backblaze.com/labs/projects/4d-gaussian-splatting-volumetric-capture/",
+        "retrieved_at": "2026-12-07T09:15:16+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/www-backblaze-com-labs-projects-4d-gaussian-splatting-volumetric-capture-c4459548ec/original.html",
+        "sha256": "cbd94bb4e0020864b4f0245ebdc6501c118a28118af7b7c9c2607571e7794e3b",
+        "bytes": 73940,
+        "title": "4D Gaussian Splatting Volumetric Capture · Backblaze Labs",
+        "reader_file": "snapshots/www-backblaze-com-labs-projects-4d-gaussian-splatting-volumetric-capture-c4459548ec/original.reader.txt",
+        "text_chars": 4452
+      },
+      "evidence_fragments": [
+        {
+          "case": 8,
+          "quote": "Local, keyless CUDA engine for the 4D training tail"
+        }
+      ]
+    },
+    {
+      "id": "github-com-backblaze-b2-samples-4d-gaussian-splatting-volumetric-capture-2e942b7b9e",
+      "url": "https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture",
+      "case_ids": [
+        8
+      ],
+      "labels": [
+        "Reference code"
+      ],
+      "web": {
+        "requested_url": "https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture",
+        "final_url": "https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture",
+        "retrieved_at": "2026-12-07T09:15:17+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-backblaze-b2-samples-4d-gaussian-splatting-volumetric-capture-2e942b7b9e/original.html",
+        "sha256": "d212ddb9349d6f9ec46b3a011f6589dc1a21d481fde458e8f65b934119d46db8",
+        "bytes": 376546,
+        "title": "GitHub - backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture: Next.js 16 + FastAPI template for a 4D Gaussian Splatting volumetric-capture pipeline: turn synchronized multi-camera video into a hustvl/4DGaussians dataset and trained splat model, with every frame, checkpoint, and .ply versioned in Backblaze B2 over the S3-compatible API. · GitHub",
+        "reader_file": "snapshots/github-com-backblaze-b2-samples-4d-gaussian-splatting-volumetric-capture-2e942b7b9e/original.reader.txt",
+        "text_chars": 18951
+      },
+      "github": {
+        "status": "saved",
+        "commit": "91ec9ad444ffb9322f424509f1e0c56e61f62c5d",
+        "permalink": "https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture/blob/91ec9ad444ffb9322f424509f1e0c56e61f62c5d/README.md",
+        "repository": "backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture/91ec9ad444ffb9322f424509f1e0c56e61f62c5d/README.md",
+          "final_url": "https://raw.githubusercontent.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture/91ec9ad444ffb9322f424509f1e0c56e61f62c5d/README.md",
+          "retrieved_at": "2026-12-07T09:15:21+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-backblaze-b2-samples-4d-gaussian-splatting-volumetric-capture-2e942b7b9e/pinned-source.txt",
+          "sha256": "8eec0a46f15b78d408c1082ba2cd6016a2d81cd829f528197ac0058fa380d93a",
+          "bytes": 21687
+        }
+      }
+    },
+    {
+      "id": "github-com-hustvl-4dgaussians-91e4c779ec",
+      "url": "https://github.com/hustvl/4DGaussians",
+      "case_ids": [
+        8
+      ],
+      "labels": [
+        "Original project"
+      ],
+      "web": {
+        "requested_url": "https://github.com/hustvl/4DGaussians",
+        "final_url": "https://github.com/hustvl/4DGaussians",
+        "retrieved_at": "2026-12-07T09:15:18+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-hustvl-4dgaussians-91e4c779ec/original.html",
+        "sha256": "d1702c1eaa99524e37874705e76b6677d452c2aefa2137991672d3b588edf75b",
+        "bytes": 370989,
+        "title": "GitHub - hustvl/4DGaussians: [CVPR 2024] 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering · GitHub",
+        "reader_file": "snapshots/github-com-hustvl-4dgaussians-91e4c779ec/original.reader.txt",
+        "text_chars": 11767
+      },
+      "github": {
+        "status": "saved",
+        "commit": "843d5ac636c37e4b611242287754f3d4ed150144",
+        "permalink": "https://github.com/hustvl/4DGaussians/blob/843d5ac636c37e4b611242287754f3d4ed150144/README.md",
+        "repository": "hustvl/4DGaussians",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/hustvl/4DGaussians/843d5ac636c37e4b611242287754f3d4ed150144/README.md",
+          "final_url": "https://raw.githubusercontent.com/hustvl/4DGaussians/843d5ac636c37e4b611242287754f3d4ed150144/README.md",
+          "retrieved_at": "2026-12-07T09:15:23+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-hustvl-4dgaussians-91e4c779ec/pinned-source.txt",
+          "sha256": "b6bc3b450330ec548d5bfc8001eae2ea600615f900126ed047d553dc19fdf9af",
+          "bytes": 13347
+        }
+      }
+    },
+    {
+      "id": "huggingface-co-docs-timm-en-models-eva-d159933f94",
+      "url": "https://huggingface.co/docs/timm/en/models/eva",
+      "case_ids": [
+        9
+      ],
+      "labels": [
+        "timm EVA models"
+      ],
+      "web": {
+        "requested_url": "https://huggingface.co/docs/timm/en/models/eva",
+        "final_url": "https://huggingface.co/docs/timm/en/models/eva",
+        "retrieved_at": "2026-12-07T09:15:19+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/huggingface-co-docs-timm-en-models-eva-d159933f94/original.html",
+        "sha256": "d696f624861bebb0fd5f39f692fbf35ebde3f086b062ba25c0d743366cac565a",
+        "bytes": 198010,
+        "title": "EVA · Hugging Face",
+        "reader_file": "snapshots/huggingface-co-docs-timm-en-models-eva-d159933f94/original.reader.txt",
+        "text_chars": 14932
+      },
+      "evidence_fragments": [
+        {
+          "case": 9,
+          "quote": "EVA and EVA-02 Vision Transformers"
+        }
+      ]
+    },
+    {
+      "id": "github-com-mlfoundations-open-clip-blob-main-src-open-clip-model-configs-ev-4e798a04ec",
+      "url": "https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json",
+      "case_ids": [
+        9
+      ],
+      "labels": [
+        "OpenCLIP model configuration"
+      ],
+      "web": {
+        "requested_url": "https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json",
+        "final_url": "https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json",
+        "retrieved_at": "2026-12-07T09:15:19+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-mlfoundations-open-clip-blob-main-src-open-clip-model-configs-ev-4e798a04ec/original.html",
+        "sha256": "1afc41dabf055002f675220c685a81f4228fb783f9ff7f211bfd484dd0ea9c2b",
+        "bytes": 207382,
+        "title": "open_clip/src/open_clip/model_configs/EVA02-E-14-plus.json at main · mlfoundations/open_clip · GitHub",
+        "reader_file": "snapshots/github-com-mlfoundations-open-clip-blob-main-src-open-clip-model-configs-ev-4e798a04ec/original.reader.txt",
+        "text_chars": 733
+      },
+      "github": {
+        "status": "saved",
+        "commit": "43dd80c461b73130df4dedad7f53724e7a0baff5",
+        "permalink": "https://github.com/mlfoundations/open_clip/blob/43dd80c461b73130df4dedad7f53724e7a0baff5/src/open_clip/model_configs/EVA02-E-14-plus.json",
+        "repository": "mlfoundations/open_clip",
+        "path": "src/open_clip/model_configs/EVA02-E-14-plus.json",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/mlfoundations/open_clip/43dd80c461b73130df4dedad7f53724e7a0baff5/src/open_clip/model_configs/EVA02-E-14-plus.json",
+          "final_url": "https://raw.githubusercontent.com/mlfoundations/open_clip/43dd80c461b73130df4dedad7f53724e7a0baff5/src/open_clip/model_configs/EVA02-E-14-plus.json",
+          "retrieved_at": "2026-12-07T09:15:23+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-mlfoundations-open-clip-blob-main-src-open-clip-model-configs-ev-4e798a04ec/pinned-source.txt",
+          "sha256": "6e5ed3af4cc263db6535c8eebf5fd1bbf70df706c0f056e23ce363ee0b2ec630",
+          "bytes": 411
+        }
+      }
+    },
+    {
+      "id": "github-com-open-mmlab-mmsegmentation-tree-main-configs-ccnet-e0b9da69ed",
+      "url": "https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet",
+      "case_ids": [
+        10
+      ],
+      "labels": [
+        "MMSegmentation CCNet"
+      ],
+      "web": {
+        "requested_url": "https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet",
+        "final_url": "https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet",
+        "retrieved_at": "2026-12-07T09:15:19+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-open-mmlab-mmsegmentation-tree-main-configs-ccnet-e0b9da69ed/original.html",
+        "sha256": "b7c970b3e16a16f9bde437ea4fa825585fce867a8e60969177a0892966c1e655",
+        "bytes": 275480,
+        "title": "mmsegmentation/configs/ccnet at main · open-mmlab/mmsegmentation · GitHub",
+        "reader_file": "snapshots/github-com-open-mmlab-mmsegmentation-tree-main-configs-ccnet-e0b9da69ed/original.reader.txt",
+        "text_chars": 5084
+      },
+      "github": {
+        "status": "saved",
+        "commit": "b040e147adfa027bbc071b624bedf0ae84dfc922",
+        "permalink": "https://github.com/open-mmlab/mmsegmentation/blob/b040e147adfa027bbc071b624bedf0ae84dfc922/configs/ccnet/README.md",
+        "repository": "open-mmlab/mmsegmentation",
+        "path": "configs/ccnet/README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/open-mmlab/mmsegmentation/b040e147adfa027bbc071b624bedf0ae84dfc922/configs/ccnet/README.md",
+          "final_url": "https://raw.githubusercontent.com/open-mmlab/mmsegmentation/b040e147adfa027bbc071b624bedf0ae84dfc922/configs/ccnet/README.md",
+          "retrieved_at": "2026-12-07T09:15:23+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-open-mmlab-mmsegmentation-tree-main-configs-ccnet-e0b9da69ed/pinned-source.txt",
+          "sha256": "4c8818fce5d944d6603eeb3bef3b85ae87b27426746156c6d3eb42c52852a626",
+          "bytes": 14793
+        }
+      }
+    },
+    {
+      "id": "github-com-open-mmlab-mmdetection-tree-main-configs-ms-rcnn-e12305081e",
+      "url": "https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn",
+      "case_ids": [
+        10
+      ],
+      "labels": [
+        "MMDetection Mask Scoring R-CNN"
+      ],
+      "web": {
+        "requested_url": "https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn",
+        "final_url": "https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn",
+        "retrieved_at": "2026-12-07T09:15:19+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-open-mmlab-mmdetection-tree-main-configs-ms-rcnn-e12305081e/original.html",
+        "sha256": "10e6a6a75a2b4151b5c8cdc9bc113a39b499b1aa634192900dde901adc98aed7",
+        "bytes": 228718,
+        "title": "mmdetection/configs/ms_rcnn at main · open-mmlab/mmdetection · GitHub",
+        "reader_file": "snapshots/github-com-open-mmlab-mmdetection-tree-main-configs-ms-rcnn-e12305081e/original.reader.txt",
+        "text_chars": 2879
+      },
+      "github": {
+        "status": "saved",
+        "commit": "cfd5d3a985b0249de009b67d04f37263e11cdf3d",
+        "permalink": "https://github.com/open-mmlab/mmdetection/blob/cfd5d3a985b0249de009b67d04f37263e11cdf3d/configs/ms_rcnn/README.md",
+        "repository": "open-mmlab/mmdetection",
+        "path": "configs/ms_rcnn/README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/open-mmlab/mmdetection/cfd5d3a985b0249de009b67d04f37263e11cdf3d/configs/ms_rcnn/README.md",
+          "final_url": "https://raw.githubusercontent.com/open-mmlab/mmdetection/cfd5d3a985b0249de009b67d04f37263e11cdf3d/configs/ms_rcnn/README.md",
+          "retrieved_at": "2026-12-07T09:15:23+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-open-mmlab-mmdetection-tree-main-configs-ms-rcnn-e12305081e/pinned-source.txt",
+          "sha256": "0bee0b5178335f452e410a0c55c6557f788766e3e42650019c3e1084672f27e9",
+          "bytes": 6011
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 10,
+          "quote": "Mask Scoring R-CNN"
+        }
+      ]
+    },
+    {
+      "id": "doi-org-10-1038-s41591-025-04042-6-33b66aa86f",
+      "url": "https://doi.org/10.1038/s41591-025-04042-6",
+      "case_ids": [
+        11
+      ],
+      "labels": [
+        "Clinical trial publication"
+      ],
+      "web": {
+        "requested_url": "https://doi.org/10.1038/s41591-025-04042-6",
+        "final_url": "https://www.nature.com/articles/s41591-025-04042-6?error=cookies_not_supported&code=040b0c08-999e-4f82-b138-b7f4fab96348",
+        "retrieved_at": "2026-12-07T09:15:23+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/doi-org-10-1038-s41591-025-04042-6-33b66aa86f/original.html",
+        "sha256": "dd1ca435513ef82821456dce8338fb24e71c4ff7acf69452ab178c5753843cd3",
+        "bytes": 404579,
+        "title": "Generative AI-based low-dose digital subtraction angiography for intra-operative radiation dose reduction: a randomized controlled trial | Nature Medicine Close banner Close banner",
+        "reader_file": "snapshots/doi-org-10-1038-s41591-025-04042-6-33b66aa86f/original.reader.txt",
+        "text_chars": 21809
+      },
+      "evidence_fragments": [
+        {
+          "case": 11,
+          "quote": "A total of 1,068 patients (533 in intervention arm and 535 in control arm)"
+        }
+      ]
+    },
+    {
+      "id": "github-com-zrh42-gendsa-v2-b4beb1af62",
+      "url": "https://github.com/ZrH42/GenDSA-V2",
+      "case_ids": [
+        11
+      ],
+      "labels": [
+        "Original project"
+      ],
+      "web": {
+        "requested_url": "https://github.com/ZrH42/GenDSA-V2",
+        "final_url": "https://github.com/ZrH42/GenDSA-V2",
+        "retrieved_at": "2026-12-07T09:15:24+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-zrh42-gendsa-v2-b4beb1af62/original.html",
+        "sha256": "80d3ff17590570b2d45f904c426b721f62812b3aaba981a8f6f20e5419c4fe5c",
+        "bytes": 238615,
+        "title": "GitHub - ZrH42/GenDSA-V2 · GitHub",
+        "reader_file": "snapshots/github-com-zrh42-gendsa-v2-b4beb1af62/original.reader.txt",
+        "text_chars": 3539
+      },
+      "github": {
+        "status": "saved",
+        "commit": "63209ac6e5c296d9c268aed0685fa06d3be67ca1",
+        "permalink": "https://github.com/ZrH42/GenDSA-V2/blob/63209ac6e5c296d9c268aed0685fa06d3be67ca1/README.md",
+        "repository": "ZrH42/GenDSA-V2",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/ZrH42/GenDSA-V2/63209ac6e5c296d9c268aed0685fa06d3be67ca1/README.md",
+          "final_url": "https://raw.githubusercontent.com/ZrH42/GenDSA-V2/63209ac6e5c296d9c268aed0685fa06d3be67ca1/README.md",
+          "retrieved_at": "2026-12-07T09:15:33+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-zrh42-gendsa-v2-b4beb1af62/pinned-source.txt",
+          "sha256": "0a454aec05da0584e888131587bda0427f34d62f9f2a67110d55b2b22dfe2df3",
+          "bytes": 3095
+        }
+      }
+    },
+    {
+      "id": "github-com-xiaomi-research-recogdrive-671beedcba",
+      "url": "https://github.com/xiaomi-research/recogdrive",
+      "case_ids": [
+        12
+      ],
+      "labels": [
+        "ReCogDrive"
+      ],
+      "web": {
+        "requested_url": "https://github.com/xiaomi-research/recogdrive",
+        "final_url": "https://github.com/xiaomi-research/recogdrive",
+        "retrieved_at": "2026-12-07T09:15:26+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-xiaomi-research-recogdrive-671beedcba/original.html",
+        "sha256": "525b155cd09f56a604f89ec99899bcf09c533e1fb0884ca8cb437159de6f6d62",
+        "bytes": 314681,
+        "title": "GitHub - xiaomi-research/recogdrive: [ICLR 2026] ReCogDrive: A Reinforced Cognitive Framework for End-to-End Autonomous Driving · GitHub",
+        "reader_file": "snapshots/github-com-xiaomi-research-recogdrive-671beedcba/original.reader.txt",
+        "text_chars": 10347
+      },
+      "github": {
+        "status": "saved",
+        "commit": "cdf669afb02f0e04dd9c089f4ef5cf4c8d572842",
+        "permalink": "https://github.com/xiaomi-research/recogdrive/blob/cdf669afb02f0e04dd9c089f4ef5cf4c8d572842/README.md",
+        "repository": "xiaomi-research/recogdrive",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/xiaomi-research/recogdrive/cdf669afb02f0e04dd9c089f4ef5cf4c8d572842/README.md",
+          "final_url": "https://raw.githubusercontent.com/xiaomi-research/recogdrive/cdf669afb02f0e04dd9c089f4ef5cf4c8d572842/README.md",
+          "retrieved_at": "2026-12-07T09:15:33+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-xiaomi-research-recogdrive-671beedcba/pinned-source.txt",
+          "sha256": "5253f9a0c84d5662550bb1a083e562583796f2b3e209827f4b8c0636f32eadcb",
+          "bytes": 15803
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 12,
+          "quote": "Xiaomi EV"
+        }
+      ]
+    },
+    {
+      "id": "github-com-xiaomi-research-unidrivevla-fdf59017b0",
+      "url": "https://github.com/xiaomi-research/UniDriveVLA",
+      "case_ids": [
+        12
+      ],
+      "labels": [
+        "UniDriveVLA"
+      ],
+      "web": {
+        "requested_url": "https://github.com/xiaomi-research/UniDriveVLA",
+        "final_url": "https://github.com/xiaomi-research/UniDriveVLA",
+        "retrieved_at": "2026-12-07T09:15:26+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-xiaomi-research-unidrivevla-fdf59017b0/original.html",
+        "sha256": "2bd0cb5aba451e1e6ba1e113d76f2f8ab0542aab4fcd9e16da3449e51723cf65",
+        "bytes": 283876,
+        "title": "GitHub - xiaomi-research/unidrivevla: UniDriveVLA: Unifying Understanding, Perception, and Action Planning for Autonomous Driving · GitHub",
+        "reader_file": "snapshots/github-com-xiaomi-research-unidrivevla-fdf59017b0/original.reader.txt",
+        "text_chars": 7302
+      },
+      "github": {
+        "status": "saved",
+        "commit": "9ab5308c8146cd1124d11cbc315144852b56b5bb",
+        "permalink": "https://github.com/xiaomi-research/UniDriveVLA/blob/9ab5308c8146cd1124d11cbc315144852b56b5bb/README.md",
+        "repository": "xiaomi-research/UniDriveVLA",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/xiaomi-research/UniDriveVLA/9ab5308c8146cd1124d11cbc315144852b56b5bb/README.md",
+          "final_url": "https://raw.githubusercontent.com/xiaomi-research/UniDriveVLA/9ab5308c8146cd1124d11cbc315144852b56b5bb/README.md",
+          "retrieved_at": "2026-12-07T09:15:34+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-xiaomi-research-unidrivevla-fdf59017b0/pinned-source.txt",
+          "sha256": "d4f2903d040f3be934eb1811a08adf6eda734e325d808c0b5a246e41e2878bfb",
+          "bytes": 10892
+        }
+      }
+    },
+    {
+      "id": "github-com-hustvl-vad-7e7d3e1c4c",
+      "url": "https://github.com/hustvl/VAD",
+      "case_ids": [
+        13
+      ],
+      "labels": [
+        "VAD & VADv2"
+      ],
+      "web": {
+        "requested_url": "https://github.com/hustvl/VAD",
+        "final_url": "https://github.com/hustvl/VAD",
+        "retrieved_at": "2026-12-07T09:15:26+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-hustvl-vad-7e7d3e1c4c/original.html",
+        "sha256": "40401cc87293f576daf8614969d37773fda297fac5811773b34e78d0ca01cf52",
+        "bytes": 274516,
+        "title": "GitHub - hustvl/VAD: [ICCV 2023 & ICLR 2026] VAD: Vectorized Scene Representation for Efficient Autonomous Driving · GitHub",
+        "reader_file": "snapshots/github-com-hustvl-vad-7e7d3e1c4c/original.reader.txt",
+        "text_chars": 5592
+      },
+      "github": {
+        "status": "saved",
+        "commit": "1688c4b1c3a9e2e7873ca9700ff8058170c0e3c8",
+        "permalink": "https://github.com/hustvl/VAD/blob/1688c4b1c3a9e2e7873ca9700ff8058170c0e3c8/README.md",
+        "repository": "hustvl/VAD",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/hustvl/VAD/1688c4b1c3a9e2e7873ca9700ff8058170c0e3c8/README.md",
+          "final_url": "https://raw.githubusercontent.com/hustvl/VAD/1688c4b1c3a9e2e7873ca9700ff8058170c0e3c8/README.md",
+          "retrieved_at": "2026-12-07T09:15:34+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-hustvl-vad-7e7d3e1c4c/pinned-source.txt",
+          "sha256": "6fe0e6a99ba4ec60b033375586cfe29ad291114fcde2c1bdf3565c16386bd353",
+          "bytes": 7042
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 13,
+          "quote": "Horizon Robotics"
+        }
+      ]
+    },
+    {
+      "id": "github-com-hustvl-senna-43d9fbe2ee",
+      "url": "https://github.com/hustvl/Senna",
+      "case_ids": [
+        13
+      ],
+      "labels": [
+        "Senna"
+      ],
+      "web": {
+        "requested_url": "https://github.com/hustvl/Senna",
+        "final_url": "https://github.com/hustvl/Senna",
+        "retrieved_at": "2026-12-07T09:15:26+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-hustvl-senna-43d9fbe2ee/original.html",
+        "sha256": "75869eee3aede8c15dbb377d4f227664929d6f56de2f24637c2dc1a70c15768c",
+        "bytes": 265596,
+        "title": "GitHub - hustvl/Senna: [IJCV 2026] Senna: Bridging Large Vision-Language Models and End-to-End Autonomous Driving · GitHub",
+        "reader_file": "snapshots/github-com-hustvl-senna-43d9fbe2ee/original.reader.txt",
+        "text_chars": 4419
+      },
+      "github": {
+        "status": "saved",
+        "commit": "31a3a2336e9494c254b612665fe55e95f67e9cae",
+        "permalink": "https://github.com/hustvl/Senna/blob/31a3a2336e9494c254b612665fe55e95f67e9cae/README.md",
+        "repository": "hustvl/Senna",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/hustvl/Senna/31a3a2336e9494c254b612665fe55e95f67e9cae/README.md",
+          "final_url": "https://raw.githubusercontent.com/hustvl/Senna/31a3a2336e9494c254b612665fe55e95f67e9cae/README.md",
+          "retrieved_at": "2026-12-07T09:15:34+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-hustvl-senna-43d9fbe2ee/pinned-source.txt",
+          "sha256": "0cd2ab22da3a1591db745da249c08de5e716ef071278e135ed69d88c58a11c94",
+          "bytes": 4909
+        }
+      }
+    },
+    {
+      "id": "github-com-minimax-ai-vtp-23db4c7067",
+      "url": "https://github.com/MiniMax-AI/VTP",
+      "case_ids": [
+        14
+      ],
+      "labels": [
+        "MiniMax VTP repository"
+      ],
+      "web": {
+        "requested_url": "https://github.com/MiniMax-AI/VTP",
+        "final_url": "https://github.com/MiniMax-AI/VTP",
+        "retrieved_at": "2026-12-07T09:15:35+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-minimax-ai-vtp-23db4c7067/original.html",
+        "sha256": "2ad8fae04dab5b42bb4f592af34880babdaf9b8c5c42f20edff205498b4d243f",
+        "bytes": 313107,
+        "title": "GitHub - MiniMax-AI/VTP: [ECCV 2026] Towards Scalable Pre-training of Visual Tokenizers for Generation · GitHub",
+        "reader_file": "snapshots/github-com-minimax-ai-vtp-23db4c7067/original.reader.txt",
+        "text_chars": 8685
+      },
+      "github": {
+        "status": "saved",
+        "commit": "5ce1eb67010fff3c1eed483352483be6a1838556",
+        "permalink": "https://github.com/MiniMax-AI/VTP/blob/5ce1eb67010fff3c1eed483352483be6a1838556/README.md",
+        "repository": "MiniMax-AI/VTP",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/MiniMax-AI/VTP/5ce1eb67010fff3c1eed483352483be6a1838556/README.md",
+          "final_url": "https://raw.githubusercontent.com/MiniMax-AI/VTP/5ce1eb67010fff3c1eed483352483be6a1838556/README.md",
+          "retrieved_at": "2026-12-07T09:15:42+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-minimax-ai-vtp-23db4c7067/pinned-source.txt",
+          "sha256": "f375bf973f6b631997279b5d712455e61d55ab06daa254ffe4fd9a1238b92a51",
+          "bytes": 13992
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 14,
+          "quote": "MiniMax"
+        }
+      ]
+    },
+    {
+      "id": "github-com-hustvl-moebius-56488bcff0",
+      "url": "https://github.com/hustvl/Moebius",
+      "case_ids": [
+        15
+      ],
+      "labels": [
+        "Code"
+      ],
+      "web": {
+        "requested_url": "https://github.com/hustvl/Moebius",
+        "final_url": "https://github.com/hustvl/Moebius",
+        "retrieved_at": "2026-12-07T09:15:38+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-hustvl-moebius-56488bcff0/original.html",
+        "sha256": "e9fed96758223c73bdfbe694c5026f59aa74fc1161464833d35144d2f3bf5d36",
+        "bytes": 298242,
+        "title": "GitHub - hustvl/Moebius: [ECCV 2026] Moebius: 0.2B Lightweight Image Inpainting Framework with 10B-Level Performance · GitHub",
+        "reader_file": "snapshots/github-com-hustvl-moebius-56488bcff0/original.reader.txt",
+        "text_chars": 9630
+      },
+      "github": {
+        "status": "saved",
+        "commit": "fc207b7a9b0c2836b7365b02a739aa91088f0f7f",
+        "permalink": "https://github.com/hustvl/Moebius/blob/fc207b7a9b0c2836b7365b02a739aa91088f0f7f/README.md",
+        "repository": "hustvl/Moebius",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/hustvl/Moebius/fc207b7a9b0c2836b7365b02a739aa91088f0f7f/README.md",
+          "final_url": "https://raw.githubusercontent.com/hustvl/Moebius/fc207b7a9b0c2836b7365b02a739aa91088f0f7f/README.md",
+          "retrieved_at": "2026-12-07T09:15:46+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-hustvl-moebius-56488bcff0/pinned-source.txt",
+          "sha256": "10a55ab642711bf30a35eccfc129d730cba556f16825731f2692fff402ef95c1",
+          "bytes": 12177
+        }
+      }
+    },
+    {
+      "id": "github-com-aws-samples-amazon-sagemaker-bytetrack-custom-dataset-db2d61a173",
+      "url": "https://github.com/aws-samples/amazon-sagemaker-bytetrack-custom-dataset",
+      "case_ids": [
+        5
+      ],
+      "labels": [
+        "AWS official ByteTrack sample repository (alternative evidence)"
+      ],
+      "web": {
+        "requested_url": "https://github.com/aws-samples/amazon-sagemaker-bytetrack-custom-dataset",
+        "final_url": "https://github.com/aws-samples/amazon-sagemaker-bytetrack-custom-dataset",
+        "retrieved_at": "2026-12-07T09:16:46+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-aws-samples-amazon-sagemaker-bytetrack-custom-dataset-db2d61a173/original.html",
+        "sha256": "73fabbb76aca9d0c9fb66e2d3a0bc5cddff2cde151c52bfabdcaffc52e1ef12f",
+        "bytes": 275140,
+        "title": "GitHub - aws-samples/amazon-sagemaker-bytetrack-custom-dataset · GitHub",
+        "reader_file": "snapshots/github-com-aws-samples-amazon-sagemaker-bytetrack-custom-dataset-db2d61a173/original.reader.txt",
+        "text_chars": 5051
+      },
+      "github": {
+        "status": "saved",
+        "commit": "5ff344cdcb53ee00d1d588a32a8caf7813efb6a4",
+        "permalink": "https://github.com/aws-samples/amazon-sagemaker-bytetrack-custom-dataset/blob/5ff344cdcb53ee00d1d588a32a8caf7813efb6a4/README.md",
+        "repository": "aws-samples/amazon-sagemaker-bytetrack-custom-dataset",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/aws-samples/amazon-sagemaker-bytetrack-custom-dataset/5ff344cdcb53ee00d1d588a32a8caf7813efb6a4/README.md",
+          "final_url": "https://raw.githubusercontent.com/aws-samples/amazon-sagemaker-bytetrack-custom-dataset/5ff344cdcb53ee00d1d588a32a8caf7813efb6a4/README.md",
+          "retrieved_at": "2026-12-07T09:16:56+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-aws-samples-amazon-sagemaker-bytetrack-custom-dataset-db2d61a173/pinned-source.txt",
+          "sha256": "adb4907609baca5964ee2d3e7cd98b910950e00963eea402815ede99d3b2a441",
+          "bytes": 4016
+        }
+      },
+      "supplemental": true,
+      "evidence_fragments": [
+        {
+          "case": 5,
+          "quote": "Train and Deploy ByteTrack model on custom dataset with Amazon SageMaker"
+        }
+      ]
+    },
+    {
+      "id": "github-com-aws-samples-amazon-sagemaker-multiple-object-tracking-f2cb4defdb",
+      "url": "https://github.com/aws-samples/amazon-sagemaker-multiple-object-tracking",
+      "case_ids": [
+        5
+      ],
+      "labels": [
+        "AWS official FairMOT sample repository (alternative evidence)"
+      ],
+      "web": {
+        "requested_url": "https://github.com/aws-samples/amazon-sagemaker-multiple-object-tracking",
+        "final_url": "https://github.com/aws-samples/amazon-sagemaker-multiple-object-tracking",
+        "retrieved_at": "2026-12-07T09:16:46+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-aws-samples-amazon-sagemaker-multiple-object-tracking-f2cb4defdb/original.html",
+        "sha256": "283ef5352e6cb64b63bc3459fb47d63ded217b88b0643c70bacf39c33240a5ac",
+        "bytes": 270132,
+        "title": "GitHub - aws-samples/amazon-sagemaker-multiple-object-tracking · GitHub",
+        "reader_file": "snapshots/github-com-aws-samples-amazon-sagemaker-multiple-object-tracking-f2cb4defdb/original.reader.txt",
+        "text_chars": 5238
+      },
+      "github": {
+        "status": "saved",
+        "commit": "307468e789d8ac404059c9d759767edc2a65faad",
+        "permalink": "https://github.com/aws-samples/amazon-sagemaker-multiple-object-tracking/blob/307468e789d8ac404059c9d759767edc2a65faad/README.md",
+        "repository": "aws-samples/amazon-sagemaker-multiple-object-tracking",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/aws-samples/amazon-sagemaker-multiple-object-tracking/307468e789d8ac404059c9d759767edc2a65faad/README.md",
+          "final_url": "https://raw.githubusercontent.com/aws-samples/amazon-sagemaker-multiple-object-tracking/307468e789d8ac404059c9d759767edc2a65faad/README.md",
+          "retrieved_at": "2026-12-07T09:16:56+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-aws-samples-amazon-sagemaker-multiple-object-tracking-f2cb4defdb/pinned-source.txt",
+          "sha256": "62af952ef1744795dfd07380be34d1e527a2eb0724f23d04acdce1e82ddf33b3",
+          "bytes": 4627
+        }
+      },
+      "supplemental": true,
+      "evidence_fragments": [
+        {
+          "case": 5,
+          "quote": "FairMOT"
+        }
+      ]
+    },
+    {
+      "id": "pubmed-ncbi-nlm-nih-gov-41482562-0c697ca68c",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41482562/",
+      "case_ids": [
+        11
+      ],
+      "labels": [
+        "PubMed indexed clinical trial abstract (supplementary)"
+      ],
+      "web": {
+        "requested_url": "https://pubmed.ncbi.nlm.nih.gov/41482562/",
+        "final_url": "https://pubmed.ncbi.nlm.nih.gov/41482562/",
+        "retrieved_at": "2026-12-07T09:16:46+00:00",
+        "http_status": 203,
+        "content_type": "text/html; charset=utf-8",
+        "status": "failed",
+        "title": "pubmed.ncbi.nlm.nih.gov",
+        "error": "Response was a verification/interstitial page, not the requested article."
+      },
+      "supplemental": true
+    },
+    {
+      "id": "en-whu-edu-cn-info-4661-56841-htm-0066e68e06",
+      "url": "https://en.whu.edu.cn/info/4661/56841.htm",
+      "case_ids": [
+        11
+      ],
+      "labels": [
+        "Wuhan University clinical research report (supplementary)"
+      ],
+      "web": {
+        "requested_url": "https://en.whu.edu.cn/info/4661/56841.htm",
+        "final_url": "https://en.whu.edu.cn/info/4661/56841.htm",
+        "retrieved_at": "2026-12-07T09:16:46+00:00",
+        "http_status": 200,
+        "content_type": "text/html",
+        "status": "saved",
+        "file": "snapshots/en-whu-edu-cn-info-4661-56841-htm-0066e68e06/original.html",
+        "sha256": "102d667c3fc487e18c6b23b0bccc03e0ccfc8a8b1a613e2b544bcda087e2aa97",
+        "bytes": 95648,
+        "title": "WHU team achieves medical AI breakthrough-Wuhan University",
+        "reader_file": "snapshots/en-whu-edu-cn-info-4661-56841-htm-0066e68e06/original.reader.txt",
+        "text_chars": 4247
+      },
+      "supplemental": true
+    }
+  ],
+  "capture_method": "Unauthenticated HTTPS retrieval (HTML response body or published file), with derived reader text; GitHub file content also pinned to current commit. Images/scripts/stylesheets/embedded media not fetched separately. Not a notarized timestamp.",
+  "coverage": {
+    "linked_sources_saved": 30,
+    "linked_sources_total": 31,
+    "supplementary_sources_saved": 3,
+    "github_pins_saved": 21
+  },
+  "archive_bundle": {
+    "name": "industry-evidence-2026-12-07.zip",
+    "sha256": "1ee96e008e9b265a939c2867ed9c81bd11c33310c05cdba779fc4e8c54428c73",
+    "storage": "Private offline archive, provided separately to the site owner",
+    "bytes": 1991469
+  },
+  "cases": [
+    {
+      "group": 0,
+      "project": "Moebius",
+      "venue": "ECCV 2026",
+      "org": "CNAPS Studio",
+      "en": "CNAPS Studio offers Moebius as a dedicated image-editing model for mask-based object removal in its creative workflow platform.",
+      "zh": "CNAPS Studio 将 Moebius 集成为创意工作流平台中的独立图像编辑模型，用于基于掩码的物体移除。",
+      "sources": [
+        [
+          "Product documentation",
+          "产品文档",
+          "https://docs.cnaps.ai/moebius"
+        ],
+        [
+          "Release notes",
+          "版本公告",
+          "https://docs.cnaps.ai/release-note/v1-2-0"
+        ],
+        [
+          "Original project",
+          "原项目",
+          "https://hustvl.github.io/Moebius/"
+        ]
+      ],
+      "archive_case_id": "a5914e12dca2",
+      "source_ids": [
+        "docs-cnaps-ai-moebius-2c199ca7ca",
+        "docs-cnaps-ai-release-note-v1-2-0-383fda1001",
+        "hustvl-github-io-moebius-616d8a1b7f"
+      ]
+    },
+    {
+      "group": 0,
+      "project": "EVA-02",
+      "venue": "Image and Vision Computing 2024",
+      "org": "Jina AI",
+      "en": "The released jina-clip-v2 multimodal embedding model uses EVA02-L14 as its visual encoder and is available through Jina AI’s embedding API.",
+      "zh": "Jina AI 发布的 jina-clip-v2 多模态嵌入模型采用 EVA02-L14 作为视觉编码器，并通过其 embedding API 提供服务。",
+      "sources": [
+        [
+          "Model card & API",
+          "模型卡与 API",
+          "https://huggingface.co/jinaai/jina-clip-v2"
+        ],
+        [
+          "Original project",
+          "原项目",
+          "https://github.com/baaivision/EVA"
+        ]
+      ],
+      "archive_case_id": "c1a7af43c211",
+      "source_ids": [
+        "huggingface-co-jinaai-jina-clip-v2-b8e4f73f42",
+        "github-com-baaivision-eva-0093214c5d"
+      ]
+    },
+    {
+      "group": 0,
+      "project": "EVA",
+      "venue": "CVPR 2023",
+      "org": "Salesforce Research",
+      "en": "Salesforce’s released BLIP-2 implementation in LAVIS employs an EVA vision encoder, providing visual representations for its vision–language models.",
+      "zh": "Salesforce Research 发布的 LAVIS 中 BLIP-2 实现使用 EVA 视觉编码器，为视觉语言模型提供图像表征。",
+      "sources": [
+        [
+          "LAVIS BLIP-2 implementation",
+          "BLIP-2 实现",
+          "https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py"
+        ],
+        [
+          "EVA encoder implementation",
+          "EVA 编码器实现",
+          "https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py"
+        ]
+      ],
+      "archive_case_id": "83f20b5ec003",
+      "source_ids": [
+        "github-com-salesforce-lavis-blob-main-lavis-models-blip2-models-blip2-py-9df5decd45",
+        "github-com-salesforce-lavis-blob-main-lavis-models-eva-vit-py-8273c45f52"
+      ]
+    },
+    {
+      "group": 1,
+      "project": "ByteTrack",
+      "venue": "ECCV 2022",
+      "org": "Ultralytics · Roboflow",
+      "en": "ByteTrack is supported as a tracking option in Ultralytics YOLO. Roboflow’s Supervision documentation also provides a workflow using ByteTrackTracker from the trackers package.",
+      "zh": "Ultralytics YOLO 将 ByteTrack 纳入内置跟踪算法；Roboflow 的 Supervision 文档也提供基于 trackers 软件包中 ByteTrackTracker 的工作流。",
+      "sources": [
+        [
+          "Ultralytics tracking docs",
+          "Ultralytics 跟踪文档",
+          "https://docs.ultralytics.com/modes/track"
+        ],
+        [
+          "Roboflow Supervision",
+          "Roboflow Supervision",
+          "https://supervision.roboflow.com/latest/how_to/track_objects/"
+        ],
+        [
+          "Original project",
+          "原项目",
+          "https://github.com/FoundationVision/ByteTrack"
+        ]
+      ],
+      "archive_case_id": "1dfb20f40b78",
+      "source_ids": [
+        "docs-ultralytics-com-modes-track-864f328a68",
+        "supervision-roboflow-com-latest-how-to-track-objects-013b5ad60b",
+        "github-com-foundationvision-bytetrack-c8d8250e00"
+      ]
+    },
+    {
+      "group": 1,
+      "project": "ByteTrack · FairMOT",
+      "venue": "ECCV 2022 · IJCV 2021",
+      "org": "Amazon Web Services",
+      "en": "AWS published a SageMaker reference workflow for training and deploying ByteTrack on custom data, building on its earlier FairMOT example. This is a developer reference solution, not a claim about AWS’s internal products.",
+      "zh": "AWS 发布了利用 SageMaker 训练和部署 ByteTrack 的参考工作流，并在此前发布过 FairMOT 的部署案例。这是面向开发者的参考方案，不代表 AWS 内部产品采用。",
+      "sources": [
+        [
+          "AWS technical article",
+          "AWS 技术文章",
+          "https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/"
+        ]
+      ],
+      "archive_case_id": "574ed4f355a0",
+      "source_ids": [
+        "aws-amazon-com-blogs-machine-learning-implement-a-multi-object-tracking-sol-0c3369a03d",
+        "github-com-aws-samples-amazon-sagemaker-bytetrack-custom-dataset-db2d61a173",
+        "github-com-aws-samples-amazon-sagemaker-multiple-object-tracking-f2cb4defdb"
+      ]
+    },
+    {
+      "group": 1,
+      "project": "FairMOT · ByteTrack",
+      "venue": "IJCV 2021 · ECCV 2022",
+      "org": "Baidu PaddlePaddle",
+      "en": "PaddleDetection includes FairMOT and ByteTrack in its PP-Tracking toolkit, with model configurations and deployment documentation for multi-object tracking.",
+      "zh": "百度飞桨 PaddleDetection 的 PP-Tracking 工具链纳入 FairMOT 和 ByteTrack，并提供多目标跟踪模型配置与部署文档。",
+      "sources": [
+        [
+          "PP-Tracking documentation",
+          "PP-Tracking 文档",
+          "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/mot/README.md"
+        ],
+        [
+          "Deployment documentation",
+          "部署文档",
+          "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md"
+        ]
+      ],
+      "archive_case_id": "181ae5e54ddb",
+      "source_ids": [
+        "github-com-paddlepaddle-paddledetection-blob-release-2-9-configs-mot-readme-bd955d0c19",
+        "github-com-paddlepaddle-paddledetection-blob-release-2-9-deploy-python-read-572f7bf798"
+      ]
+    },
+    {
+      "group": 1,
+      "project": "YOLO-World",
+      "venue": "CVPR 2024",
+      "org": "Ultralytics · Replicate",
+      "en": "Ultralytics provides YOLO-World model support for open-vocabulary object detection. Community-hosted YOLO-World models are also available via Replicate’s inference API.",
+      "zh": "Ultralytics 提供 YOLO-World 开放词汇目标检测模型支持；Replicate 平台亦托管了社区发布的 YOLO-World 模型，提供推理 API。",
+      "sources": [
+        [
+          "Ultralytics YOLO-World",
+          "Ultralytics 模型文档",
+          "https://docs.ultralytics.com/models/yolo-world"
+        ],
+        [
+          "Community API model",
+          "社区 API 模型",
+          "https://replicate.com/zsxkib/yolo-world"
+        ],
+        [
+          "Original project",
+          "原项目",
+          "https://github.com/AILab-CVC/YOLO-World"
+        ]
+      ],
+      "archive_case_id": "93c0a49687e7",
+      "source_ids": [
+        "docs-ultralytics-com-models-yolo-world-577ad03db2",
+        "replicate-com-zsxkib-yolo-world-a64b800d9e",
+        "github-com-ailab-cvc-yolo-world-5a316ffa88"
+      ]
+    },
+    {
+      "group": 1,
+      "project": "4D Gaussian Splatting",
+      "venue": "CVPR 2024",
+      "org": "Backblaze Labs",
+      "en": "Backblaze’s open-source volumetric-capture reference pipeline uses HUSTVL’s 4DGaussians implementation as its CUDA reconstruction engine, connecting capture, training, and artifacts with B2 object storage. It is a reference sample rather than a verified production deployment.",
+      "zh": "Backblaze Labs 的开源体积视频采集参考流程采用 HUSTVL 的 4DGaussians 实现作为 CUDA 动态重建引擎，并将采集、训练和产物与 B2 对象存储集成。目前属于参考实现，而非已证实的生产部署。",
+      "sources": [
+        [
+          "Official Backblaze project",
+          "Backblaze 官方项目",
+          "https://www.backblaze.com/labs/projects/4d-gaussian-splatting-volumetric-capture/"
+        ],
+        [
+          "Reference code",
+          "参考代码",
+          "https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture"
+        ],
+        [
+          "Original project",
+          "原项目",
+          "https://github.com/hustvl/4DGaussians"
+        ]
+      ],
+      "archive_case_id": "141b0d317a6c",
+      "source_ids": [
+        "www-backblaze-com-labs-projects-4d-gaussian-splatting-volumetric-capture-c4459548ec",
+        "github-com-backblaze-b2-samples-4d-gaussian-splatting-volumetric-capture-2e942b7b9e",
+        "github-com-hustvl-4dgaussians-91e4c779ec"
+      ]
+    },
+    {
+      "group": 1,
+      "project": "EVA · EVA-02",
+      "venue": "CVPR 2023 · Image and Vision Computing 2024",
+      "org": "Hugging Face timm · OpenCLIP",
+      "en": "EVA-family image encoders and pretrained model configurations are supported in timm and OpenCLIP, making the architectures accessible across the open-source model ecosystem.",
+      "zh": "timm 与 OpenCLIP 支持 EVA 系列视觉编码器及预训练模型配置，使该系列架构能够在开源模型生态中被复用。",
+      "sources": [
+        [
+          "timm EVA models",
+          "timm EVA 模型",
+          "https://huggingface.co/docs/timm/en/models/eva"
+        ],
+        [
+          "OpenCLIP model configuration",
+          "OpenCLIP 模型配置",
+          "https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json"
+        ]
+      ],
+      "archive_case_id": "0eaa10d3d383",
+      "source_ids": [
+        "huggingface-co-docs-timm-en-models-eva-d159933f94",
+        "github-com-mlfoundations-open-clip-blob-main-src-open-clip-model-configs-ev-4e798a04ec"
+      ]
+    },
+    {
+      "group": 1,
+      "project": "CCNet · Mask Scoring R-CNN",
+      "venue": "ICCV 2019 · CVPR 2019",
+      "org": "OpenMMLab",
+      "en": "OpenMMLab’s MMSegmentation and MMDetection libraries include implementations of CCNet and Mask Scoring R-CNN, respectively, as reusable vision components.",
+      "zh": "OpenMMLab 的 MMSegmentation 和 MMDetection 工具库分别集成 CCNet 和 Mask Scoring R-CNN，提供可复用的视觉算法组件。",
+      "sources": [
+        [
+          "MMSegmentation CCNet",
+          "MMSegmentation CCNet",
+          "https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet"
+        ],
+        [
+          "MMDetection Mask Scoring R-CNN",
+          "MMDetection Mask Scoring R-CNN",
+          "https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn"
+        ]
+      ],
+      "archive_case_id": "1d9dad28f94c",
+      "source_ids": [
+        "github-com-open-mmlab-mmsegmentation-tree-main-configs-ccnet-e0b9da69ed",
+        "github-com-open-mmlab-mmdetection-tree-main-configs-ms-rcnn-e12305081e"
+      ]
+    },
+    {
+      "group": 2,
+      "project": "GenDSA-V2",
+      "venue": "Nature Medicine 2026",
+      "org": "Clinical research partners · Neusoft Medical Systems",
+      "en": "GenDSA-V2 was evaluated in a randomized controlled trial involving 1,068 patients for intraoperative radiation-dose reduction in digital subtraction angiography. The publication includes clinical and medical-device industry collaborators; clinical validation is distinguished from regulatory approval or routine commercial deployment.",
+      "zh": "GenDSA-V2 在一项纳入 1,068 名患者的随机对照试验中得到验证，研究目标是降低数字减影血管造影术中的辐射剂量。论文包含临床与医疗设备企业合作者；临床验证不等同于监管审批或常规商业部署。",
+      "sources": [
+        [
+          "Clinical trial publication",
+          "临床试验论文",
+          "https://doi.org/10.1038/s41591-025-04042-6"
+        ],
+        [
+          "Original project",
+          "原项目",
+          "https://github.com/ZrH42/GenDSA-V2"
+        ]
+      ],
+      "archive_case_id": "b794c8485f02",
+      "source_ids": [
+        "doi-org-10-1038-s41591-025-04042-6-33b66aa86f",
+        "github-com-zrh42-gendsa-v2-b4beb1af62",
+        "pubmed-ncbi-nlm-nih-gov-41482562-0c697ca68c",
+        "en-whu-edu-cn-info-4661-56841-htm-0066e68e06"
+      ]
+    },
+    {
+      "group": 3,
+      "project": "ReCogDrive · UniDriveVLA",
+      "venue": "ICLR 2026 · arXiv 2026",
+      "org": "Xiaomi EV",
+      "en": "Joint research on vision–language–action models for autonomous driving, with publicly released code and research checkpoints in Xiaomi Research’s repositories. Public evidence establishes research collaboration, not deployment in a production vehicle.",
+      "zh": "与小米汽车开展自动驾驶视觉语言动作模型联合研究，小米研究 GitHub 仓库公开了相关代码和研究权重。公开证据证明联合研发，不代表已在量产车辆部署。",
+      "sources": [
+        [
+          "ReCogDrive",
+          "ReCogDrive",
+          "https://github.com/xiaomi-research/recogdrive"
+        ],
+        [
+          "UniDriveVLA",
+          "UniDriveVLA",
+          "https://github.com/xiaomi-research/UniDriveVLA"
+        ]
+      ],
+      "archive_case_id": "4fa672da86b3",
+      "source_ids": [
+        "github-com-xiaomi-research-recogdrive-671beedcba",
+        "github-com-xiaomi-research-unidrivevla-fdf59017b0"
+      ]
+    },
+    {
+      "group": 3,
+      "project": "VAD · VADv2 · Senna",
+      "venue": "ICCV 2023 · ICLR 2026 · IJCV 2026",
+      "org": "Horizon Robotics",
+      "en": "Research with Horizon Robotics on vectorized end-to-end driving representations, probabilistic planning, and vision–language-model-assisted driving planning.",
+      "zh": "与地平线联合开展矢量化端到端驾驶表征、概率规划以及视觉语言模型辅助驾驶规划研究。",
+      "sources": [
+        [
+          "VAD & VADv2",
+          "VAD 与 VADv2",
+          "https://github.com/hustvl/VAD"
+        ],
+        [
+          "Senna",
+          "Senna",
+          "https://github.com/hustvl/Senna"
+        ]
+      ],
+      "archive_case_id": "bf97beeb4a26",
+      "source_ids": [
+        "github-com-hustvl-vad-7e7d3e1c4c",
+        "github-com-hustvl-senna-43d9fbe2ee"
+      ]
+    },
+    {
+      "group": 3,
+      "project": "VTP",
+      "venue": "ECCV 2026",
+      "org": "MiniMax",
+      "en": "Joint research on scalable visual tokenizer pretraining for generation, with code and pretrained weights released through MiniMax’s official GitHub repository.",
+      "zh": "与 MiniMax 联合研究面向生成的可扩展视觉 tokenizer 预训练，并通过 MiniMax 官方 GitHub 仓库公开代码和预训练权重。",
+      "sources": [
+        [
+          "MiniMax VTP repository",
+          "MiniMax VTP 仓库",
+          "https://github.com/MiniMax-AI/VTP"
+        ]
+      ],
+      "archive_case_id": "804f74e31218",
+      "source_ids": [
+        "github-com-minimax-ai-vtp-23db4c7067"
+      ]
+    },
+    {
+      "group": 3,
+      "project": "Moebius",
+      "venue": "ECCV 2026",
+      "org": "vivo AI Lab",
+      "en": "Joint research on compact, efficient image inpainting with vivo AI Lab. The research release targets reduced model size and computation; it does not establish that Moebius ships in a specific phone.",
+      "zh": "与 vivo AI Lab 联合研究轻量高效的图像修复模型，重点降低模型规模与计算开销；研究发布本身不能证明 Moebius 已搭载于某款手机。",
+      "sources": [
+        [
+          "Project and affiliations",
+          "项目及作者单位",
+          "https://hustvl.github.io/Moebius/"
+        ],
+        [
+          "Code",
+          "代码",
+          "https://github.com/hustvl/Moebius"
+        ]
+      ],
+      "archive_case_id": "5e376f99b22f",
+      "source_ids": [
+        "hustvl-github-io-moebius-616d8a1b7f",
+        "github-com-hustvl-moebius-56488bcff0"
+      ]
+    }
+  ]
+}

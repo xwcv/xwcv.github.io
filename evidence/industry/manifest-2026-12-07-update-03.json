@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "archive_date": "2026-12-07",
+  "batch": "update-03",
+  "case_count": 1,
+  "cases": [
+    {
+      "group": 0,
+      "project": "CCNet",
+      "venue": "ICCV 2019",
+      "org": "Google DeepMind · AlphaFold 2",
+      "en": "The 2021 Nature AlphaFold paper explicitly cites CCNet as reference 31 in its discussion of attention design. This documents the influence of CCNet’s criss-cross attention on AlphaFold, rather than a claim that the entire CCNet architecture was reused.",
+      "zh": "Google DeepMind 的 AlphaFold 2 在 2021 年 Nature 原论文中，将 CCNet（参考文献31）直接引作注意力设计的相关工作。这是 CCNet 十字交叉注意力跨领域影响的明确证据，并不意味着完整 CCNet 网络被直接复用。",
+      "sources": [
+        [
+          "AlphaFold original Nature paper (ref. 31)",
+          "AlphaFold Nature 原论文（参考文献31）",
+          "https://doi.org/10.1038/s41586-021-03819-2"
+        ],
+        [
+          "CCNet original paper",
+          "CCNet 原论文",
+          "https://arxiv.org/abs/1811.11721"
+        ]
+      ],
+      "archive_case_id": "65ef95024a5c"
+    }
+  ],
+  "capture_method": "Verified bibliographic citation record and concise digest. No full article mirror.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1038/s41586-021-03819-2",
+      "status": "verified",
+      "evidence": "Nature 2021, ref. 31; cited in the discussion of attention design",
+      "retrieved_at": "2026-12-07T09:47:34+00:00"
+    },
+    {
+      "url": "https://www.cs.usfca.edu/~mmalensek/cs677/schedule/papers/jumper2021alphafold.pdf#page=7",
+      "status": "verified",
+      "evidence": "Reference 31 corroborates CCNet citation"
+    }
+  ],
+  "files": [
+    {
+      "file": "citation-evidence.txt",
+      "sha256": "a52be22b4916fb390e9b03d1f42602c1f7864783c85b4a52818dc78be1491434",
+      "bytes": 701
+    },
+    {
+      "file": "evidence-digest.pdf",
+      "sha256": "ebda7c1011b055dc2c8ccf8d7cafe7924fcf77eafcdbd63e712a5835cb241915",
+      "bytes": 2420
+    }
+  ],
+  "archive_bundle": {
+    "name": "industry-evidence-2026-12-07-update-03.zip",
+    "sha256": "a069e9ac443b1cf9f4fc027f086c63a3fddb6a85807d71e2658a0f83f7a77edf",
+    "bytes": 3384,
+    "storage": "Private GitHub archive"
+  }
+}

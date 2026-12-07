@@ -1,0 +1,312 @@
+[
+  {
+    "group": 0,
+    "project": "Moebius",
+    "venue": "ECCV 2026",
+    "org": "CNAPS Studio",
+    "en": "CNAPS Studio offers Moebius as a dedicated image-editing model for mask-based object removal in its creative workflow platform.",
+    "zh": "CNAPS Studio 将 Moebius 集成为创意工作流平台中的独立图像编辑模型，用于基于掩码的物体移除。",
+    "sources": [
+      [
+        "Product documentation",
+        "产品文档",
+        "https://docs.cnaps.ai/moebius"
+      ],
+      [
+        "Release notes",
+        "版本公告",
+        "https://docs.cnaps.ai/release-note/v1-2-0"
+      ],
+      [
+        "Original project",
+        "原项目",
+        "https://hustvl.github.io/Moebius/"
+      ]
+    ]
+  },
+  {
+    "group": 0,
+    "project": "EVA-02",
+    "venue": "Image and Vision Computing 2024",
+    "org": "Jina AI",
+    "en": "The released jina-clip-v2 multimodal embedding model uses EVA02-L14 as its visual encoder and is available through Jina AI’s embedding API.",
+    "zh": "Jina AI 发布的 jina-clip-v2 多模态嵌入模型采用 EVA02-L14 作为视觉编码器，并通过其 embedding API 提供服务。",
+    "sources": [
+      [
+        "Model card & API",
+        "模型卡与 API",
+        "https://huggingface.co/jinaai/jina-clip-v2"
+      ],
+      [
+        "Original project",
+        "原项目",
+        "https://github.com/baaivision/EVA"
+      ]
+    ]
+  },
+  {
+    "group": 0,
+    "project": "EVA",
+    "venue": "CVPR 2023",
+    "org": "Salesforce Research",
+    "en": "Salesforce’s released BLIP-2 implementation in LAVIS employs an EVA vision encoder, providing visual representations for its vision–language models.",
+    "zh": "Salesforce Research 发布的 LAVIS 中 BLIP-2 实现使用 EVA 视觉编码器，为视觉语言模型提供图像表征。",
+    "sources": [
+      [
+        "LAVIS BLIP-2 implementation",
+        "BLIP-2 实现",
+        "https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py"
+      ],
+      [
+        "EVA encoder implementation",
+        "EVA 编码器实现",
+        "https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py"
+      ]
+    ]
+  },
+  {
+    "group": 1,
+    "project": "ByteTrack",
+    "venue": "ECCV 2022",
+    "org": "Ultralytics · Roboflow",
+    "en": "ByteTrack is supported as a tracking option in Ultralytics YOLO. Roboflow’s Supervision documentation also provides a workflow using ByteTrackTracker from the trackers package.",
+    "zh": "Ultralytics YOLO 将 ByteTrack 纳入内置跟踪算法；Roboflow 的 Supervision 文档也提供基于 trackers 软件包中 ByteTrackTracker 的工作流。",
+    "sources": [
+      [
+        "Ultralytics tracking docs",
+        "Ultralytics 跟踪文档",
+        "https://docs.ultralytics.com/modes/track"
+      ],
+      [
+        "Roboflow Supervision",
+        "Roboflow Supervision",
+        "https://supervision.roboflow.com/latest/how_to/track_objects/"
+      ],
+      [
+        "Original project",
+        "原项目",
+        "https://github.com/FoundationVision/ByteTrack"
+      ]
+    ]
+  },
+  {
+    "group": 1,
+    "project": "ByteTrack · FairMOT",
+    "venue": "ECCV 2022 · IJCV 2021",
+    "org": "Amazon Web Services",
+    "en": "AWS published a SageMaker reference workflow for training and deploying ByteTrack on custom data, building on its earlier FairMOT example. This is a developer reference solution, not a claim about AWS’s internal products.",
+    "zh": "AWS 发布了利用 SageMaker 训练和部署 ByteTrack 的参考工作流，并在此前发布过 FairMOT 的部署案例。这是面向开发者的参考方案，不代表 AWS 内部产品采用。",
+    "sources": [
+      [
+        "AWS technical article",
+        "AWS 技术文章",
+        "https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/"
+      ]
+    ]
+  },
+  {
+    "group": 1,
+    "project": "FairMOT · ByteTrack",
+    "venue": "IJCV 2021 · ECCV 2022",
+    "org": "Baidu PaddlePaddle",
+    "en": "PaddleDetection includes FairMOT and ByteTrack in its PP-Tracking toolkit, with model configurations and deployment documentation for multi-object tracking.",
+    "zh": "百度飞桨 PaddleDetection 的 PP-Tracking 工具链纳入 FairMOT 和 ByteTrack，并提供多目标跟踪模型配置与部署文档。",
+    "sources": [
+      [
+        "PP-Tracking documentation",
+        "PP-Tracking 文档",
+        "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/mot/README.md"
+      ],
+      [
+        "Deployment documentation",
+        "部署文档",
+        "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md"
+      ]
+    ]
+  },
+  {
+    "group": 1,
+    "project": "YOLO-World",
+    "venue": "CVPR 2024",
+    "org": "Ultralytics · Replicate",
+    "en": "Ultralytics provides YOLO-World model support for open-vocabulary object detection. Community-hosted YOLO-World models are also available via Replicate’s inference API.",
+    "zh": "Ultralytics 提供 YOLO-World 开放词汇目标检测模型支持；Replicate 平台亦托管了社区发布的 YOLO-World 模型，提供推理 API。",
+    "sources": [
+      [
+        "Ultralytics YOLO-World",
+        "Ultralytics 模型文档",
+        "https://docs.ultralytics.com/models/yolo-world"
+      ],
+      [
+        "Community API model",
+        "社区 API 模型",
+        "https://replicate.com/zsxkib/yolo-world"
+      ],
+      [
+        "Original project",
+        "原项目",
+        "https://github.com/AILab-CVC/YOLO-World"
+      ]
+    ]
+  },
+  {
+    "group": 1,
+    "project": "4D Gaussian Splatting",
+    "venue": "CVPR 2024",
+    "org": "Backblaze Labs",
+    "en": "Backblaze’s open-source volumetric-capture reference pipeline uses HUSTVL’s 4DGaussians implementation as its CUDA reconstruction engine, connecting capture, training, and artifacts with B2 object storage. It is a reference sample rather than a verified production deployment.",
+    "zh": "Backblaze Labs 的开源体积视频采集参考流程采用 HUSTVL 的 4DGaussians 实现作为 CUDA 动态重建引擎，并将采集、训练和产物与 B2 对象存储集成。目前属于参考实现，而非已证实的生产部署。",
+    "sources": [
+      [
+        "Official Backblaze project",
+        "Backblaze 官方项目",
+        "https://www.backblaze.com/labs/projects/4d-gaussian-splatting-volumetric-capture/"
+      ],
+      [
+        "Reference code",
+        "参考代码",
+        "https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture"
+      ],
+      [
+        "Original project",
+        "原项目",
+        "https://github.com/hustvl/4DGaussians"
+      ]
+    ]
+  },
+  {
+    "group": 1,
+    "project": "EVA · EVA-02",
+    "venue": "CVPR 2023 · Image and Vision Computing 2024",
+    "org": "Hugging Face timm · OpenCLIP",
+    "en": "EVA-family image encoders and pretrained model configurations are supported in timm and OpenCLIP, making the architectures accessible across the open-source model ecosystem.",
+    "zh": "timm 与 OpenCLIP 支持 EVA 系列视觉编码器及预训练模型配置，使该系列架构能够在开源模型生态中被复用。",
+    "sources": [
+      [
+        "timm EVA models",
+        "timm EVA 模型",
+        "https://huggingface.co/docs/timm/en/models/eva"
+      ],
+      [
+        "OpenCLIP model configuration",
+        "OpenCLIP 模型配置",
+        "https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json"
+      ]
+    ]
+  },
+  {
+    "group": 1,
+    "project": "CCNet · Mask Scoring R-CNN",
+    "venue": "ICCV 2019 · CVPR 2019",
+    "org": "OpenMMLab",
+    "en": "OpenMMLab’s MMSegmentation and MMDetection libraries include implementations of CCNet and Mask Scoring R-CNN, respectively, as reusable vision components.",
+    "zh": "OpenMMLab 的 MMSegmentation 和 MMDetection 工具库分别集成 CCNet 和 Mask Scoring R-CNN，提供可复用的视觉算法组件。",
+    "sources": [
+      [
+        "MMSegmentation CCNet",
+        "MMSegmentation CCNet",
+        "https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet"
+      ],
+      [
+        "MMDetection Mask Scoring R-CNN",
+        "MMDetection Mask Scoring R-CNN",
+        "https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn"
+      ]
+    ]
+  },
+  {
+    "group": 2,
+    "project": "GenDSA-V2",
+    "venue": "Nature Medicine 2026",
+    "org": "Clinical research partners · Neusoft Medical Systems",
+    "en": "GenDSA-V2 was evaluated in a randomized controlled trial involving 1,068 patients for intraoperative radiation-dose reduction in digital subtraction angiography. The publication includes clinical and medical-device industry collaborators; clinical validation is distinguished from regulatory approval or routine commercial deployment.",
+    "zh": "GenDSA-V2 在一项纳入 1,068 名患者的随机对照试验中得到验证，研究目标是降低数字减影血管造影术中的辐射剂量。论文包含临床与医疗设备企业合作者；临床验证不等同于监管审批或常规商业部署。",
+    "sources": [
+      [
+        "Clinical trial publication",
+        "临床试验论文",
+        "https://doi.org/10.1038/s41591-025-04042-6"
+      ],
+      [
+        "Original project",
+        "原项目",
+        "https://github.com/ZrH42/GenDSA-V2"
+      ]
+    ]
+  },
+  {
+    "group": 3,
+    "project": "ReCogDrive · UniDriveVLA",
+    "venue": "ICLR 2026 · arXiv 2026",
+    "org": "Xiaomi EV",
+    "en": "Joint research on vision–language–action models for autonomous driving, with publicly released code and research checkpoints in Xiaomi Research’s repositories. Public evidence establishes research collaboration, not deployment in a production vehicle.",
+    "zh": "与小米汽车开展自动驾驶视觉语言动作模型联合研究，小米研究 GitHub 仓库公开了相关代码和研究权重。公开证据证明联合研发，不代表已在量产车辆部署。",
+    "sources": [
+      [
+        "ReCogDrive",
+        "ReCogDrive",
+        "https://github.com/xiaomi-research/recogdrive"
+      ],
+      [
+        "UniDriveVLA",
+        "UniDriveVLA",
+        "https://github.com/xiaomi-research/UniDriveVLA"
+      ]
+    ]
+  },
+  {
+    "group": 3,
+    "project": "VAD · VADv2 · Senna",
+    "venue": "ICCV 2023 · ICLR 2026 · IJCV 2026",
+    "org": "Horizon Robotics",
+    "en": "Research with Horizon Robotics on vectorized end-to-end driving representations, probabilistic planning, and vision–language-model-assisted driving planning.",
+    "zh": "与地平线联合开展矢量化端到端驾驶表征、概率规划以及视觉语言模型辅助驾驶规划研究。",
+    "sources": [
+      [
+        "VAD & VADv2",
+        "VAD 与 VADv2",
+        "https://github.com/hustvl/VAD"
+      ],
+      [
+        "Senna",
+        "Senna",
+        "https://github.com/hustvl/Senna"
+      ]
+    ]
+  },
+  {
+    "group": 3,
+    "project": "VTP",
+    "venue": "ECCV 2026",
+    "org": "MiniMax",
+    "en": "Joint research on scalable visual tokenizer pretraining for generation, with code and pretrained weights released through MiniMax’s official GitHub repository.",
+    "zh": "与 MiniMax 联合研究面向生成的可扩展视觉 tokenizer 预训练，并通过 MiniMax 官方 GitHub 仓库公开代码和预训练权重。",
+    "sources": [
+      [
+        "MiniMax VTP repository",
+        "MiniMax VTP 仓库",
+        "https://github.com/MiniMax-AI/VTP"
+      ]
+    ]
+  },
+  {
+    "group": 3,
+    "project": "Moebius",
+    "venue": "ECCV 2026",
+    "org": "vivo AI Lab",
+    "en": "Joint research on compact, efficient image inpainting with vivo AI Lab. The research release targets reduced model size and computation; it does not establish that Moebius ships in a specific phone.",
+    "zh": "与 vivo AI Lab 联合研究轻量高效的图像修复模型，重点降低模型规模与计算开销；研究发布本身不能证明 Moebius 已搭载于某款手机。",
+    "sources": [
+      [
+        "Project and affiliations",
+        "项目及作者单位",
+        "https://hustvl.github.io/Moebius/"
+      ],
+      [
+        "Code",
+        "代码",
+        "https://github.com/hustvl/Moebius"
+      ]
+    ]
+  }
+]

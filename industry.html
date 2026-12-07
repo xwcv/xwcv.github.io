@@ -51,6 +51,19 @@
 .impact-links a:hover{background:var(--accent-soft);border-color:var(--accent)}
 .impact-note{border-top:1px solid var(--border);margin:22px 0 30px;padding-top:12px;color:var(--muted);font-size:13px}
 @media(max-width:640px){.impact-intro{padding:20px 16px}.impact-grid{grid-template-columns:1fr}.impact-card{padding:15px}.impact-section{margin:20px 0}}
+
+.impact-grid{gap:18px}
+.impact-card{padding:0 18px 18px;overflow:hidden}
+.impact-card>.impact-venue{margin-top:15px}
+.impact-media{margin:0 -18px;padding:12px 14px 0;background:#f6f8fb;border-bottom:1px solid var(--border)}
+.impact-media img{display:block;width:100%;height:162px;object-fit:contain;background:#fff;border-radius:6px}
+.impact-media figcaption{font:10px/1.5 var(--font-sans);color:#64748b;text-align:center;padding:5px 0 7px}
+.impact-evidence-visual{margin:0 -18px;padding:16px 20px;min-height:184px;display:flex;flex-direction:column;justify-content:center;gap:7px;background:linear-gradient(125deg,#eaf0f7,#f7f9fc);color:#183c67;border-bottom:1px solid var(--border);position:relative}
+.impact-evidence-visual:after{content:"";position:absolute;right:20px;top:24px;width:52px;height:52px;border:1px solid #b5c6dc;border-radius:50%;box-shadow:0 0 0 10px rgba(132,162,197,.09)}
+.impact-evidence-visual strong{font:700 clamp(20px,3vw,29px)/1.2 var(--font-sans);max-width:85%;z-index:1}
+.impact-evidence-visual span{font:13px/1.4 var(--font-sans);z-index:1}
+.impact-evidence-visual .impact-evidence-kicker{font-size:10px;letter-spacing:.12em;color:#526e8d}
+@media(max-width:640px){.impact-card{padding:0 15px 15px}.impact-media,.impact-evidence-visual{margin-left:-15px;margin-right:-15px}.impact-media img{height:155px}.impact-evidence-visual{min-height:155px}}
 </style>
 </head>
 <body>
@@ -62,14 +75,15 @@
 <p>Selected examples of how research by my collaborators and me is used in industry, open-source engineering and clinical research, alongside publicly documented joint research. Each entry links to its evidence and distinguishes actual integration, reference implementations, clinical validation and collaboration.</p>
 <!-- IMPACT:START -->
 <div class="impact-stats" aria-label="Browse by evidence type">
-<a href="#impact-0"><span>Product &amp; model integrations · 9</span></a>
-<a href="#impact-1"><span>Engineering tools &amp; reference implementations · 7</span></a>
+<a href="#impact-0"><span>Product &amp; model integrations · 10</span></a>
+<a href="#impact-1"><span>Engineering tools &amp; reference implementations · 8</span></a>
 <a href="#impact-2"><span>Clinical translation · 1</span></a>
 <a href="#impact-3"><span>Industry research collaborations · 4</span></a>
 </div>
 </header>
 <section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><h2 id="impact-heading-0">Product &amp; model integrations</h2><p>Publicly documented use in a released product or model.</p><div class="impact-grid">
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/ccnet.png" alt="CCNet research illustration" loading="lazy" decoding="async"><figcaption>CCNet research illustration</figcaption></figure>
 <span class="impact-venue">ICCV 2019</span>
 <h3>CCNet</h3>
 <div class="impact-org">Google DeepMind · AlphaFold 2</div>
@@ -77,6 +91,15 @@
 <div class="impact-links"><a href="https://doi.org/10.1038/s41586-021-03819-2">AlphaFold original Nature paper (ref. 31) ↗</a><a href="https://arxiv.org/abs/1811.11721">CCNet original paper ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">CASE HIGHLIGHT</span><strong>Vertex AI</strong><span>ByteTrack · Model Garden</span></div>
+<span class="impact-venue">ECCV 2022</span>
+<h3>ByteTrack</h3>
+<div class="impact-org">Google Cloud · Vertex AI</div>
+<p>Google Cloud officially lists ByteTrack Video Object Tracking in Vertex AI Model Garden, with a model card and a Colab entry for batch video predictions.</p>
+<div class="impact-links"><a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/model-garden/available-models?hl=zh-cn">Google Cloud official model catalog ↗</a></div>
+</article>
+<article class="impact-card">
+<figure class="impact-media"><img src="res/proj/vitmatte.png" alt="ViTMatte research illustration" loading="lazy" decoding="async"><figcaption>ViTMatte research illustration</figcaption></figure>
 <span class="impact-venue">Information Fusion 2024</span>
 <h3>ViTMatte</h3>
 <div class="impact-org">Foundry · Nuke</div>
@@ -84,6 +107,7 @@
 <div class="impact-links"><a href="https://community.foundry.com/cattery/38821/vitmatte">Foundry Cattery model page ↗</a><a href="https://colorway.foundry.com/ai-solutions">Foundry AI solutions ↗</a><a href="https://github.com/hustvl/ViTMatte">Original project ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/moebius.jpg" alt="Moebius research illustration" loading="lazy" decoding="async"><figcaption>Moebius research illustration</figcaption></figure>
 <span class="impact-venue">ECCV 2026</span>
 <h3>Moebius</h3>
 <div class="impact-org">CNAPS Studio</div>
@@ -91,6 +115,7 @@
 <div class="impact-links"><a href="https://docs.cnaps.ai/moebius">Product documentation ↗</a><a href="https://docs.cnaps.ai/release-note/v1-2-0">Release notes ↗</a><a href="https://hustvl.github.io/Moebius/">Original project ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/eva.png" alt="EVA-02 research illustration" loading="lazy" decoding="async"><figcaption>EVA-02 research illustration</figcaption></figure>
 <span class="impact-venue">Image and Vision Computing 2024</span>
 <h3>EVA-02</h3>
 <div class="impact-org">Jina AI</div>
@@ -98,6 +123,7 @@
 <div class="impact-links"><a href="https://huggingface.co/jinaai/jina-clip-v2">Model card &amp; API ↗</a><a href="https://github.com/baaivision/EVA">Original project ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">CASE HIGHLIGHT</span><strong>BLIP-2</strong><span>EVA vision encoder</span></div>
 <span class="impact-venue">CVPR 2023</span>
 <h3>EVA</h3>
 <div class="impact-org">Salesforce Research</div>
@@ -105,6 +131,7 @@
 <div class="impact-links"><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py">LAVIS BLIP-2 implementation ↗</a><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py">EVA encoder implementation ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/yoloworld.png" alt="YOLO-World research illustration" loading="lazy" decoding="async"><figcaption>YOLO-World research illustration</figcaption></figure>
 <span class="impact-venue">CVPR 2024</span>
 <h3>YOLO-World</h3>
 <div class="impact-org">Ultralytics · Replicate</div>
@@ -112,6 +139,7 @@
 <div class="impact-links"><a href="https://docs.ultralytics.com/models/yolo-world">Ultralytics YOLO-World ↗</a><a href="https://replicate.com/zsxkib/yolo-world">Community API model ↗</a><a href="https://github.com/AILab-CVC/YOLO-World">Original project ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">CASE HIGHLIGHT</span><strong>SAS ESP</strong><span>2025 LTS</span></div>
 <span class="impact-venue">ECCV 2022</span>
 <h3>ByteTrack</h3>
 <div class="impact-org">SAS</div>
@@ -119,6 +147,7 @@
 <div class="impact-links"><a href="https://documentation.sas.com/api/collections/espcdc/v_077/docsets/espcreatewindows/content/espcreatewindows.pdf?locale=ol#page=128">Official product manual (pp. 122–125) ↗</a><a href="https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19">LTS release notes (May 2025) ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">CASE HIGHLIGHT</span><strong>CogVLM-17B</strong><span>EVA2-CLIP-E</span></div>
 <span class="impact-venue">Image and Vision Computing 2024</span>
 <h3>EVA-02</h3>
 <div class="impact-org">Zhipu AI · Tsinghua University</div>
@@ -126,6 +155,7 @@
 <div class="impact-links"><a href="https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wang-et-al-CogVLM.pdf#page=4">CogVLM paper (Sec. 2.1) ↗</a><a href="https://github.com/zai-org/CogVLM/blob/main/README.md">Official model repository ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">CASE HIGHLIGHT</span><strong>Eagle</strong><span>EVA-02 vision tower</span></div>
 <span class="impact-venue">Image and Vision Computing 2024</span>
 <h3>EVA-02</h3>
 <div class="impact-org">NVIDIA Research</div>
@@ -135,6 +165,15 @@
 </div></section>
 <section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><h2 id="impact-heading-1">Engineering tools &amp; reference implementations</h2><p>Documented integrations in developer tools, model libraries, cloud examples and reference pipelines.</p><div class="impact-grid">
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/maptr.jpg" alt="MapTR research illustration" loading="lazy" decoding="async"><figcaption>MapTR research illustration</figcaption></figure>
+<span class="impact-venue">ICLR 2023 · IJCV 2025 · CVPR 2025 · ICCV 2023 · IJCV 2026</span>
+<h3>MapTR · MapTRv2 · DiffusionDrive · VAD · Senna</h3>
+<div class="impact-org">Huawei Ascend · Driving SDK</div>
+<p>Huawei Ascend’s official Driving SDK supports five of our driving models. MapTR, MapTRv2 and DiffusionDrive are release-tested and actively maintained; VAD and Senna remain available as development-validated reference models.</p>
+<div class="impact-links"><a href="https://github.com/Ascend/DrivingSDK/blob/master/docs/zh/models/support_list.md">Official supported models ↗</a><a href="https://github.com/Ascend/DrivingSDK/tree/master/model_examples">SDK model examples ↗</a></div>
+</article>
+<article class="impact-card">
+<figure class="impact-media"><img src="res/proj/bytetrack.jpg" alt="ByteTrack research illustration" loading="lazy" decoding="async"><figcaption>ByteTrack research illustration</figcaption></figure>
 <span class="impact-venue">ECCV 2022</span>
 <h3>ByteTrack</h3>
 <div class="impact-org">Ultralytics · Roboflow</div>
@@ -142,6 +181,7 @@
 <div class="impact-links"><a href="https://docs.ultralytics.com/modes/track">Ultralytics tracking docs ↗</a><a href="https://supervision.roboflow.com/latest/how_to/track_objects/">Roboflow Supervision ↗</a><a href="https://github.com/FoundationVision/ByteTrack">Original project ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/fairmot.jpg" alt="ByteTrack research illustration" loading="lazy" decoding="async"><figcaption>ByteTrack research illustration</figcaption></figure>
 <span class="impact-venue">ECCV 2022 · IJCV 2021</span>
 <h3>ByteTrack · FairMOT</h3>
 <div class="impact-org">Amazon Web Services</div>
@@ -149,6 +189,7 @@
 <div class="impact-links"><a href="https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/">AWS technical article ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">CASE HIGHLIGHT</span><strong>PP-Tracking</strong><span>Model library</span></div>
 <span class="impact-venue">IJCV 2021 · ECCV 2022</span>
 <h3>FairMOT · ByteTrack</h3>
 <div class="impact-org">Baidu PaddlePaddle</div>
@@ -156,6 +197,7 @@
 <div class="impact-links"><a href="https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/mot/README.md">PP-Tracking documentation ↗</a><a href="https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md">Deployment documentation ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/4dgs.jpg" alt="4D Gaussian Splatting research illustration" loading="lazy" decoding="async"><figcaption>4D Gaussian Splatting research illustration</figcaption></figure>
 <span class="impact-venue">CVPR 2024</span>
 <h3>4D Gaussian Splatting</h3>
 <div class="impact-org">Backblaze Labs</div>
@@ -163,6 +205,7 @@
 <div class="impact-links"><a href="https://www.backblaze.com/labs/projects/4d-gaussian-splatting-volumetric-capture/">Official Backblaze project ↗</a><a href="https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture">Reference code ↗</a><a href="https://github.com/hustvl/4DGaussians">Original project ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">CASE HIGHLIGHT</span><strong>timm / OpenCLIP</strong><span>Model ecosystem</span></div>
 <span class="impact-venue">CVPR 2023 · Image and Vision Computing 2024</span>
 <h3>EVA · EVA-02</h3>
 <div class="impact-org">Hugging Face timm · OpenCLIP</div>
@@ -170,6 +213,7 @@
 <div class="impact-links"><a href="https://huggingface.co/docs/timm/en/models/eva">timm EVA models ↗</a><a href="https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json">OpenCLIP model configuration ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">CASE HIGHLIGHT</span><strong>OpenMMLab</strong><span>Model configurations</span></div>
 <span class="impact-venue">ICCV 2019 · CVPR 2019</span>
 <h3>CCNet · Mask Scoring R-CNN</h3>
 <div class="impact-org">OpenMMLab</div>
@@ -177,6 +221,7 @@
 <div class="impact-links"><a href="https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet">MMSegmentation CCNet ↗</a><a href="https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn">MMDetection Mask Scoring R-CNN ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/vim.png" alt="Vision Mamba research illustration" loading="lazy" decoding="async"><figcaption>Vision Mamba research illustration</figcaption></figure>
 <span class="impact-venue">ICML 2024</span>
 <h3>Vision Mamba</h3>
 <div class="impact-org">AMD ROCm</div>
@@ -186,6 +231,7 @@
 </div></section>
 <section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><h2 id="impact-heading-2">Clinical translation</h2><p>Clinical evidence, distinguished from routine deployment and regulatory approval.</p><div class="impact-grid">
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">CASE HIGHLIGHT</span><strong>1,068</strong><span>Clinical trial participants</span></div>
 <span class="impact-venue">Nature Medicine 2026</span>
 <h3>GenDSA-V2</h3>
 <div class="impact-org">Clinical research partners · Neusoft Medical Systems</div>
@@ -195,6 +241,7 @@
 </div></section>
 <section class="impact-section" id="impact-3" aria-labelledby="impact-heading-3"><h2 id="impact-heading-3">Industry research collaborations</h2><p>Public joint research and code releases; not necessarily deployed products.</p><div class="impact-grid">
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/recogdrive.jpg" alt="ReCogDrive research illustration" loading="lazy" decoding="async"><figcaption>ReCogDrive research illustration</figcaption></figure>
 <span class="impact-venue">ICLR 2026 · arXiv 2026</span>
 <h3>ReCogDrive · UniDriveVLA</h3>
 <div class="impact-org">Xiaomi EV</div>
@@ -202,6 +249,7 @@
 <div class="impact-links"><a href="https://github.com/xiaomi-research/recogdrive">ReCogDrive ↗</a><a href="https://github.com/xiaomi-research/UniDriveVLA">UniDriveVLA ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/vadv2.png" alt="VAD research illustration" loading="lazy" decoding="async"><figcaption>VAD research illustration</figcaption></figure>
 <span class="impact-venue">ICCV 2023 · ICLR 2026 · IJCV 2026</span>
 <h3>VAD · VADv2 · Senna</h3>
 <div class="impact-org">Horizon Robotics</div>
@@ -209,6 +257,7 @@
 <div class="impact-links"><a href="https://github.com/hustvl/VAD">VAD &amp; VADv2 ↗</a><a href="https://github.com/hustvl/Senna">Senna ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/vtp.jpg" alt="VTP research illustration" loading="lazy" decoding="async"><figcaption>VTP research illustration</figcaption></figure>
 <span class="impact-venue">ECCV 2026</span>
 <h3>VTP</h3>
 <div class="impact-org">MiniMax</div>
@@ -216,6 +265,7 @@
 <div class="impact-links"><a href="https://github.com/MiniMax-AI/VTP">MiniMax VTP repository ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">CASE HIGHLIGHT</span><strong>Moebius</strong><span>Joint research</span></div>
 <span class="impact-venue">ECCV 2026</span>
 <h3>Moebius</h3>
 <div class="impact-org">vivo AI Lab</div>

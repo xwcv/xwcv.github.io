@@ -288,6 +288,54 @@ Huawei Ascend’s official Driving SDK supports five of our driving models. MapT
 Google Cloud catalog was verified using indexed official documentation, but the direct HTTP capture failed (403). The original HTML and commit-pinned sources are archived for Huawei Ascend; the MapTRv2 example explicitly credits the HUSTVL implementation.
 
 
+
+## 2026-12-07 — supplemental batch 06
+
+- [Source manifest (JSON)](manifest-2026-12-07-update-06.json): 8/8 original links captured; 0 supplemental sources; 5 pinned GitHub source files.
+- [Evidence digest (PDF)](evidence-digest-2026-12-07-update-06.pdf): one citation card per case.
+- Private bundle: `industry-evidence-2026-12-07-update-06.zip` · SHA-256: `c553fdcb212156e8dff146817218089f25ca9a50c04395cd57834c7376d2db12`.
+
+### New case
+
+### 24. EVA-02 — Microsoft Research · Tongji University
+
+Microsoft Research and Tongji University build LLM2CLIP on EVA-02 visual encoders and release EVA02 model weights. LLM2CLIP received an Outstanding Paper Award at AAAI 2026.
+
+微软研究院与同济大学基于 EVA-02 视觉编码器构建 LLM2CLIP，并公开发布相应模型权重。LLM2CLIP 获 AAAI 2026 杰出论文奖。
+
+- [Microsoft model card](https://huggingface.co/microsoft/LLM2CLIP-EVA02-L-14-336) · 2026-12-07T11:32:58+00:00 UTC · Saved
+  - Brief source excerpt: “LLM2CLIP-EVA02-L-14-336”
+- [Microsoft Research project](https://www.microsoft.com/en-us/research/project/llm2clip/) · 2026-12-07T11:32:58+00:00 UTC · Saved
+  - Brief source excerpt: “EVA02”
+- [AAAI 2026 award list](https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/) · 2026-12-07T11:32:58+00:00 UTC · Saved
+  - Brief source excerpt: “AAAI-26 Outstanding Paper Awards”
+
+### 25. VAD — Autoware Foundation
+
+Autoware Universe includes a released VAD package as a trajectory generator in its end-to-end planning architecture. Its official documentation lists the VAD integration in version 0.53.1, with a CARLA-trained model; it is not enabled by default.
+
+Autoware Universe 已公开发布 VAD 模型软件包，将其纳入端到端规划架构作为轨迹生成器。官方文档确认 0.53.1 版集成基于 CARLA 训练的 VAD 模型，默认启动配置尚未启用。
+
+- [Autoware architecture](https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md) · 2026-12-07T11:32:58+00:00 UTC · Saved · [Pinned source](https://github.com/autowarefoundation/autoware-documentation/blob/5004c6fb5b98ade8681aeb79970224775277b89a/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md)
+  - Brief source excerpt: “autoware_tensorrt_vad”
+- [Official simulator support](https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/home/roadmap/timelines/carla-simulator-support.md) · 2026-12-07T11:32:58+00:00 UTC · Saved · [Pinned source](https://github.com/autowarefoundation/autoware-documentation/blob/5004c6fb5b98ade8681aeb79970224775277b89a/docs/home/roadmap/timelines/carla-simulator-support.md)
+  - Brief source excerpt: “autoware_tensorrt_vad”
+- [Development roadmap](https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md) · 2026-12-07T11:32:58+00:00 UTC · Saved · [Pinned source](https://github.com/autowarefoundation/autoware-documentation/blob/5004c6fb5b98ade8681aeb79970224775277b89a/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md)
+
+### 26. ByteTrack — OpenMMLab · MMTracking / MMDetection
+
+OpenMMLab incorporates ByteTrack in MMTracking and MMDetection, with official algorithm implementations, model-zoo entries and pretrained checkpoints.
+
+OpenMMLab 的 MMTracking 与 MMDetection 集成 ByteTrack，提供官方算法实现、模型库条目和预训练权重。
+
+- [MMTracking model documentation](https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/bytetrack/README.md) · 2026-12-07T11:33:03+00:00 UTC · Saved · [Pinned source](https://github.com/open-mmlab/mmtracking/blob/e79491ec8f0b8c86fda947fbaaa824c66ab2a991/configs/mot/bytetrack/README.md)
+  - Brief source excerpt: “ByteTrack”
+- [MMDetection model documentation](https://github.com/open-mmlab/mmdetection/blob/main/configs/bytetrack/README.md) · 2026-12-07T11:33:04+00:00 UTC · Saved · [Pinned source](https://github.com/open-mmlab/mmdetection/blob/cfd5d3a985b0249de009b67d04f37263e11cdf3d/configs/bytetrack/README.md)
+  - Brief source excerpt: “ByteTrack”
+
+Microsoft and Autoware claims are based on first-party model and architecture documentation; OpenMMLab is an open-source engineering ecosystem, not a claim of production deployment.
+
+
 ## Maintenance
 
 1. Update `data/industry.json` for the public site. Verify each new claim against an authoritative source, and distinguish product adoption from collaboration.

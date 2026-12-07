@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import datetime
+import hashlib
 import re
 import xml.etree.ElementTree as ET
 from sitegen import ROOT, escape, gallery_name, load, read, sync_assets
@@ -105,37 +106,67 @@ IMPACT_GROUPS = [
 ]
 
 
+# Editorial highlights point to full source-linked cards, never duplicate the claims.
+IMPACT_HIGHLIGHTS = [
+    ("Google DeepMind · AlphaFold 2", "AlphaFold 2", "Nature 2021 · CCNet", "Nature 2021 · CCNet", "Cross-disciplinary adoption", "跨学科成果采用"),
+    ("Google Cloud · Vertex AI", "Google Cloud", "Vertex AI · ByteTrack", "Vertex AI · ByteTrack", "Official cloud model catalogue", "官方云平台模型目录"),
+    ("Huawei Ascend · Driving SDK", "Huawei Ascend", "Ascend 950 · MapTRv2", "昇腾 950 · MapTRv2", "Five adapted driving models", "五项驾驶模型官方适配"),
+    ("Microsoft Research · Tongji University", "Microsoft Research", "LLM2CLIP · EVA-02", "LLM2CLIP · EVA-02", "AAAI 2026 Outstanding Paper", "AAAI 2026 杰出论文奖"),
+]
+
+
+def impact_id(case):
+    # Match the evidence register's stable project/organization identity.
+    return "case-" + hashlib.sha256((case["project"] + "|" + case["org"]).encode()).hexdigest()[:12]
+
+
 def render_industry(source, lang, cases):
-    """Regenerate the bilingual evidence list from one data source."""
+    """Regenerate bilingual evidence cards and editorial index from one data source."""
     cn = lang == "cn"
     title_idx = 1 if cn else 0
     description_idx = 3 if cn else 2
     grouped = [[case for case in cases if case["group"] == i] for i in range(len(IMPACT_GROUPS))]
-    lines = ['<div class="impact-stats" aria-label="' + ("按证据分类" if cn else "Browse by evidence type") + '">']
+    lines = ['<div class="impact-overview"><div class="impact-total"><strong>' + str(len(cases)) +
+             '</strong><span>' + ("公开证据案例" if cn else "Documented cases") + '</span></div>',
+             '<div class="impact-stats" aria-label="' + ("按证据分类" if cn else "Browse by evidence type") + '">']
     for i, group in enumerate(IMPACT_GROUPS):
-        lines.append(f'<a href="#impact-{i}"><span>{escape(group[title_idx])} · {len(grouped[i])}</span></a>')
-    lines.extend(['</div>', '</header>'])
+        lines.append(f'<a href="#impact-{i}"><strong>{len(grouped[i])}</strong><span>{escape(group[title_idx])}</span></a>')
+    lines.extend(['</div></div>', '</header>'])
+    featured = {case["org"]: case for case in cases}
+    available = [h for h in IMPACT_HIGHLIGHTS if h[0] in featured]
+    if available:
+        lines.append('<aside class="impact-featured" aria-label="' + ("重点案例" if cn else "Selected highlights") + '"><div class="impact-featured-label">' +
+                     ("重点案例" if cn else "SELECTED HIGHLIGHTS") + '</div><div class="impact-featured-grid">')
+        for org, label, en, zh, desc_en, desc_zh in available:
+            lines.append('<a class="impact-feature" href="#' + impact_id(featured[org]) + '"><span>' +
+                         escape(label) + '</span><strong>' + escape(zh if cn else en) +
+                         '</strong><small>' + escape(desc_zh if cn else desc_en) + ' <span aria-hidden="true">↘</span></small></a>')
+        lines.append('</div></aside>')
     for i, group in enumerate(IMPACT_GROUPS):
-        lines.append(f'<section class="impact-section" id="impact-{i}" aria-labelledby="impact-heading-{i}"><h2 id="impact-heading-{i}">{escape(group[title_idx])}</h2><p>{escape(group[description_idx])}</p><div class="impact-grid">')
+        lines.append(f'<section class="impact-section" id="impact-{i}" aria-labelledby="impact-heading-{i}"><div class="impact-section-head"><h2 id="impact-heading-{i}">{escape(group[title_idx])}</h2><span>{len(grouped[i])}</span></div><p>{escape(group[description_idx])}</p><div class="impact-grid">')
         for case in grouped[i]:
             media = case.get("media", {})
             visual = ''
             if media.get("src"):
                 alt = escape(media["zh" if cn else "en"])
-                visual = ('<figure class="impact-media"><img src="' + escape(media["src"]) +
-                          '" alt="' + alt + '" loading="lazy" decoding="async"><figcaption>' + alt + '</figcaption></figure>')
+                visual = ('<figure class="impact-media"><a href="' + escape(media["src"]) +
+                          '" target="_blank" rel="noopener" aria-label="' + ("查看原研究图" if cn else "View research figure") +
+                          ': ' + alt + '"><img src="' + escape(media["src"]) +
+                          '" alt="' + alt + '" loading="lazy" decoding="async"></a><figcaption>' +
+                          ("原研究图 ↗" if cn else "Research figure ↗") + '</figcaption></figure>')
             elif media.get("headline"):
-                visual = ('<div class="impact-evidence-visual"><span class="impact-evidence-kicker">' +
-                          ("案例摘要" if cn else "CASE HIGHLIGHT") + '</span><strong>' +
+                visual = ('<div class="impact-evidence-visual"><strong>' +
                           escape(media["headline"]) + '</strong><span>' + escape(media["sub"]) + '</span></div>')
             lines.extend([
                 '<article class="impact-card">',
-                visual,
-                '<span class="impact-venue">' + escape(case["venue"]) + '</span>',
-                '<h3>' + escape(case["project"]) + '</h3>',
-                '<div class="impact-org">' + escape(case["org"]) + '</div>',
+                '<div class="impact-card-heading" id="' + impact_id(case) + '">',
+                '<div class="impact-card-title"><h3>' + escape(case["org"]) + '</h3>',
+                '<div class="impact-project">' + escape(case["project"]) + '</div>',
+                '<span class="impact-venue">' + escape(case["venue"]) + '</span></div>',
+                visual, '</div>',
                 '<p>' + escape(case["zh" if cn else "en"]) + '</p>',
-                '<div class="impact-links">' + ''.join('<a href="' + escape(link[2]) + '">' + escape(link[title_idx]) + ' ↗</a>' for link in case["sources"]) + '</div>',
+                '<div class="impact-links"><span class="impact-source-label">' + ("来源证据" if cn else "Evidence") +
+                '</span>' + ''.join('<a href="' + escape(link[2]) + '">' + escape(link[title_idx]) + ' <span aria-hidden="true">↗</span></a>' for link in case["sources"]) + '</div>',
                 '</article>',
             ])
         lines.append('</div></section>')

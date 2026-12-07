@@ -336,6 +336,30 @@ OpenMMLab 的 MMTracking 与 MMDetection 集成 ByteTrack，提供官方算法�
 Microsoft and Autoware claims are based on first-party model and architecture documentation; OpenMMLab is an open-source engineering ecosystem, not a claim of production deployment.
 
 
+
+## 2026-12-07 — supplemental batch 07
+
+- [Source manifest (JSON)](manifest-2026-12-07-update-07.json): 2/3 original links captured; 0 supplemental sources; 0 pinned GitHub source files.
+- [Evidence digest (PDF)](evidence-digest-2026-12-07-update-07.pdf): one citation card per case.
+- Private bundle: `industry-evidence-2026-12-07-update-07.zip` · SHA-256: `8ca6db6138f99fb0d8ea1d7dfdb6dca63193c2846970dd1332562bc6827d6b47`.
+
+### New case
+
+### 23. (supplement) MapTR · MapTRv2 · DiffusionDrive · VAD · Senna — Huawei Ascend · Driving SDK
+
+Huawei Ascend’s official Driving SDK supports five of our driving models. MapTR, MapTRv2 and DiffusionDrive are release-tested and actively maintained; VAD and Senna remain available as development-validated reference models. Huawei’s official model documentation records Ascend 950 support for MapTRv2 and DiffusionDrive, including an eight-card MapTRv2 training benchmark on Atlas 950 SuperPoD.
+
+华为昇腾 Driving SDK 官方支持团队五项驾驶模型：MapTR、MapTRv2 和 DiffusionDrive 已通过版本测试发布且持续维护；VAD 和 Senna 已通过开发自验，作为参考模型保留。 华为官方适配文档进一步确认 MapTRv2 和 DiffusionDrive 已支持 Ascend 950 系列产品，并公布 MapTRv2 在 Atlas 950 SuperPoD 上的八卡训练测试结果。
+
+- [MapTRv2 — Ascend 950 support](https://gitcode.com/Ascend/DrivingSDK/blob/master/model_examples/MapTRv2/README.md) · 2026-12-07T11:36:52+00:00 UTC · Saved
+  - Brief source excerpt: “2026.5.29: 模型支持Ascend950系列产品”
+- [DiffusionDrive — Ascend 950 support](https://gitcode.com/Ascend/DrivingSDK/blob/branch_v26.1.0/model_examples/DiffusionDrive/README.md) · 2026-12-07T11:36:52+00:00 UTC · Saved
+  - Brief source excerpt: “2026.06.10: 模型支持torch2.7.1和Ascend950系列产品”
+- [Official GitHub activity](https://github.com/Ascend/DrivingSDK/activity) · 2026-12-07T11:36:52+00:00 UTC · Not captured
+
+The two first-party Ascend AtomGit documents explicitly record Ascend 950 model support. The GitHub activity page is client-rendered and excluded from the verified capture count. This supplements the existing Huawei case, not a new case.
+
+
 ## Maintenance
 
 1. Update `data/industry.json` for the public site. Verify each new claim against an authoritative source, and distinguish product adoption from collaboration.

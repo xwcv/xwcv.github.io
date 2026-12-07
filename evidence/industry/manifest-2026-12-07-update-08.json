@@ -1,0 +1,355 @@
+{
+  "schema_version": 1,
+  "archive_date": "2026-12-07",
+  "batch": "update-08",
+  "site": "https://xwcv.github.io/industry.html",
+  "case_count": 2,
+  "source_count": 6,
+  "sources": [
+    {
+      "id": "github-com-gair-nlp-davinci-magihuman-5ba0a52b6d",
+      "url": "https://github.com/GAIR-NLP/daVinci-MagiHuman",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Official project and acknowledgements"
+      ],
+      "web": {
+        "requested_url": "https://github.com/GAIR-NLP/daVinci-MagiHuman",
+        "final_url": "https://github.com/GAIR-NLP/daVinci-MagiHuman",
+        "retrieved_at": "2026-12-07T14:33:48+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-gair-nlp-davinci-magihuman-5ba0a52b6d/original.html",
+        "sha256": "64b11461a9898a04436df06b1969652e4c242d4939d8ff433dac605539bbe310",
+        "bytes": 342168,
+        "title": "GitHub - GAIR-NLP/daVinci-MagiHuman · GitHub",
+        "reader_file": "snapshots/github-com-gair-nlp-davinci-magihuman-5ba0a52b6d/original.reader.txt",
+        "text_chars": 9480
+      },
+      "github": {
+        "status": "saved",
+        "commit": "209209b7086eba2020c5439265221495a8357322",
+        "permalink": "https://github.com/GAIR-NLP/daVinci-MagiHuman/blob/209209b7086eba2020c5439265221495a8357322/README.md",
+        "repository": "GAIR-NLP/daVinci-MagiHuman",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/GAIR-NLP/daVinci-MagiHuman/209209b7086eba2020c5439265221495a8357322/README.md",
+          "final_url": "https://raw.githubusercontent.com/GAIR-NLP/daVinci-MagiHuman/209209b7086eba2020c5439265221495a8357322/README.md",
+          "retrieved_at": "2026-12-07T14:34:02+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-gair-nlp-davinci-magihuman-5ba0a52b6d/pinned-source.txt",
+          "sha256": "15274e6e097f9b76e7c3c248c660969300f512a143a60f8b95e354351e385261",
+          "bytes": 11869
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "Turbo-VAED"
+        }
+      ]
+    },
+    {
+      "id": "github-com-sandai-org-davinci-magihuman-blob-main-inference-pipeline-video--94e3a8d083",
+      "url": "https://github.com/SandAI-org/daVinci-MagiHuman/blob/main/inference/pipeline/video_generate.py",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Released inference pipeline"
+      ],
+      "web": {
+        "requested_url": "https://github.com/SandAI-org/daVinci-MagiHuman/blob/main/inference/pipeline/video_generate.py",
+        "final_url": "https://github.com/SandAI-org/daVinci-MagiHuman/blob/main/inference/pipeline/video_generate.py",
+        "retrieved_at": "2026-12-07T14:33:48+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-sandai-org-davinci-magihuman-blob-main-inference-pipeline-video--94e3a8d083/original.html",
+        "sha256": "98ab0ccab163030e9973e4818f2482672ceb3aeb8d7a4a046b049da2a8d3b2c9",
+        "bytes": 530799,
+        "title": "daVinci-MagiHuman/inference/pipeline/video_generate.py at main · SandAI-org/daVinci-MagiHuman · GitHub",
+        "reader_file": "snapshots/github-com-sandai-org-davinci-magihuman-blob-main-inference-pipeline-video--94e3a8d083/original.reader.txt",
+        "text_chars": 21148
+      },
+      "github": {
+        "status": "saved",
+        "commit": "9eb51e31838c04dc4a5beb6ee17d7c00888ecacc",
+        "permalink": "https://github.com/SandAI-org/daVinci-MagiHuman/blob/9eb51e31838c04dc4a5beb6ee17d7c00888ecacc/inference/pipeline/video_generate.py",
+        "repository": "SandAI-org/daVinci-MagiHuman",
+        "path": "inference/pipeline/video_generate.py",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/SandAI-org/daVinci-MagiHuman/9eb51e31838c04dc4a5beb6ee17d7c00888ecacc/inference/pipeline/video_generate.py",
+          "final_url": "https://raw.githubusercontent.com/SandAI-org/daVinci-MagiHuman/9eb51e31838c04dc4a5beb6ee17d7c00888ecacc/inference/pipeline/video_generate.py",
+          "retrieved_at": "2026-12-07T14:34:02+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-sandai-org-davinci-magihuman-blob-main-inference-pipeline-video--94e3a8d083/pinned-source.txt",
+          "sha256": "64231be78be6a762c8cafc656175c3e9db9b90d675bc240e7c800da4485d7da1",
+          "bytes": 23652
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "self.turbo_vae.decode"
+        }
+      ]
+    },
+    {
+      "id": "github-com-gair-nlp-davinci-magihuman-blob-main-example-sr-1080p-config-jso-4be86317c2",
+      "url": "https://github.com/GAIR-NLP/daVinci-MagiHuman/blob/main/example/sr_1080p/config.json",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "1080p example configuration"
+      ],
+      "web": {
+        "requested_url": "https://github.com/GAIR-NLP/daVinci-MagiHuman/blob/main/example/sr_1080p/config.json",
+        "final_url": "https://github.com/GAIR-NLP/daVinci-MagiHuman/blob/main/example/sr_1080p/config.json",
+        "retrieved_at": "2026-12-07T14:33:48+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-gair-nlp-davinci-magihuman-blob-main-example-sr-1080p-config-jso-4be86317c2/original.html",
+        "sha256": "ff848970208f9d13fc1b11b156482af86af6f35564235a5115e695b8206ea35e",
+        "bytes": 180822,
+        "title": "daVinci-MagiHuman/example/sr_1080p/config.json at main · GAIR-NLP/daVinci-MagiHuman · GitHub",
+        "reader_file": "snapshots/github-com-gair-nlp-davinci-magihuman-blob-main-example-sr-1080p-config-jso-4be86317c2/original.reader.txt",
+        "text_chars": 1010
+      },
+      "github": {
+        "status": "saved",
+        "commit": "209209b7086eba2020c5439265221495a8357322",
+        "permalink": "https://github.com/GAIR-NLP/daVinci-MagiHuman/blob/209209b7086eba2020c5439265221495a8357322/example/sr_1080p/config.json",
+        "repository": "GAIR-NLP/daVinci-MagiHuman",
+        "path": "example/sr_1080p/config.json",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/GAIR-NLP/daVinci-MagiHuman/209209b7086eba2020c5439265221495a8357322/example/sr_1080p/config.json",
+          "final_url": "https://raw.githubusercontent.com/GAIR-NLP/daVinci-MagiHuman/209209b7086eba2020c5439265221495a8357322/example/sr_1080p/config.json",
+          "retrieved_at": "2026-12-07T14:34:02+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-gair-nlp-davinci-magihuman-blob-main-example-sr-1080p-config-jso-4be86317c2/pinned-source.txt",
+          "sha256": "de71caaec2e491667969d85c08fbcd19a9f2aa6004d157f93888db03f72a0723",
+          "bytes": 705
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "\"use_turbo_vae\": true"
+        }
+      ]
+    },
+    {
+      "id": "www-modelscope-cn-models-gair-davinci-magihuman-c686b36c8e",
+      "url": "https://www.modelscope.cn/models/GAIR/daVinci-MagiHuman",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "ModelScope model page"
+      ],
+      "web": {
+        "requested_url": "https://www.modelscope.cn/models/GAIR/daVinci-MagiHuman",
+        "final_url": "https://www.modelscope.cn/models/GAIR/daVinci-MagiHuman",
+        "retrieved_at": "2026-12-07T14:33:48+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "review_required",
+        "title": "daVinci-MagiHuman - ModelScope 魔搭社区",
+        "error": "Client-rendered shell; model page title verified by indexed source, page body not captured."
+      }
+    },
+    {
+      "id": "github-com-hygon-ai-train-cookbook-das-blob-main-readme-md-db4e093ad8",
+      "url": "https://github.com/HYGON-AI/train-cookbook-das/blob/main/README.md",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "HYGON official validated model list"
+      ],
+      "web": {
+        "requested_url": "https://github.com/HYGON-AI/train-cookbook-das/blob/main/README.md",
+        "final_url": "https://github.com/HYGON-AI/train-cookbook-das/blob/main/README.md",
+        "retrieved_at": "2026-12-07T14:33:48+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-hygon-ai-train-cookbook-das-blob-main-readme-md-db4e093ad8/original.html",
+        "sha256": "b46f00f5e14c473af4741e8932d8538f35774a659f90d32fa8e57562b7e69197",
+        "bytes": 262877,
+        "title": "train-cookbook-das/README.md at main · HYGON-AI/train-cookbook-das · GitHub",
+        "reader_file": "snapshots/github-com-hygon-ai-train-cookbook-das-blob-main-readme-md-db4e093ad8/original.reader.txt",
+        "text_chars": 1972
+      },
+      "github": {
+        "status": "saved",
+        "commit": "a32c884e070a5855821a9528743d8771ab7eda25",
+        "permalink": "https://github.com/HYGON-AI/train-cookbook-das/blob/a32c884e070a5855821a9528743d8771ab7eda25/README.md",
+        "repository": "HYGON-AI/train-cookbook-das",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/HYGON-AI/train-cookbook-das/a32c884e070a5855821a9528743d8771ab7eda25/README.md",
+          "final_url": "https://raw.githubusercontent.com/HYGON-AI/train-cookbook-das/a32c884e070a5855821a9528743d8771ab7eda25/README.md",
+          "retrieved_at": "2026-12-07T14:34:02+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-hygon-ai-train-cookbook-das-blob-main-readme-md-db4e093ad8/pinned-source.txt",
+          "sha256": "b072313ec75a118f69fa1b77495b5288dfeb9213797de469888490853668ea7c",
+          "bytes": 14595
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 2,
+          "quote": "Maptrv2"
+        }
+      ]
+    },
+    {
+      "id": "github-com-hygon-ai-train-cookbook-das-blob-main-docs-model-framework-mmcv--6f7337db48",
+      "url": "https://github.com/HYGON-AI/train-cookbook-das/blob/main/docs/model-framework/mmcv/BW1100/Maptrv2.md",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "BW1100 MapTRv2 adaptation guide"
+      ],
+      "web": {
+        "requested_url": "https://github.com/HYGON-AI/train-cookbook-das/blob/main/docs/model-framework/mmcv/BW1100/Maptrv2.md",
+        "final_url": "https://github.com/HYGON-AI/train-cookbook-das/blob/main/docs/model-framework/mmcv/BW1100/Maptrv2.md",
+        "retrieved_at": "2026-12-07T14:33:48+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-hygon-ai-train-cookbook-das-blob-main-docs-model-framework-mmcv--6f7337db48/original.html",
+        "sha256": "bf769a89ff8dec1acbc996cab8500e7247eeb088a7b7bd10fc94296437bc9108",
+        "bytes": 189284,
+        "title": "train-cookbook-das/docs/model-framework/mmcv/BW1100/Maptrv2.md at main · HYGON-AI/train-cookbook-das · GitHub",
+        "reader_file": "snapshots/github-com-hygon-ai-train-cookbook-das-blob-main-docs-model-framework-mmcv--6f7337db48/original.reader.txt",
+        "text_chars": 626
+      },
+      "github": {
+        "status": "saved",
+        "commit": "a32c884e070a5855821a9528743d8771ab7eda25",
+        "permalink": "https://github.com/HYGON-AI/train-cookbook-das/blob/a32c884e070a5855821a9528743d8771ab7eda25/docs/model-framework/mmcv/BW1100/Maptrv2.md",
+        "repository": "HYGON-AI/train-cookbook-das",
+        "path": "docs/model-framework/mmcv/BW1100/Maptrv2.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/HYGON-AI/train-cookbook-das/a32c884e070a5855821a9528743d8771ab7eda25/docs/model-framework/mmcv/BW1100/Maptrv2.md",
+          "final_url": "https://raw.githubusercontent.com/HYGON-AI/train-cookbook-das/a32c884e070a5855821a9528743d8771ab7eda25/docs/model-framework/mmcv/BW1100/Maptrv2.md",
+          "retrieved_at": "2026-12-07T14:34:02+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-hygon-ai-train-cookbook-das-blob-main-docs-model-framework-mmcv--6f7337db48/pinned-source.txt",
+          "sha256": "369e33374f0322713c3fbe6db249448e39471ec3f9460c4c919a92154ff91ec3",
+          "bytes": 1416
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 2,
+          "quote": "MapTRv2 原生支持 BF16，在 HCU 上运行稳定"
+        }
+      ]
+    }
+  ],
+  "capture_method": "Unauthenticated HTTPS retrieval (HTML response body or published file), with derived reader text; GitHub file content also pinned to current commit. Images/scripts/stylesheets/embedded media not fetched separately. Not a notarized timestamp.",
+  "coverage": {
+    "linked_sources_saved": 5,
+    "linked_sources_total": 6,
+    "supplementary_sources_saved": 0,
+    "github_pins_saved": 5
+  },
+  "archive_bundle": {
+    "name": "industry-evidence-2026-12-07-update-08.zip",
+    "sha256": "19c3d30aa99382e02ea91a74b47d4f58174616067c9e3b2c39e365b576c949f5",
+    "storage": "Private GitHub archive",
+    "bytes": 296153
+  },
+  "cases": [
+    {
+      "group": 1,
+      "project": "Turbo-VAED",
+      "venue": "AAAI 2026",
+      "org": "Sand.ai · SII-GAIR",
+      "en": "The open-source daVinci-MagiHuman audio-video generation model integrates Turbo-VAED as a video decoder. Its released inference pipeline calls the Turbo-VAED decoder, and the 1080p example enables it by default. The project explicitly acknowledges Turbo-VAED.",
+      "zh": "Sand.ai 与 SII-GAIR 联合发布的开源音视频生成模型 daVinci-MagiHuman 集成 Turbo-VAED 作为视频解码器。公开推理代码直接调用该解码器，1080p 示例配置默认启用，并在项目中明确致谢 Turbo-VAED。",
+      "sources": [
+        [
+          "Official project and acknowledgements",
+          "官方项目与致谢",
+          "https://github.com/GAIR-NLP/daVinci-MagiHuman"
+        ],
+        [
+          "Released inference pipeline",
+          "公开推理代码",
+          "https://github.com/SandAI-org/daVinci-MagiHuman/blob/main/inference/pipeline/video_generate.py"
+        ],
+        [
+          "1080p example configuration",
+          "1080p 示例配置",
+          "https://github.com/GAIR-NLP/daVinci-MagiHuman/blob/main/example/sr_1080p/config.json"
+        ],
+        [
+          "ModelScope model page",
+          "魔搭模型页",
+          "https://www.modelscope.cn/models/GAIR/daVinci-MagiHuman"
+        ]
+      ],
+      "media": {
+        "headline": "Video decoder",
+        "sub": "Integrated in daVinci-MagiHuman"
+      },
+      "archive_case_id": "c49bae5e2efb",
+      "source_ids": [
+        "github-com-gair-nlp-davinci-magihuman-5ba0a52b6d",
+        "github-com-sandai-org-davinci-magihuman-blob-main-inference-pipeline-video--94e3a8d083",
+        "github-com-gair-nlp-davinci-magihuman-blob-main-example-sr-1080p-config-jso-4be86317c2",
+        "www-modelscope-cn-models-gair-davinci-magihuman-c686b36c8e"
+      ]
+    },
+    {
+      "group": 1,
+      "project": "MapTRv2",
+      "venue": "IJCV 2025",
+      "org": "HYGON · HCU",
+      "en": "HYGON's training cookbook lists MapTRv2 as validated on BW1000 and BW1100 HCU platforms. The BW1100 guide documents stable BF16 operation and a recommended eight-card training configuration.",
+      "zh": "海光 HCU 训练适配文档将 MapTRv2 列为 BW1000 与 BW1100 平台均已验证的模型，BW1100 指南记录了 BF16 稳定运行及推荐的八卡训练配置。",
+      "sources": [
+        [
+          "HYGON official validated model list",
+          "海光官方已验证模型清单",
+          "https://github.com/HYGON-AI/train-cookbook-das/blob/main/README.md"
+        ],
+        [
+          "BW1100 MapTRv2 adaptation guide",
+          "BW1100 MapTRv2 适配指南",
+          "https://github.com/HYGON-AI/train-cookbook-das/blob/main/docs/model-framework/mmcv/BW1100/Maptrv2.md"
+        ]
+      ],
+      "media": {
+        "headline": "BW1000 · BW1100",
+        "sub": "Validated on HYGON HCU"
+      },
+      "archive_case_id": "d1dd65a880f2",
+      "source_ids": [
+        "github-com-hygon-ai-train-cookbook-das-blob-main-readme-md-db4e093ad8",
+        "github-com-hygon-ai-train-cookbook-das-blob-main-docs-model-framework-mmcv--6f7337db48"
+      ]
+    }
+  ]
+}

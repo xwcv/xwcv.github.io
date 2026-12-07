@@ -93,10 +93,10 @@
 <h1>产业应用与转化</h1>
 <p>精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发案例。每条案例附原始出处，区分产品采用、工程参考、临床验证与合作研究。</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>26</strong><span>公开证据案例</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>28</strong><span>公开证据案例</span></div>
 <div class="impact-stats" aria-label="按证据分类">
 <a href="#impact-0"><strong>11</strong><span>产品与模型集成</span></a>
-<a href="#impact-1"><strong>10</strong><span>工程工具链与参考实现</span></a>
+<a href="#impact-1"><strong>12</strong><span>工程工具链与参考实现</span></a>
 <a href="#impact-2"><strong>1</strong><span>临床转化</span></a>
 <a href="#impact-3"><strong>4</strong><span>产业联合研发</span></a>
 </div></div>
@@ -219,7 +219,7 @@
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md">Eagle 官方实现 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程工具链与参考实现</h2><span>10</span></div><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程工具链与参考实现</h2><span>12</span></div><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
 <article class="impact-card">
 <div class="impact-card-heading" id="case-26bf2e265cfd">
 <div class="impact-card-title"><h3>Huawei Ascend · Driving SDK</h3>
@@ -319,6 +319,26 @@
 </div>
 <p>AMD 发布了基于 ROCm 的 Vision Mamba 参考实施指南，将 HUSTVL Vim 代码通过 HIP 运行于 AMD Instinct MI210 GPU，并记录训练、推理和性能评估。这是硬件适配与评测案例，而非量产部署声明。</p>
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://rocm.blogs.amd.com/artificial-intelligence/vision-mamba/README.html">AMD ROCm 官方工程文章 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/Vim">原项目 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-c49bae5e2efb">
+<div class="impact-card-title"><h3>Sand.ai · SII-GAIR</h3>
+<div class="impact-project">Turbo-VAED</div>
+<span class="impact-venue">AAAI 2026</span></div>
+<div class="impact-evidence-visual"><strong>Video decoder</strong><span>Integrated in daVinci-MagiHuman</span></div>
+</div>
+<p>Sand.ai 与 SII-GAIR 联合发布的开源音视频生成模型 daVinci-MagiHuman 集成 Turbo-VAED 作为视频解码器。公开推理代码直接调用该解码器，1080p 示例配置默认启用，并在项目中明确致谢 Turbo-VAED。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/GAIR-NLP/daVinci-MagiHuman">官方项目与致谢 <span aria-hidden="true">↗</span></a><a href="https://github.com/SandAI-org/daVinci-MagiHuman/blob/main/inference/pipeline/video_generate.py">公开推理代码 <span aria-hidden="true">↗</span></a><a href="https://github.com/GAIR-NLP/daVinci-MagiHuman/blob/main/example/sr_1080p/config.json">1080p 示例配置 <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.cn/models/GAIR/daVinci-MagiHuman">魔搭模型页 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-d1dd65a880f2">
+<div class="impact-card-title"><h3>HYGON · HCU</h3>
+<div class="impact-project">MapTRv2</div>
+<span class="impact-venue">IJCV 2025</span></div>
+<div class="impact-evidence-visual"><strong>BW1000 · BW1100</strong><span>Validated on HYGON HCU</span></div>
+</div>
+<p>海光 HCU 训练适配文档将 MapTRv2 列为 BW1000 与 BW1100 平台均已验证的模型，BW1100 指南记录了 BF16 稳定运行及推荐的八卡训练配置。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/HYGON-AI/train-cookbook-das/blob/main/README.md">海光官方已验证模型清单 <span aria-hidden="true">↗</span></a><a href="https://github.com/HYGON-AI/train-cookbook-das/blob/main/docs/model-framework/mmcv/BW1100/Maptrv2.md">BW1100 MapTRv2 适配指南 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
 <section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><div class="impact-section-head"><h2 id="impact-heading-2">临床转化</h2><span>1</span></div><p>临床研究证据与常规部署、监管审批分别表述。</p><div class="impact-grid">

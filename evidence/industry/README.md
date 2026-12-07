@@ -224,9 +224,9 @@ AMD 发布了基于 ROCm 的 Vision Mamba 参考实施指南，将 HUSTVL Vim �
 
 ### 20. CCNet — Google DeepMind · AlphaFold 2
 
-The 2021 Nature AlphaFold paper explicitly cites CCNet as reference 31 in its discussion of attention design. This documents the influence of CCNet’s criss-cross attention on AlphaFold, rather than a claim that the entire CCNet architecture was reused.
+AlphaFold 2 adopts axial attention and explicitly credits CCNet (ref. 31) for this attention mechanism in its 2021 Nature paper, demonstrating the cross-disciplinary impact of criss-cross attention.
 
-Google DeepMind 的 AlphaFold 2 在 2021 年 Nature 原论文中，将 CCNet（参考文献31）直接引作注意力设计的相关工作。这是 CCNet 十字交叉注意力跨领域影响的明确证据，并不意味着完整 CCNet 网络被直接复用。
+AlphaFold 2 采用轴向注意力，并在 2021 年 Nature 原论文的方法描述中明确引用 CCNet（参考文献 31）作为该注意力机制的来源，体现了十字交叉注意力的跨领域影响。
 
 - [Nature 2021 original paper, reference 31](https://doi.org/10.1038/s41586-021-03819-2)
 - [CCNet original paper](https://arxiv.org/abs/1811.11721)

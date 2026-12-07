@@ -118,8 +118,19 @@ def render_industry(source, lang, cases):
     for i, group in enumerate(IMPACT_GROUPS):
         lines.append(f'<section class="impact-section" id="impact-{i}" aria-labelledby="impact-heading-{i}"><h2 id="impact-heading-{i}">{escape(group[title_idx])}</h2><p>{escape(group[description_idx])}</p><div class="impact-grid">')
         for case in grouped[i]:
+            media = case.get("media", {})
+            visual = ''
+            if media.get("src"):
+                alt = escape(media["zh" if cn else "en"])
+                visual = ('<figure class="impact-media"><img src="' + escape(media["src"]) +
+                          '" alt="' + alt + '" loading="lazy" decoding="async"><figcaption>' + alt + '</figcaption></figure>')
+            elif media.get("headline"):
+                visual = ('<div class="impact-evidence-visual"><span class="impact-evidence-kicker">' +
+                          ("案例摘要" if cn else "CASE HIGHLIGHT") + '</span><strong>' +
+                          escape(media["headline"]) + '</strong><span>' + escape(media["sub"]) + '</span></div>')
             lines.extend([
                 '<article class="impact-card">',
+                visual,
                 '<span class="impact-venue">' + escape(case["venue"]) + '</span>',
                 '<h3>' + escape(case["project"]) + '</h3>',
                 '<div class="impact-org">' + escape(case["org"]) + '</div>',

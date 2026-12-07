@@ -255,6 +255,39 @@ Foundry 将 ViTMatte 纳入专业影视特效合成软件 Nuke 16 的官方 Catt
 The Cattery page is client-rendered: the original response shell was retained but is not treated as the model-listing evidence. Foundry’s official AI Solutions page explicitly lists ViTMatte. The indexed Cattery entry names both Cat models, Nuke 16.0 compatibility, and the HUSTVL source.
 
 
+
+## 2026-12-07 — supplemental batch 05
+
+- [Source manifest (JSON)](manifest-2026-12-07-update-05.json): 3/4 original links captured; 0 supplemental sources; 2 pinned GitHub source files.
+- [Evidence digest (PDF)](evidence-digest-2026-12-07-update-05.pdf): one citation card per case.
+- Private bundle: `industry-evidence-2026-12-07-update-05.zip` · SHA-256: `50ade1a52760c78f0117edb66a05846e2a8e92c721640fcfc7b8fcf954fe8867`.
+
+### New case
+
+### 22. ByteTrack — Google Cloud · Vertex AI
+
+Google Cloud officially lists ByteTrack Video Object Tracking in Vertex AI Model Garden, with a model card and a Colab entry for batch video predictions.
+
+Google Cloud 将 ByteTrack Video Object Tracking 正式收录于 Vertex AI Model Garden 官方模型目录，并提供模型卡片和 Colab 入口，支持视频批量预测。
+
+- [Google Cloud official model catalog](https://docs.cloud.google.com/vertex-ai/generative-ai/docs/model-garden/available-models?hl=zh-cn) · 2026-12-07T11:27:34+00:00 UTC · Not captured
+  - Brief source excerpt: “ByteTrack Video Object Tracking”
+
+### 23. MapTR · MapTRv2 · DiffusionDrive · VAD · Senna — Huawei Ascend · Driving SDK
+
+Huawei Ascend’s official Driving SDK supports five of our driving models. MapTR, MapTRv2 and DiffusionDrive are release-tested and actively maintained; VAD and Senna remain available as development-validated reference models.
+
+华为昇腾 Driving SDK 官方支持团队五项驾驶模型：MapTR、MapTRv2 和 DiffusionDrive 已通过版本测试发布且持续维护；VAD 和 Senna 已通过开发自验，作为参考模型保留。
+
+- [Official supported models](https://github.com/Ascend/DrivingSDK/blob/master/docs/zh/models/support_list.md) · 2026-12-07T11:27:34+00:00 UTC · Saved · [Pinned source](https://github.com/Ascend/DrivingSDK/blob/27375a9c561578d6aee7270edfac6ae7955942f5/docs/zh/models/support_list.md)
+  - Brief source excerpt: “MapTRv2”
+- [SDK model examples](https://github.com/Ascend/DrivingSDK/tree/master/model_examples) · 2026-12-07T11:27:34+00:00 UTC · Saved · [Pinned source](https://github.com/Ascend/DrivingSDK/blob/27375a9c561578d6aee7270edfac6ae7955942f5/model_examples/README.md)
+- [MapTRv2 official training example](https://github.com/Ascend/DrivingSDK/blob/master/model_examples/MapTRv2/README.md) · 2026-12-07T11:27:34+00:00 UTC · Saved · [Pinned source](https://github.com/Ascend/DrivingSDK/blob/27375a9c561578d6aee7270edfac6ae7955942f5/model_examples/MapTRv2/README.md)
+  - Brief source excerpt: “MapTRv2 for PyTorch”
+
+Google Cloud catalog was verified using indexed official documentation, but the direct HTTP capture failed (403). The original HTML and commit-pinned sources are archived for Huawei Ascend; the MapTRv2 example explicitly credits the HUSTVL implementation.
+
+
 ## Maintenance
 
 1. Update `data/industry.json` for the public site. Verify each new claim against an authoritative source, and distinguish product adoption from collaboration.

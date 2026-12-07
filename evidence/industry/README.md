@@ -77,9 +77,9 @@ PaddleDetection includes FairMOT and ByteTrack in its PP-Tracking toolkit, with 
 
 ### 07. YOLO-World — Ultralytics · Replicate
 
-Ultralytics provides YOLO-World model support for open-vocabulary object detection. Community-hosted YOLO-World models are also available via Replicate’s inference API.
+YOLO-World is officially integrated into Ultralytics YOLO, with pretrained weights migrated directly from the original project and full software support for open-vocabulary object detection. Community-hosted YOLO-World models are also available through Replicate’s inference API.
 
-Ultralytics 提供 YOLO-World 开放词汇目标检测模型支持；Replicate 平台亦托管了社区发布的 YOLO-World 模型，提供推理 API。
+YOLO-World 已正式集成到 Ultralytics YOLO 软件中，其预训练权重直接移植自原项目，并提供开放词汇目标检测的完整软件支持。Replicate 亦托管社区发布的 YOLO-World 模型，提供推理 API。
 
 - [Ultralytics YOLO-World](https://docs.ultralytics.com/models/yolo-world) · 2026-12-07T09:15:13+00:00 UTC · Saved
   - Brief source excerpt: “YOLO-World Model”
@@ -230,6 +230,30 @@ AlphaFold 2 采用轴向注意力，并在 2021 年 Nature 原论文的方法描
 
 - [Nature 2021 original paper, reference 31](https://doi.org/10.1038/s41586-021-03819-2)
 - [CCNet original paper](https://arxiv.org/abs/1811.11721)
+
+
+## 2026-12-07 — supplemental batch 04
+
+- [Source manifest (JSON)](manifest-2026-12-07-update-04.json): 2/3 original links captured; 0 supplemental sources; 1 pinned GitHub source files.
+- [Evidence digest (PDF)](evidence-digest-2026-12-07-update-04.pdf): one citation card per case.
+- Private bundle: `industry-evidence-2026-12-07-update-04.zip` · SHA-256: `0737d9de6ae1cb9d7495ebf29a7b82c2728c8877839c326a51a8a6744f151185`.
+
+### New case
+
+### 21. ViTMatte — Foundry · Nuke
+
+Foundry has integrated ViTMatte into its official Cattery model library for Nuke 16, releasing ViTMatte-B and ViTMatte-S in Nuke’s native .cat format. The models support high-quality alpha matting for professional visual-effects workflows, including hair, fur and motion blur.
+
+Foundry 将 ViTMatte 纳入专业影视特效合成软件 Nuke 16 的官方 Cattery 模型库，发布原生 .cat 格式的 ViTMatte-B 和 ViTMatte-S，用于高质量 Alpha 抠图，支持头发、毛发和运动模糊等复杂细节的处理。
+
+- [Foundry Cattery model page](https://community.foundry.com/cattery/38821/vitmatte) · 2026-12-07T10:32:56+00:00 UTC · Not captured
+- [Foundry AI solutions](https://colorway.foundry.com/ai-solutions) · 2026-12-07T10:32:56+00:00 UTC · Saved
+  - Brief source excerpt: “ViTMatte extracts high-quality alphas from camera images”
+- [Original project](https://github.com/hustvl/ViTMatte) · 2026-12-07T10:32:56+00:00 UTC · Saved · [Pinned source](https://github.com/hustvl/ViTMatte/blob/8cd7ef068380977c3962c4cb733cb1fe7f2241a5/README.md)
+  - Brief source excerpt: “Boosting Image Matting with Pretrained Plain Vision Transformers”
+
+The Cattery page is client-rendered: the original response shell was retained but is not treated as the model-listing evidence. Foundry’s official AI Solutions page explicitly lists ViTMatte. The indexed Cattery entry names both Cat models, Nuke 16.0 compatibility, and the HUSTVL source.
+
 
 ## Maintenance
 

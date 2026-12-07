@@ -216,6 +216,21 @@ AMD 发布了基于 ROCm 的 Vision Mamba 参考实施指南，将 HUSTVL Vim �
   - Brief source excerpt: “Vision Mamba on AMD GPU with ROCm”
 - [Original project](https://github.com/hustvl/Vim) · 2026-12-07T09:38:57+00:00 UTC · Saved · [Pinned source](https://github.com/hustvl/Vim/blob/dd0358ad1e42701f22afbefa0717cc8825cf9f45/README.md)
 
+## 2026-12-07 — supplemental batch 03
+
+- [Citation manifest (JSON)](manifest-2026-12-07-update-03.json)
+- [Evidence digest (PDF)](evidence-digest-2026-12-07-update-03.pdf)
+- Private bundle: `industry-evidence-2026-12-07-update-03.zip` · SHA-256: `a069e9ac443b1cf9f4fc027f086c63a3fddb6a85807d71e2658a0f83f7a77edf`.
+
+### 20. CCNet — Google DeepMind · AlphaFold 2
+
+The 2021 Nature AlphaFold paper explicitly cites CCNet as reference 31 in its discussion of attention design. This documents the influence of CCNet’s criss-cross attention on AlphaFold, rather than a claim that the entire CCNet architecture was reused.
+
+Google DeepMind 的 AlphaFold 2 在 2021 年 Nature 原论文中，将 CCNet（参考文献31）直接引作注意力设计的相关工作。这是 CCNet 十字交叉注意力跨领域影响的明确证据，并不意味着完整 CCNet 网络被直接复用。
+
+- [Nature 2021 original paper, reference 31](https://doi.org/10.1038/s41586-021-03819-2)
+- [CCNet original paper](https://arxiv.org/abs/1811.11721)
+
 ## Maintenance
 
 1. Update `data/industry.json` for the public site. Verify each new claim against an authoritative source, and distinguish product adoption from collaboration.

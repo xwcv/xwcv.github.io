@@ -1,3 +1,176 @@
 # Industry Impact Evidence Archive
 
-Dated evidence manifests and citation digests for the Industry Impact portfolio. Original third-party snapshots are retained privately.
+This is the source register for [Industry Impact](https://xwcv.github.io/industry.html). It is versioned in Git, rather than using a separate database. It records the provenance of evidence, not an assertion of commercial deployment. Full third-party HTML and source files are retained in the private offline bundle; this public directory contains only the register, brief evidence excerpts and the citation digest.
+
+## 2026-12-07 snapshot
+
+- [Source manifest (JSON)](manifest-2026-12-07.json): 30/31 original links captured; 3 supplemental sources; 21 pinned GitHub source files.
+- [Evidence digest (PDF)](evidence-digest-2026-12-07.pdf): one citation card per case.
+- Private bundle: `industry-evidence-2026-12-07.zip` · SHA-256: `1ee96e008e9b265a939c2867ed9c81bd11c33310c05cdba779fc4e8c54428c73`.
+- AWS blog capture returned HTTP 403; its two official GitHub sample repositories are archived as alternative evidence. The optional PubMed capture was also unavailable; the publisher page was captured.
+
+## Evidence by case
+
+### 01. Moebius — CNAPS Studio
+
+CNAPS Studio offers Moebius as a dedicated image-editing model for mask-based object removal in its creative workflow platform.
+
+CNAPS Studio 将 Moebius 集成为创意工作流平台中的独立图像编辑模型，用于基于掩码的物体移除。
+
+- [Product documentation](https://docs.cnaps.ai/moebius) · 2026-12-07T09:15:03+00:00 UTC · Saved
+  - Brief source excerpt: “Moebius is a lightweight image inpainting model from HUST Vision Lab and VIVO AI Lab (ECCV 2026).”
+- [Release notes](https://docs.cnaps.ai/release-note/v1-2-0) · 2026-12-07T09:15:03+00:00 UTC · Saved
+- [Original project](https://hustvl.github.io/Moebius/) · 2026-12-07T09:15:03+00:00 UTC · Saved
+
+### 02. EVA-02 — Jina AI
+
+The released jina-clip-v2 multimodal embedding model uses EVA02-L14 as its visual encoder and is available through Jina AI’s embedding API.
+
+Jina AI 发布的 jina-clip-v2 多模态嵌入模型采用 EVA02-L14 作为视觉编码器，并通过其 embedding API 提供服务。
+
+- [Model card & API](https://huggingface.co/jinaai/jina-clip-v2) · 2026-12-07T09:15:03+00:00 UTC · Saved
+  - Brief source excerpt: “the vision encoder EVA02-L14 (an efficient vision Transformer developed by BAAI).”
+- [Original project](https://github.com/baaivision/EVA) · 2026-12-07T09:15:03+00:00 UTC · Saved · [Pinned source](https://github.com/baaivision/EVA/blob/5623d08bb08a8268c7bc18e1d9b8b4bd651fe4d9/README.md)
+
+### 03. EVA — Salesforce Research
+
+Salesforce’s released BLIP-2 implementation in LAVIS employs an EVA vision encoder, providing visual representations for its vision–language models.
+
+Salesforce Research 发布的 LAVIS 中 BLIP-2 实现使用 EVA 视觉编码器，为视觉语言模型提供图像表征。
+
+- [LAVIS BLIP-2 implementation](https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py) · 2026-12-07T09:15:03+00:00 UTC · Saved · [Pinned source](https://github.com/salesforce/LAVIS/blob/05cb670f47296522e24e7727e366b4a997d28582/lavis/models/blip2_models/blip2.py)
+  - Brief source excerpt: “create_eva_vit_g”
+- [EVA encoder implementation](https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py) · 2026-12-07T09:15:06+00:00 UTC · Saved · [Pinned source](https://github.com/salesforce/LAVIS/blob/05cb670f47296522e24e7727e366b4a997d28582/lavis/models/eva_vit.py)
+
+### 04. ByteTrack — Ultralytics · Roboflow
+
+ByteTrack is supported as a tracking option in Ultralytics YOLO. Roboflow’s Supervision documentation also provides a workflow using ByteTrackTracker from the trackers package.
+
+Ultralytics YOLO 将 ByteTrack 纳入内置跟踪算法；Roboflow 的 Supervision 文档也提供基于 trackers 软件包中 ByteTrackTracker 的工作流。
+
+- [Ultralytics tracking docs](https://docs.ultralytics.com/modes/track) · 2026-12-07T09:15:06+00:00 UTC · Saved
+- [Roboflow Supervision](https://supervision.roboflow.com/latest/how_to/track_objects/) · 2026-12-07T09:15:06+00:00 UTC · Saved
+  - Brief source excerpt: “which provides ByteTrackTracker”
+- [Original project](https://github.com/FoundationVision/ByteTrack) · 2026-12-07T09:15:06+00:00 UTC · Saved · [Pinned source](https://github.com/FoundationVision/ByteTrack/blob/d1bf0191adff59bc8fcfeaa0b33d3d1642552a99/README.md)
+
+### 05. ByteTrack · FairMOT — Amazon Web Services
+
+AWS published a SageMaker reference workflow for training and deploying ByteTrack on custom data, building on its earlier FairMOT example. This is a developer reference solution, not a claim about AWS’s internal products.
+
+AWS 发布了利用 SageMaker 训练和部署 ByteTrack 的参考工作流，并在此前发布过 FairMOT 的部署案例。这是面向开发者的参考方案，不代表 AWS 内部产品采用。
+
+- [AWS technical article](https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/) · 2026-12-07T09:15:08+00:00 UTC · Not captured
+- [AWS official ByteTrack sample repository (alternative evidence)](https://github.com/aws-samples/amazon-sagemaker-bytetrack-custom-dataset) · 2026-12-07T09:16:46+00:00 UTC · Saved · [Pinned source](https://github.com/aws-samples/amazon-sagemaker-bytetrack-custom-dataset/blob/5ff344cdcb53ee00d1d588a32a8caf7813efb6a4/README.md)
+  - Brief source excerpt: “Train and Deploy ByteTrack model on custom dataset with Amazon SageMaker”
+- [AWS official FairMOT sample repository (alternative evidence)](https://github.com/aws-samples/amazon-sagemaker-multiple-object-tracking) · 2026-12-07T09:16:46+00:00 UTC · Saved · [Pinned source](https://github.com/aws-samples/amazon-sagemaker-multiple-object-tracking/blob/307468e789d8ac404059c9d759767edc2a65faad/README.md)
+  - Brief source excerpt: “FairMOT”
+
+### 06. FairMOT · ByteTrack — Baidu PaddlePaddle
+
+PaddleDetection includes FairMOT and ByteTrack in its PP-Tracking toolkit, with model configurations and deployment documentation for multi-object tracking.
+
+百度飞桨 PaddleDetection 的 PP-Tracking 工具链纳入 FairMOT 和 ByteTrack，并提供多目标跟踪模型配置与部署文档。
+
+- [PP-Tracking documentation](https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/mot/README.md) · 2026-12-07T09:15:09+00:00 UTC · Saved · [Pinned source](https://github.com/PaddlePaddle/PaddleDetection/blob/b25522a0f4bde8c80603f3ba5e3472059972e3b5/configs/mot/README.md)
+  - Brief source excerpt: “FairMOT”
+- [Deployment documentation](https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md) · 2026-12-07T09:15:10+00:00 UTC · Saved · [Pinned source](https://github.com/PaddlePaddle/PaddleDetection/blob/b25522a0f4bde8c80603f3ba5e3472059972e3b5/deploy/python/README.md)
+
+### 07. YOLO-World — Ultralytics · Replicate
+
+Ultralytics provides YOLO-World model support for open-vocabulary object detection. Community-hosted YOLO-World models are also available via Replicate’s inference API.
+
+Ultralytics 提供 YOLO-World 开放词汇目标检测模型支持；Replicate 平台亦托管了社区发布的 YOLO-World 模型，提供推理 API。
+
+- [Ultralytics YOLO-World](https://docs.ultralytics.com/models/yolo-world) · 2026-12-07T09:15:13+00:00 UTC · Saved
+  - Brief source excerpt: “YOLO-World Model”
+- [Community API model](https://replicate.com/zsxkib/yolo-world) · 2026-12-07T09:15:13+00:00 UTC · Saved
+- [Original project](https://github.com/AILab-CVC/YOLO-World) · 2026-12-07T09:15:13+00:00 UTC · Saved · [Pinned source](https://github.com/AILab-CVC/YOLO-World/blob/4f70adbaacf5685bd9ec5bea85f1f91057f6fc0b/README.md)
+
+### 08. 4D Gaussian Splatting — Backblaze Labs
+
+Backblaze’s open-source volumetric-capture reference pipeline uses HUSTVL’s 4DGaussians implementation as its CUDA reconstruction engine, connecting capture, training, and artifacts with B2 object storage. It is a reference sample rather than a verified production deployment.
+
+Backblaze Labs 的开源体积视频采集参考流程采用 HUSTVL 的 4DGaussians 实现作为 CUDA 动态重建引擎，并将采集、训练和产物与 B2 对象存储集成。目前属于参考实现，而非已证实的生产部署。
+
+- [Official Backblaze project](https://www.backblaze.com/labs/projects/4d-gaussian-splatting-volumetric-capture/) · 2026-12-07T09:15:16+00:00 UTC · Saved
+  - Brief source excerpt: “Local, keyless CUDA engine for the 4D training tail”
+- [Reference code](https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture) · 2026-12-07T09:15:17+00:00 UTC · Saved · [Pinned source](https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture/blob/91ec9ad444ffb9322f424509f1e0c56e61f62c5d/README.md)
+- [Original project](https://github.com/hustvl/4DGaussians) · 2026-12-07T09:15:18+00:00 UTC · Saved · [Pinned source](https://github.com/hustvl/4DGaussians/blob/843d5ac636c37e4b611242287754f3d4ed150144/README.md)
+
+### 09. EVA · EVA-02 — Hugging Face timm · OpenCLIP
+
+EVA-family image encoders and pretrained model configurations are supported in timm and OpenCLIP, making the architectures accessible across the open-source model ecosystem.
+
+timm 与 OpenCLIP 支持 EVA 系列视觉编码器及预训练模型配置，使该系列架构能够在开源模型生态中被复用。
+
+- [timm EVA models](https://huggingface.co/docs/timm/en/models/eva) · 2026-12-07T09:15:19+00:00 UTC · Saved
+  - Brief source excerpt: “EVA and EVA-02 Vision Transformers”
+- [OpenCLIP model configuration](https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json) · 2026-12-07T09:15:19+00:00 UTC · Saved · [Pinned source](https://github.com/mlfoundations/open_clip/blob/43dd80c461b73130df4dedad7f53724e7a0baff5/src/open_clip/model_configs/EVA02-E-14-plus.json)
+
+### 10. CCNet · Mask Scoring R-CNN — OpenMMLab
+
+OpenMMLab’s MMSegmentation and MMDetection libraries include implementations of CCNet and Mask Scoring R-CNN, respectively, as reusable vision components.
+
+OpenMMLab 的 MMSegmentation 和 MMDetection 工具库分别集成 CCNet 和 Mask Scoring R-CNN，提供可复用的视觉算法组件。
+
+- [MMSegmentation CCNet](https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet) · 2026-12-07T09:15:19+00:00 UTC · Saved · [Pinned source](https://github.com/open-mmlab/mmsegmentation/blob/b040e147adfa027bbc071b624bedf0ae84dfc922/configs/ccnet/README.md)
+- [MMDetection Mask Scoring R-CNN](https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn) · 2026-12-07T09:15:19+00:00 UTC · Saved · [Pinned source](https://github.com/open-mmlab/mmdetection/blob/cfd5d3a985b0249de009b67d04f37263e11cdf3d/configs/ms_rcnn/README.md)
+  - Brief source excerpt: “Mask Scoring R-CNN”
+
+### 11. GenDSA-V2 — Clinical research partners · Neusoft Medical Systems
+
+GenDSA-V2 was evaluated in a randomized controlled trial involving 1,068 patients for intraoperative radiation-dose reduction in digital subtraction angiography. The publication includes clinical and medical-device industry collaborators; clinical validation is distinguished from regulatory approval or routine commercial deployment.
+
+GenDSA-V2 在一项纳入 1,068 名患者的随机对照试验中得到验证，研究目标是降低数字减影血管造影术中的辐射剂量。论文包含临床与医疗设备企业合作者；临床验证不等同于监管审批或常规商业部署。
+
+- [Clinical trial publication](https://doi.org/10.1038/s41591-025-04042-6) · 2026-12-07T09:15:23+00:00 UTC · Saved
+  - Brief source excerpt: “A total of 1,068 patients (533 in intervention arm and 535 in control arm)”
+- [Original project](https://github.com/ZrH42/GenDSA-V2) · 2026-12-07T09:15:24+00:00 UTC · Saved · [Pinned source](https://github.com/ZrH42/GenDSA-V2/blob/63209ac6e5c296d9c268aed0685fa06d3be67ca1/README.md)
+- [PubMed indexed clinical trial abstract (supplementary)](https://pubmed.ncbi.nlm.nih.gov/41482562/) · 2026-12-07T09:16:46+00:00 UTC · Not captured
+- [Wuhan University clinical research report (supplementary)](https://en.whu.edu.cn/info/4661/56841.htm) · 2026-12-07T09:16:46+00:00 UTC · Saved
+
+### 12. ReCogDrive · UniDriveVLA — Xiaomi EV
+
+Joint research on vision–language–action models for autonomous driving, with publicly released code and research checkpoints in Xiaomi Research’s repositories. Public evidence establishes research collaboration, not deployment in a production vehicle.
+
+与小米汽车开展自动驾驶视觉语言动作模型联合研究，小米研究 GitHub 仓库公开了相关代码和研究权重。公开证据证明联合研发，不代表已在量产车辆部署。
+
+- [ReCogDrive](https://github.com/xiaomi-research/recogdrive) · 2026-12-07T09:15:26+00:00 UTC · Saved · [Pinned source](https://github.com/xiaomi-research/recogdrive/blob/cdf669afb02f0e04dd9c089f4ef5cf4c8d572842/README.md)
+  - Brief source excerpt: “Xiaomi EV”
+- [UniDriveVLA](https://github.com/xiaomi-research/UniDriveVLA) · 2026-12-07T09:15:26+00:00 UTC · Saved · [Pinned source](https://github.com/xiaomi-research/UniDriveVLA/blob/9ab5308c8146cd1124d11cbc315144852b56b5bb/README.md)
+
+### 13. VAD · VADv2 · Senna — Horizon Robotics
+
+Research with Horizon Robotics on vectorized end-to-end driving representations, probabilistic planning, and vision–language-model-assisted driving planning.
+
+与地平线联合开展矢量化端到端驾驶表征、概率规划以及视觉语言模型辅助驾驶规划研究。
+
+- [VAD & VADv2](https://github.com/hustvl/VAD) · 2026-12-07T09:15:26+00:00 UTC · Saved · [Pinned source](https://github.com/hustvl/VAD/blob/1688c4b1c3a9e2e7873ca9700ff8058170c0e3c8/README.md)
+  - Brief source excerpt: “Horizon Robotics”
+- [Senna](https://github.com/hustvl/Senna) · 2026-12-07T09:15:26+00:00 UTC · Saved · [Pinned source](https://github.com/hustvl/Senna/blob/31a3a2336e9494c254b612665fe55e95f67e9cae/README.md)
+
+### 14. VTP — MiniMax
+
+Joint research on scalable visual tokenizer pretraining for generation, with code and pretrained weights released through MiniMax’s official GitHub repository.
+
+与 MiniMax 联合研究面向生成的可扩展视觉 tokenizer 预训练，并通过 MiniMax 官方 GitHub 仓库公开代码和预训练权重。
+
+- [MiniMax VTP repository](https://github.com/MiniMax-AI/VTP) · 2026-12-07T09:15:35+00:00 UTC · Saved · [Pinned source](https://github.com/MiniMax-AI/VTP/blob/5ce1eb67010fff3c1eed483352483be6a1838556/README.md)
+  - Brief source excerpt: “MiniMax”
+
+### 15. Moebius — vivo AI Lab
+
+Joint research on compact, efficient image inpainting with vivo AI Lab. The research release targets reduced model size and computation; it does not establish that Moebius ships in a specific phone.
+
+与 vivo AI Lab 联合研究轻量高效的图像修复模型，重点降低模型规模与计算开销；研究发布本身不能证明 Moebius 已搭载于某款手机。
+
+- [Original project](https://hustvl.github.io/Moebius/) · 2026-12-07T09:15:03+00:00 UTC · Saved
+  - Brief source excerpt: “VIVO AI Lab”
+- [Code](https://github.com/hustvl/Moebius) · 2026-12-07T09:15:38+00:00 UTC · Saved · [Pinned source](https://github.com/hustvl/Moebius/blob/fc207b7a9b0c2836b7365b02a739aa91088f0f7f/README.md)
+
+## Maintenance
+
+1. Update `data/industry.json` for the public site. Verify each new claim against an authoritative source, and distinguish product adoption from collaboration.
+2. Make a dated offline capture of the original response or PDF. Retain original and resolved URL, retrieval time, status, bytes, SHA-256, and Git commit if applicable. Do not overwrite an older snapshot.
+3. Keep full third-party snapshots private; commit a new dated manifest and concise citation digest here, and append the new date to this index. Keep the archive bundle name and hash so it can be matched later.
+4. Run `python3 tools/build_site.py --check` and `python3 tools/check_site.py` for website changes.

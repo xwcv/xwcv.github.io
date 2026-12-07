@@ -16,7 +16,8 @@ from sitegen import (
 
 PAGES = [
     "index.html", "index_cn.html", "pubs.html", "pubs_cn.html",
-    "projs.html", "projs_cn.html", "group.html", "group_cn.html", "404.html",
+    "projs.html", "projs_cn.html", "group.html", "group_cn.html",
+    "industry.html", "industry_cn.html", "404.html",
 ]
 PUBS = ["pubs.html", "pubs_cn.html"]
 PROJS = ["projs.html", "projs_cn.html"]
@@ -290,6 +291,24 @@ def main():
         hrefs = re.findall(r'<a class="gal-card" href="([^"]+)"', source)
         report(hrefs == [project["href"] for project in projects],
                path + ": homepage retains all %d external project links" % len(projects))
+
+    cases = load("industry.json")
+    report(bool(cases) and all(
+        case.get("group") in range(4) and all(case.get(key) for key in ("project", "venue", "org", "en", "zh"))
+        and case.get("sources") and all(len(link) == 3 and all(link) and link[2].startswith("https://") for link in case["sources"])
+        for case in cases
+    ), "industry evidence records are bilingual and source-linked")
+    for path in ("industry.html", "industry_cn.html"):
+        source = (ROOT / path).read_text(encoding="utf-8")
+        report(source.count('<article class="impact-card">') == len(cases),
+               path + ": all industry evidence records render")
+        nav = re.search(r'<nav class="topnav".*?</nav>', source, re.S).group(0)
+        report('aria-current="page"' not in nav, path + ": industry retains the original main navigation")
+    for home, industry in (("index.html", "industry.html"), ("index_cn.html", "industry_cn.html")):
+        source = (ROOT / home).read_text(encoding="utf-8")
+        nav = re.search(r'<nav class="topnav".*?</nav>', source, re.S).group(0)
+        report(source.count('href="' + industry + '"') == 1 and industry not in nav,
+               home + ": one restrained industry link outside main navigation")
 
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
     tree = ET.parse(ROOT / "sitemap.xml")

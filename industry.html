@@ -62,8 +62,8 @@
 <p>Selected examples of how research by my collaborators and me is used in industry, open-source engineering and clinical research, alongside publicly documented joint research. Each entry links to its evidence and distinguishes actual integration, reference implementations, clinical validation and collaboration.</p>
 <!-- IMPACT:START -->
 <div class="impact-stats" aria-label="Browse by evidence type">
-<a href="#impact-0"><span>Product &amp; model integrations · 3</span></a>
-<a href="#impact-1"><span>Engineering tools &amp; reference implementations · 7</span></a>
+<a href="#impact-0"><span>Product &amp; model integrations · 6</span></a>
+<a href="#impact-1"><span>Engineering tools &amp; reference implementations · 8</span></a>
 <a href="#impact-2"><span>Clinical translation · 1</span></a>
 <a href="#impact-3"><span>Industry research collaborations · 4</span></a>
 </div>
@@ -89,6 +89,27 @@
 <div class="impact-org">Salesforce Research</div>
 <p>Salesforce’s released BLIP-2 implementation in LAVIS employs an EVA vision encoder, providing visual representations for its vision–language models.</p>
 <div class="impact-links"><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py">LAVIS BLIP-2 implementation ↗</a><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py">EVA encoder implementation ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">ECCV 2022</span>
+<h3>ByteTrack</h3>
+<div class="impact-org">SAS</div>
+<p>SAS Event Stream Processing added ByteTrack as an Object Tracker method in its May 2025 LTS release. Its product manual documents the implementation and recommends it over the IoU method in most cases.</p>
+<div class="impact-links"><a href="https://documentation.sas.com/api/collections/espcdc/v_077/docsets/espcreatewindows/content/espcreatewindows.pdf?locale=ol#page=128">Official product manual (pp. 122–125) ↗</a><a href="https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19">LTS release notes (May 2025) ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">Image and Vision Computing 2024</span>
+<h3>EVA-02</h3>
+<div class="impact-org">Zhipu AI · Tsinghua University</div>
+<p>The publicly released CogVLM-17B uses a pretrained EVA2-CLIP-E visual encoder, as documented in the original paper. This establishes adoption in the released research model, not in later commercial models.</p>
+<div class="impact-links"><a href="https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wang-et-al-CogVLM.pdf#page=4">CogVLM paper (Sec. 2.1) ↗</a><a href="https://github.com/zai-org/CogVLM/blob/main/README.md">Official model repository ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">Image and Vision Computing 2024</span>
+<h3>EVA-02</h3>
+<div class="impact-org">NVIDIA Research</div>
+<p>NVIDIA Research’s Eagle multimodal model includes an EVA-02 detection-pretrained vision tower. The official implementation provides instructions for obtaining its checkpoint; this is evidence of integration in the released Eagle research model.</p>
+<div class="impact-links"><a href="https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md">Eagle official implementation ↗</a></div>
 </article>
 </div></section>
 <section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><h2 id="impact-heading-1">Engineering tools &amp; reference implementations</h2><p>Documented integrations in developer tools, model libraries, cloud examples and reference pipelines.</p><div class="impact-grid">
@@ -140,6 +161,13 @@
 <div class="impact-org">OpenMMLab</div>
 <p>OpenMMLab’s MMSegmentation and MMDetection libraries include implementations of CCNet and Mask Scoring R-CNN, respectively, as reusable vision components.</p>
 <div class="impact-links"><a href="https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet">MMSegmentation CCNet ↗</a><a href="https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn">MMDetection Mask Scoring R-CNN ↗</a></div>
+</article>
+<article class="impact-card">
+<span class="impact-venue">ICML 2024</span>
+<h3>Vision Mamba</h3>
+<div class="impact-org">AMD ROCm</div>
+<p>AMD published a Vision Mamba reference implementation guide running the HUSTVL Vim code with HIP on AMD Instinct MI210 GPUs, documenting training, inference and performance evaluation under ROCm. It is a hardware-porting and evaluation case, not a claim of production deployment.</p>
+<div class="impact-links"><a href="https://rocm.blogs.amd.com/artificial-intelligence/vision-mamba/README.html">AMD official ROCm engineering article ↗</a><a href="https://github.com/hustvl/Vim">Original project ↗</a></div>
 </article>
 </div></section>
 <section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><h2 id="impact-heading-2">Clinical translation</h2><p>Clinical evidence, distinguished from routine deployment and regulatory approval.</p><div class="impact-grid">

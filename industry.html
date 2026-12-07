@@ -93,10 +93,10 @@
 <h1>Industry Impact</h1>
 <p>Selected examples of how research by my collaborators and me is used in industry, open-source engineering and clinical research, alongside publicly documented joint research. Each entry links to its evidence and distinguishes actual integration, reference implementations, clinical validation and collaboration.</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>26</strong><span>Documented cases</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>28</strong><span>Documented cases</span></div>
 <div class="impact-stats" aria-label="Browse by evidence type">
 <a href="#impact-0"><strong>11</strong><span>Product &amp; model integrations</span></a>
-<a href="#impact-1"><strong>10</strong><span>Engineering tools &amp; reference implementations</span></a>
+<a href="#impact-1"><strong>12</strong><span>Engineering tools &amp; reference implementations</span></a>
 <a href="#impact-2"><strong>1</strong><span>Clinical translation</span></a>
 <a href="#impact-3"><strong>4</strong><span>Industry research collaborations</span></a>
 </div></div>
@@ -219,7 +219,7 @@
 <div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md">Eagle official implementation <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">Engineering tools &amp; reference implementations</h2><span>10</span></div><p>Documented integrations in developer tools, model libraries, cloud examples and reference pipelines.</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">Engineering tools &amp; reference implementations</h2><span>12</span></div><p>Documented integrations in developer tools, model libraries, cloud examples and reference pipelines.</p><div class="impact-grid">
 <article class="impact-card">
 <div class="impact-card-heading" id="case-26bf2e265cfd">
 <div class="impact-card-title"><h3>Huawei Ascend · Driving SDK</h3>
@@ -319,6 +319,26 @@
 </div>
 <p>AMD published a Vision Mamba reference implementation guide running the HUSTVL Vim code with HIP on AMD Instinct MI210 GPUs, documenting training, inference and performance evaluation under ROCm. It is a hardware-porting and evaluation case, not a claim of production deployment.</p>
 <div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://rocm.blogs.amd.com/artificial-intelligence/vision-mamba/README.html">AMD official ROCm engineering article <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/Vim">Original project <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-c49bae5e2efb">
+<div class="impact-card-title"><h3>Sand.ai · SII-GAIR</h3>
+<div class="impact-project">Turbo-VAED</div>
+<span class="impact-venue">AAAI 2026</span></div>
+<div class="impact-evidence-visual"><strong>Video decoder</strong><span>Integrated in daVinci-MagiHuman</span></div>
+</div>
+<p>The open-source daVinci-MagiHuman audio-video generation model integrates Turbo-VAED as a video decoder. Its released inference pipeline calls the Turbo-VAED decoder, and the 1080p example enables it by default. The project explicitly acknowledges Turbo-VAED.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/GAIR-NLP/daVinci-MagiHuman">Official project and acknowledgements <span aria-hidden="true">↗</span></a><a href="https://github.com/SandAI-org/daVinci-MagiHuman/blob/main/inference/pipeline/video_generate.py">Released inference pipeline <span aria-hidden="true">↗</span></a><a href="https://github.com/GAIR-NLP/daVinci-MagiHuman/blob/main/example/sr_1080p/config.json">1080p example configuration <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.cn/models/GAIR/daVinci-MagiHuman">ModelScope model page <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-d1dd65a880f2">
+<div class="impact-card-title"><h3>HYGON · HCU</h3>
+<div class="impact-project">MapTRv2</div>
+<span class="impact-venue">IJCV 2025</span></div>
+<div class="impact-evidence-visual"><strong>BW1000 · BW1100</strong><span>Validated on HYGON HCU</span></div>
+</div>
+<p>HYGON&#x27;s training cookbook lists MapTRv2 as validated on BW1000 and BW1100 HCU platforms. The BW1100 guide documents stable BF16 operation and a recommended eight-card training configuration.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/HYGON-AI/train-cookbook-das/blob/main/README.md">HYGON official validated model list <span aria-hidden="true">↗</span></a><a href="https://github.com/HYGON-AI/train-cookbook-das/blob/main/docs/model-framework/mmcv/BW1100/Maptrv2.md">BW1100 MapTRv2 adaptation guide <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
 <section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><div class="impact-section-head"><h2 id="impact-heading-2">Clinical translation</h2><span>1</span></div><p>Clinical evidence, distinguished from routine deployment and regulatory approval.</p><div class="impact-grid">

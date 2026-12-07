@@ -17,7 +17,31 @@
         "CCNet 原论文",
         "https://arxiv.org/abs/1811.11721"
       ]
-    ]
+    ],
+    "media": {
+      "src": "res/proj/ccnet.png",
+      "en": "CCNet research illustration",
+      "zh": "CCNet 原研究示意图"
+    }
+  },
+  {
+    "group": 0,
+    "project": "ByteTrack",
+    "venue": "ECCV 2022",
+    "org": "Google Cloud · Vertex AI",
+    "en": "Google Cloud officially lists ByteTrack Video Object Tracking in Vertex AI Model Garden, with a model card and a Colab entry for batch video predictions.",
+    "zh": "Google Cloud 将 ByteTrack Video Object Tracking 正式收录于 Vertex AI Model Garden 官方模型目录，并提供模型卡片和 Colab 入口，支持视频批量预测。",
+    "sources": [
+      [
+        "Google Cloud official model catalog",
+        "Google Cloud 官方模型目录",
+        "https://docs.cloud.google.com/vertex-ai/generative-ai/docs/model-garden/available-models?hl=zh-cn"
+      ]
+    ],
+    "media": {
+      "headline": "Vertex AI",
+      "sub": "ByteTrack · Model Garden"
+    }
   },
   {
     "group": 0,
@@ -42,7 +66,12 @@
         "原项目",
         "https://github.com/hustvl/ViTMatte"
       ]
-    ]
+    ],
+    "media": {
+      "src": "res/proj/vitmatte.png",
+      "en": "ViTMatte research illustration",
+      "zh": "ViTMatte 原研究示意图"
+    }
   },
   {
     "group": 0,
@@ -67,7 +96,12 @@
         "原项目",
         "https://hustvl.github.io/Moebius/"
       ]
-    ]
+    ],
+    "media": {
+      "src": "res/proj/moebius.jpg",
+      "en": "Moebius research illustration",
+      "zh": "Moebius 原研究示意图"
+    }
   },
   {
     "group": 0,
@@ -87,7 +121,12 @@
         "原项目",
         "https://github.com/baaivision/EVA"
       ]
-    ]
+    ],
+    "media": {
+      "src": "res/proj/eva.png",
+      "en": "EVA-02 research illustration",
+      "zh": "EVA-02 原研究示意图"
+    }
   },
   {
     "group": 0,
@@ -107,7 +146,36 @@
         "EVA 编码器实现",
         "https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py"
       ]
-    ]
+    ],
+    "media": {
+      "headline": "BLIP-2",
+      "sub": "EVA vision encoder"
+    }
+  },
+  {
+    "group": 1,
+    "project": "MapTR · MapTRv2 · DiffusionDrive · VAD · Senna",
+    "venue": "ICLR 2023 · IJCV 2025 · CVPR 2025 · ICCV 2023 · IJCV 2026",
+    "org": "Huawei Ascend · Driving SDK",
+    "en": "Huawei Ascend’s official Driving SDK supports five of our driving models. MapTR, MapTRv2 and DiffusionDrive are release-tested and actively maintained; VAD and Senna remain available as development-validated reference models.",
+    "zh": "华为昇腾 Driving SDK 官方支持团队五项驾驶模型：MapTR、MapTRv2 和 DiffusionDrive 已通过版本测试发布且持续维护；VAD 和 Senna 已通过开发自验，作为参考模型保留。",
+    "sources": [
+      [
+        "Official supported models",
+        "官方模型清单",
+        "https://github.com/Ascend/DrivingSDK/blob/master/docs/zh/models/support_list.md"
+      ],
+      [
+        "SDK model examples",
+        "SDK 模型示例",
+        "https://github.com/Ascend/DrivingSDK/tree/master/model_examples"
+      ]
+    ],
+    "media": {
+      "src": "res/proj/maptr.jpg",
+      "en": "MapTR research illustration",
+      "zh": "MapTR 原研究示意图"
+    }
   },
   {
     "group": 1,
@@ -132,7 +200,12 @@
         "原项目",
         "https://github.com/FoundationVision/ByteTrack"
       ]
-    ]
+    ],
+    "media": {
+      "src": "res/proj/bytetrack.jpg",
+      "en": "ByteTrack research illustration",
+      "zh": "ByteTrack 原研究示意图"
+    }
   },
   {
     "group": 1,
@@ -147,7 +220,12 @@
         "AWS 技术文章",
         "https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/"
       ]
-    ]
+    ],
+    "media": {
+      "src": "res/proj/fairmot.jpg",
+      "en": "ByteTrack research illustration",
+      "zh": "ByteTrack 原研究示意图"
+    }
   },
   {
     "group": 1,
@@ -167,7 +245,11 @@
         "部署文档",
         "https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md"
       ]
-    ]
+    ],
+    "media": {
+      "headline": "PP-Tracking",
+      "sub": "Model library"
+    }
   },
   {
     "group": 0,
@@ -192,7 +274,12 @@
         "原项目",
         "https://github.com/AILab-CVC/YOLO-World"
       ]
-    ]
+    ],
+    "media": {
+      "src": "res/proj/yoloworld.png",
+      "en": "YOLO-World research illustration",
+      "zh": "YOLO-World 原研究示意图"
+    }
   },
   {
     "group": 1,
@@ -217,7 +304,12 @@
         "原项目",
         "https://github.com/hustvl/4DGaussians"
       ]
-    ]
+    ],
+    "media": {
+      "src": "res/proj/4dgs.jpg",
+      "en": "4D Gaussian Splatting research illustration",
+      "zh": "4D Gaussian Splatting 原研究示意图"
+    }
   },
   {
     "group": 1,
@@ -237,7 +329,11 @@
         "OpenCLIP 模型配置",
         "https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json"
       ]
-    ]
+    ],
+    "media": {
+      "headline": "timm / OpenCLIP",
+      "sub": "Model ecosystem"
+    }
   },
   {
     "group": 1,
@@ -257,7 +353,11 @@
         "MMDetection Mask Scoring R-CNN",
         "https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn"
       ]
-    ]
+    ],
+    "media": {
+      "headline": "OpenMMLab",
+      "sub": "Model configurations"
+    }
   },
   {
     "group": 2,
@@ -277,7 +377,11 @@
         "原项目",
         "https://github.com/ZrH42/GenDSA-V2"
       ]
-    ]
+    ],
+    "media": {
+      "headline": "1,068",
+      "sub": "Clinical trial participants"
+    }
   },
   {
     "group": 3,
@@ -297,7 +401,12 @@
         "UniDriveVLA",
         "https://github.com/xiaomi-research/UniDriveVLA"
       ]
-    ]
+    ],
+    "media": {
+      "src": "res/proj/recogdrive.jpg",
+      "en": "ReCogDrive research illustration",
+      "zh": "ReCogDrive 原研究示意图"
+    }
   },
   {
     "group": 3,
@@ -317,7 +426,12 @@
         "Senna",
         "https://github.com/hustvl/Senna"
       ]
-    ]
+    ],
+    "media": {
+      "src": "res/proj/vadv2.png",
+      "en": "VAD research illustration",
+      "zh": "VAD 原研究示意图"
+    }
   },
   {
     "group": 3,
@@ -332,7 +446,12 @@
         "MiniMax VTP 仓库",
         "https://github.com/MiniMax-AI/VTP"
       ]
-    ]
+    ],
+    "media": {
+      "src": "res/proj/vtp.jpg",
+      "en": "VTP research illustration",
+      "zh": "VTP 原研究示意图"
+    }
   },
   {
     "group": 3,
@@ -352,7 +471,11 @@
         "代码",
         "https://github.com/hustvl/Moebius"
       ]
-    ]
+    ],
+    "media": {
+      "headline": "Moebius",
+      "sub": "Joint research"
+    }
   },
   {
     "group": 0,
@@ -372,7 +495,11 @@
         "长期支持版本公告（2025年5月）",
         "https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19"
       ]
-    ]
+    ],
+    "media": {
+      "headline": "SAS ESP",
+      "sub": "2025 LTS"
+    }
   },
   {
     "group": 0,
@@ -392,7 +519,11 @@
         "官方模型仓库",
         "https://github.com/zai-org/CogVLM/blob/main/README.md"
       ]
-    ]
+    ],
+    "media": {
+      "headline": "CogVLM-17B",
+      "sub": "EVA2-CLIP-E"
+    }
   },
   {
     "group": 0,
@@ -407,7 +538,11 @@
         "Eagle 官方实现",
         "https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md"
       ]
-    ]
+    ],
+    "media": {
+      "headline": "Eagle",
+      "sub": "EVA-02 vision tower"
+    }
   },
   {
     "group": 1,
@@ -427,6 +562,11 @@
         "原项目",
         "https://github.com/hustvl/Vim"
       ]
-    ]
+    ],
+    "media": {
+      "src": "res/proj/vim.png",
+      "en": "Vision Mamba research illustration",
+      "zh": "Vision Mamba 原研究示意图"
+    }
   }
 ]

@@ -51,6 +51,19 @@
 .impact-links a:hover{background:var(--accent-soft);border-color:var(--accent)}
 .impact-note{border-top:1px solid var(--border);margin:22px 0 30px;padding-top:12px;color:var(--muted);font-size:13px}
 @media(max-width:640px){.impact-intro{padding:20px 16px}.impact-grid{grid-template-columns:1fr}.impact-card{padding:15px}.impact-section{margin:20px 0}}
+
+.impact-grid{gap:18px}
+.impact-card{padding:0 18px 18px;overflow:hidden}
+.impact-card>.impact-venue{margin-top:15px}
+.impact-media{margin:0 -18px;padding:12px 14px 0;background:#f6f8fb;border-bottom:1px solid var(--border)}
+.impact-media img{display:block;width:100%;height:162px;object-fit:contain;background:#fff;border-radius:6px}
+.impact-media figcaption{font:10px/1.5 var(--font-sans);color:#64748b;text-align:center;padding:5px 0 7px}
+.impact-evidence-visual{margin:0 -18px;padding:16px 20px;min-height:184px;display:flex;flex-direction:column;justify-content:center;gap:7px;background:linear-gradient(125deg,#eaf0f7,#f7f9fc);color:#183c67;border-bottom:1px solid var(--border);position:relative}
+.impact-evidence-visual:after{content:"";position:absolute;right:20px;top:24px;width:52px;height:52px;border:1px solid #b5c6dc;border-radius:50%;box-shadow:0 0 0 10px rgba(132,162,197,.09)}
+.impact-evidence-visual strong{font:700 clamp(20px,3vw,29px)/1.2 var(--font-sans);max-width:85%;z-index:1}
+.impact-evidence-visual span{font:13px/1.4 var(--font-sans);z-index:1}
+.impact-evidence-visual .impact-evidence-kicker{font-size:10px;letter-spacing:.12em;color:#526e8d}
+@media(max-width:640px){.impact-card{padding:0 15px 15px}.impact-media,.impact-evidence-visual{margin-left:-15px;margin-right:-15px}.impact-media img{height:155px}.impact-evidence-visual{min-height:155px}}
 </style>
 </head>
 <body>
@@ -62,14 +75,15 @@
 <p>精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发案例。每条案例附原始出处，区分产品采用、工程参考、临床验证与合作研究。</p>
 <!-- IMPACT:START -->
 <div class="impact-stats" aria-label="按证据分类">
-<a href="#impact-0"><span>产品与模型集成 · 9</span></a>
-<a href="#impact-1"><span>工程工具链与参考实现 · 7</span></a>
+<a href="#impact-0"><span>产品与模型集成 · 10</span></a>
+<a href="#impact-1"><span>工程工具链与参考实现 · 8</span></a>
 <a href="#impact-2"><span>临床转化 · 1</span></a>
 <a href="#impact-3"><span>产业联合研发 · 4</span></a>
 </div>
 </header>
 <section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><h2 id="impact-heading-0">产品与模型集成</h2><p>面向公开发布的产品或模型，有具体组件采用证据。</p><div class="impact-grid">
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/ccnet.png" alt="CCNet 原研究示意图" loading="lazy" decoding="async"><figcaption>CCNet 原研究示意图</figcaption></figure>
 <span class="impact-venue">ICCV 2019</span>
 <h3>CCNet</h3>
 <div class="impact-org">Google DeepMind · AlphaFold 2</div>
@@ -77,6 +91,15 @@
 <div class="impact-links"><a href="https://doi.org/10.1038/s41586-021-03819-2">AlphaFold Nature 原论文（参考文献31） ↗</a><a href="https://arxiv.org/abs/1811.11721">CCNet 原论文 ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>Vertex AI</strong><span>ByteTrack · Model Garden</span></div>
+<span class="impact-venue">ECCV 2022</span>
+<h3>ByteTrack</h3>
+<div class="impact-org">Google Cloud · Vertex AI</div>
+<p>Google Cloud 将 ByteTrack Video Object Tracking 正式收录于 Vertex AI Model Garden 官方模型目录，并提供模型卡片和 Colab 入口，支持视频批量预测。</p>
+<div class="impact-links"><a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/model-garden/available-models?hl=zh-cn">Google Cloud 官方模型目录 ↗</a></div>
+</article>
+<article class="impact-card">
+<figure class="impact-media"><img src="res/proj/vitmatte.png" alt="ViTMatte 原研究示意图" loading="lazy" decoding="async"><figcaption>ViTMatte 原研究示意图</figcaption></figure>
 <span class="impact-venue">Information Fusion 2024</span>
 <h3>ViTMatte</h3>
 <div class="impact-org">Foundry · Nuke</div>
@@ -84,6 +107,7 @@
 <div class="impact-links"><a href="https://community.foundry.com/cattery/38821/vitmatte">Foundry Cattery 模型页面 ↗</a><a href="https://colorway.foundry.com/ai-solutions">Foundry 官方 AI 产品介绍 ↗</a><a href="https://github.com/hustvl/ViTMatte">原项目 ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/moebius.jpg" alt="Moebius 原研究示意图" loading="lazy" decoding="async"><figcaption>Moebius 原研究示意图</figcaption></figure>
 <span class="impact-venue">ECCV 2026</span>
 <h3>Moebius</h3>
 <div class="impact-org">CNAPS Studio</div>
@@ -91,6 +115,7 @@
 <div class="impact-links"><a href="https://docs.cnaps.ai/moebius">产品文档 ↗</a><a href="https://docs.cnaps.ai/release-note/v1-2-0">版本公告 ↗</a><a href="https://hustvl.github.io/Moebius/">原项目 ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/eva.png" alt="EVA-02 原研究示意图" loading="lazy" decoding="async"><figcaption>EVA-02 原研究示意图</figcaption></figure>
 <span class="impact-venue">Image and Vision Computing 2024</span>
 <h3>EVA-02</h3>
 <div class="impact-org">Jina AI</div>
@@ -98,6 +123,7 @@
 <div class="impact-links"><a href="https://huggingface.co/jinaai/jina-clip-v2">模型卡与 API ↗</a><a href="https://github.com/baaivision/EVA">原项目 ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>BLIP-2</strong><span>EVA vision encoder</span></div>
 <span class="impact-venue">CVPR 2023</span>
 <h3>EVA</h3>
 <div class="impact-org">Salesforce Research</div>
@@ -105,6 +131,7 @@
 <div class="impact-links"><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py">BLIP-2 实现 ↗</a><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py">EVA 编码器实现 ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/yoloworld.png" alt="YOLO-World 原研究示意图" loading="lazy" decoding="async"><figcaption>YOLO-World 原研究示意图</figcaption></figure>
 <span class="impact-venue">CVPR 2024</span>
 <h3>YOLO-World</h3>
 <div class="impact-org">Ultralytics · Replicate</div>
@@ -112,6 +139,7 @@
 <div class="impact-links"><a href="https://docs.ultralytics.com/models/yolo-world">Ultralytics 模型文档 ↗</a><a href="https://replicate.com/zsxkib/yolo-world">社区 API 模型 ↗</a><a href="https://github.com/AILab-CVC/YOLO-World">原项目 ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>SAS ESP</strong><span>2025 LTS</span></div>
 <span class="impact-venue">ECCV 2022</span>
 <h3>ByteTrack</h3>
 <div class="impact-org">SAS</div>
@@ -119,6 +147,7 @@
 <div class="impact-links"><a href="https://documentation.sas.com/api/collections/espcdc/v_077/docsets/espcreatewindows/content/espcreatewindows.pdf?locale=ol#page=128">官方产品手册（第122–125页） ↗</a><a href="https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19">长期支持版本公告（2025年5月） ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>CogVLM-17B</strong><span>EVA2-CLIP-E</span></div>
 <span class="impact-venue">Image and Vision Computing 2024</span>
 <h3>EVA-02</h3>
 <div class="impact-org">Zhipu AI · Tsinghua University</div>
@@ -126,6 +155,7 @@
 <div class="impact-links"><a href="https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wang-et-al-CogVLM.pdf#page=4">CogVLM 论文（第2.1节） ↗</a><a href="https://github.com/zai-org/CogVLM/blob/main/README.md">官方模型仓库 ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>Eagle</strong><span>EVA-02 vision tower</span></div>
 <span class="impact-venue">Image and Vision Computing 2024</span>
 <h3>EVA-02</h3>
 <div class="impact-org">NVIDIA Research</div>
@@ -135,6 +165,15 @@
 </div></section>
 <section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><h2 id="impact-heading-1">工程工具链与参考实现</h2><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/maptr.jpg" alt="MapTR 原研究示意图" loading="lazy" decoding="async"><figcaption>MapTR 原研究示意图</figcaption></figure>
+<span class="impact-venue">ICLR 2023 · IJCV 2025 · CVPR 2025 · ICCV 2023 · IJCV 2026</span>
+<h3>MapTR · MapTRv2 · DiffusionDrive · VAD · Senna</h3>
+<div class="impact-org">Huawei Ascend · Driving SDK</div>
+<p>华为昇腾 Driving SDK 官方支持团队五项驾驶模型：MapTR、MapTRv2 和 DiffusionDrive 已通过版本测试发布且持续维护；VAD 和 Senna 已通过开发自验，作为参考模型保留。</p>
+<div class="impact-links"><a href="https://github.com/Ascend/DrivingSDK/blob/master/docs/zh/models/support_list.md">官方模型清单 ↗</a><a href="https://github.com/Ascend/DrivingSDK/tree/master/model_examples">SDK 模型示例 ↗</a></div>
+</article>
+<article class="impact-card">
+<figure class="impact-media"><img src="res/proj/bytetrack.jpg" alt="ByteTrack 原研究示意图" loading="lazy" decoding="async"><figcaption>ByteTrack 原研究示意图</figcaption></figure>
 <span class="impact-venue">ECCV 2022</span>
 <h3>ByteTrack</h3>
 <div class="impact-org">Ultralytics · Roboflow</div>
@@ -142,6 +181,7 @@
 <div class="impact-links"><a href="https://docs.ultralytics.com/modes/track">Ultralytics 跟踪文档 ↗</a><a href="https://supervision.roboflow.com/latest/how_to/track_objects/">Roboflow Supervision ↗</a><a href="https://github.com/FoundationVision/ByteTrack">原项目 ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/fairmot.jpg" alt="ByteTrack 原研究示意图" loading="lazy" decoding="async"><figcaption>ByteTrack 原研究示意图</figcaption></figure>
 <span class="impact-venue">ECCV 2022 · IJCV 2021</span>
 <h3>ByteTrack · FairMOT</h3>
 <div class="impact-org">Amazon Web Services</div>
@@ -149,6 +189,7 @@
 <div class="impact-links"><a href="https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/">AWS 技术文章 ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>PP-Tracking</strong><span>Model library</span></div>
 <span class="impact-venue">IJCV 2021 · ECCV 2022</span>
 <h3>FairMOT · ByteTrack</h3>
 <div class="impact-org">Baidu PaddlePaddle</div>
@@ -156,6 +197,7 @@
 <div class="impact-links"><a href="https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/mot/README.md">PP-Tracking 文档 ↗</a><a href="https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md">部署文档 ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/4dgs.jpg" alt="4D Gaussian Splatting 原研究示意图" loading="lazy" decoding="async"><figcaption>4D Gaussian Splatting 原研究示意图</figcaption></figure>
 <span class="impact-venue">CVPR 2024</span>
 <h3>4D Gaussian Splatting</h3>
 <div class="impact-org">Backblaze Labs</div>
@@ -163,6 +205,7 @@
 <div class="impact-links"><a href="https://www.backblaze.com/labs/projects/4d-gaussian-splatting-volumetric-capture/">Backblaze 官方项目 ↗</a><a href="https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture">参考代码 ↗</a><a href="https://github.com/hustvl/4DGaussians">原项目 ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>timm / OpenCLIP</strong><span>Model ecosystem</span></div>
 <span class="impact-venue">CVPR 2023 · Image and Vision Computing 2024</span>
 <h3>EVA · EVA-02</h3>
 <div class="impact-org">Hugging Face timm · OpenCLIP</div>
@@ -170,6 +213,7 @@
 <div class="impact-links"><a href="https://huggingface.co/docs/timm/en/models/eva">timm EVA 模型 ↗</a><a href="https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json">OpenCLIP 模型配置 ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>OpenMMLab</strong><span>Model configurations</span></div>
 <span class="impact-venue">ICCV 2019 · CVPR 2019</span>
 <h3>CCNet · Mask Scoring R-CNN</h3>
 <div class="impact-org">OpenMMLab</div>
@@ -177,6 +221,7 @@
 <div class="impact-links"><a href="https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet">MMSegmentation CCNet ↗</a><a href="https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn">MMDetection Mask Scoring R-CNN ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/vim.png" alt="Vision Mamba 原研究示意图" loading="lazy" decoding="async"><figcaption>Vision Mamba 原研究示意图</figcaption></figure>
 <span class="impact-venue">ICML 2024</span>
 <h3>Vision Mamba</h3>
 <div class="impact-org">AMD ROCm</div>
@@ -186,6 +231,7 @@
 </div></section>
 <section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><h2 id="impact-heading-2">临床转化</h2><p>临床研究证据与常规部署、监管审批分别表述。</p><div class="impact-grid">
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>1,068</strong><span>Clinical trial participants</span></div>
 <span class="impact-venue">Nature Medicine 2026</span>
 <h3>GenDSA-V2</h3>
 <div class="impact-org">Clinical research partners · Neusoft Medical Systems</div>
@@ -195,6 +241,7 @@
 </div></section>
 <section class="impact-section" id="impact-3" aria-labelledby="impact-heading-3"><h2 id="impact-heading-3">产业联合研发</h2><p>公开联合研发与代码发布，不等同于量产或商用。</p><div class="impact-grid">
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/recogdrive.jpg" alt="ReCogDrive 原研究示意图" loading="lazy" decoding="async"><figcaption>ReCogDrive 原研究示意图</figcaption></figure>
 <span class="impact-venue">ICLR 2026 · arXiv 2026</span>
 <h3>ReCogDrive · UniDriveVLA</h3>
 <div class="impact-org">Xiaomi EV</div>
@@ -202,6 +249,7 @@
 <div class="impact-links"><a href="https://github.com/xiaomi-research/recogdrive">ReCogDrive ↗</a><a href="https://github.com/xiaomi-research/UniDriveVLA">UniDriveVLA ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/vadv2.png" alt="VAD 原研究示意图" loading="lazy" decoding="async"><figcaption>VAD 原研究示意图</figcaption></figure>
 <span class="impact-venue">ICCV 2023 · ICLR 2026 · IJCV 2026</span>
 <h3>VAD · VADv2 · Senna</h3>
 <div class="impact-org">Horizon Robotics</div>
@@ -209,6 +257,7 @@
 <div class="impact-links"><a href="https://github.com/hustvl/VAD">VAD 与 VADv2 ↗</a><a href="https://github.com/hustvl/Senna">Senna ↗</a></div>
 </article>
 <article class="impact-card">
+<figure class="impact-media"><img src="res/proj/vtp.jpg" alt="VTP 原研究示意图" loading="lazy" decoding="async"><figcaption>VTP 原研究示意图</figcaption></figure>
 <span class="impact-venue">ECCV 2026</span>
 <h3>VTP</h3>
 <div class="impact-org">MiniMax</div>
@@ -216,6 +265,7 @@
 <div class="impact-links"><a href="https://github.com/MiniMax-AI/VTP">MiniMax VTP 仓库 ↗</a></div>
 </article>
 <article class="impact-card">
+<div class="impact-evidence-visual"><span class="impact-evidence-kicker">案例摘要</span><strong>Moebius</strong><span>Joint research</span></div>
 <span class="impact-venue">ECCV 2026</span>
 <h3>Moebius</h3>
 <div class="impact-org">vivo AI Lab</div>

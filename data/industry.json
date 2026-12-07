@@ -21,6 +21,31 @@
   },
   {
     "group": 0,
+    "project": "ViTMatte",
+    "venue": "Information Fusion 2024",
+    "org": "Foundry · Nuke",
+    "en": "Foundry has integrated ViTMatte into its official Cattery model library for Nuke 16, releasing ViTMatte-B and ViTMatte-S in Nuke’s native .cat format. The models support high-quality alpha matting for professional visual-effects workflows, including hair, fur and motion blur.",
+    "zh": "Foundry 将 ViTMatte 纳入专业影视特效合成软件 Nuke 16 的官方 Cattery 模型库，发布原生 .cat 格式的 ViTMatte-B 和 ViTMatte-S，用于高质量 Alpha 抠图，支持头发、毛发和运动模糊等复杂细节的处理。",
+    "sources": [
+      [
+        "Foundry Cattery model page",
+        "Foundry Cattery 模型页面",
+        "https://community.foundry.com/cattery/38821/vitmatte"
+      ],
+      [
+        "Foundry AI solutions",
+        "Foundry 官方 AI 产品介绍",
+        "https://colorway.foundry.com/ai-solutions"
+      ],
+      [
+        "Original project",
+        "原项目",
+        "https://github.com/hustvl/ViTMatte"
+      ]
+    ]
+  },
+  {
+    "group": 0,
     "project": "Moebius",
     "venue": "ECCV 2026",
     "org": "CNAPS Studio",
@@ -145,12 +170,12 @@
     ]
   },
   {
-    "group": 1,
+    "group": 0,
     "project": "YOLO-World",
     "venue": "CVPR 2024",
     "org": "Ultralytics · Replicate",
-    "en": "Ultralytics provides YOLO-World model support for open-vocabulary object detection. Community-hosted YOLO-World models are also available via Replicate’s inference API.",
-    "zh": "Ultralytics 提供 YOLO-World 开放词汇目标检测模型支持；Replicate 平台亦托管了社区发布的 YOLO-World 模型，提供推理 API。",
+    "en": "YOLO-World is officially integrated into Ultralytics YOLO, with pretrained weights migrated directly from the original project and full software support for open-vocabulary object detection. Community-hosted YOLO-World models are also available through Replicate’s inference API.",
+    "zh": "YOLO-World 已正式集成到 Ultralytics YOLO 软件中，其预训练权重直接移植自原项目，并提供开放词汇目标检测的完整软件支持。Replicate 亦托管社区发布的 YOLO-World 模型，提供推理 API。",
     "sources": [
       [
         "Ultralytics YOLO-World",

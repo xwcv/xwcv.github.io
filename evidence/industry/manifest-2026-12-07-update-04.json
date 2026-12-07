@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "archive_date": "2026-12-07",
+  "batch": "update-04",
+  "site": "https://xwcv.github.io/industry.html",
+  "case_count": 1,
+  "source_count": 3,
+  "sources": [
+    {
+      "id": "community-foundry-com-cattery-38821-vitmatte-3b7271a555",
+      "url": "https://community.foundry.com/cattery/38821/vitmatte",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Foundry Cattery model page"
+      ],
+      "web": {
+        "requested_url": "https://community.foundry.com/cattery/38821/vitmatte",
+        "final_url": "https://community.foundry.com/cattery/38821/vitmatte",
+        "retrieved_at": "2026-12-07T10:32:56+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "review_required",
+        "file": "snapshots/community-foundry-com-cattery-38821-vitmatte-3b7271a555/original.html",
+        "sha256": "bb94895fc3440c57ce4e6cd9fb7fbb66b3146406b75f0a86d97bb57360ae4f37",
+        "bytes": 17351,
+        "title": "Cattery",
+        "reader_file": "snapshots/community-foundry-com-cattery-38821-vitmatte-3b7271a555/original.reader.txt",
+        "text_chars": 128
+      }
+    },
+    {
+      "id": "colorway-foundry-com-ai-solutions-8f0cae1b7e",
+      "url": "https://colorway.foundry.com/ai-solutions",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Foundry AI solutions"
+      ],
+      "web": {
+        "requested_url": "https://colorway.foundry.com/ai-solutions",
+        "final_url": "https://colorway.foundry.com/ai-solutions",
+        "retrieved_at": "2026-12-07T10:32:56+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/colorway-foundry-com-ai-solutions-8f0cae1b7e/original.html",
+        "sha256": "4050332dfca566c5a0535316cea67f137282340e981fe101407ce878cd01f73f",
+        "bytes": 50529,
+        "title": "Foundry AI Tools for VFX & Animation | Foundry",
+        "reader_file": "snapshots/colorway-foundry-com-ai-solutions-8f0cae1b7e/original.reader.txt",
+        "text_chars": 4891
+      },
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "ViTMatte extracts high-quality alphas from camera images"
+        }
+      ]
+    },
+    {
+      "id": "github-com-hustvl-vitmatte-d316036073",
+      "url": "https://github.com/hustvl/ViTMatte",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Original project"
+      ],
+      "web": {
+        "requested_url": "https://github.com/hustvl/ViTMatte",
+        "final_url": "https://github.com/hustvl/ViTMatte",
+        "retrieved_at": "2026-12-07T10:32:56+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-hustvl-vitmatte-d316036073/original.html",
+        "sha256": "339e6f560ad57afc6ce088155c0629779b3c53e19abee15d39a1b948a03b42d0",
+        "bytes": 269013,
+        "title": "GitHub - hustvl/ViTMatte: [Information Fusion (Vol.103, Mar. '24)] Boosting Image Matting with Pretrained Plain Vision Transformers · GitHub",
+        "reader_file": "snapshots/github-com-hustvl-vitmatte-d316036073/original.reader.txt",
+        "text_chars": 4589
+      },
+      "github": {
+        "status": "saved",
+        "commit": "8cd7ef068380977c3962c4cb733cb1fe7f2241a5",
+        "permalink": "https://github.com/hustvl/ViTMatte/blob/8cd7ef068380977c3962c4cb733cb1fe7f2241a5/README.md",
+        "repository": "hustvl/ViTMatte",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/hustvl/ViTMatte/8cd7ef068380977c3962c4cb733cb1fe7f2241a5/README.md",
+          "final_url": "https://raw.githubusercontent.com/hustvl/ViTMatte/8cd7ef068380977c3962c4cb733cb1fe7f2241a5/README.md",
+          "retrieved_at": "2026-12-07T10:33:27+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-hustvl-vitmatte-d316036073/pinned-source.txt",
+          "sha256": "85ee45b8db8be97110560b8de9af5d765b1eead5bbe941a6fdf1b8451a2c2d14",
+          "bytes": 6610
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "Boosting Image Matting with Pretrained Plain Vision Transformers"
+        }
+      ]
+    }
+  ],
+  "capture_method": "Unauthenticated HTTPS retrieval (HTML response body or published file), with derived reader text; GitHub file content also pinned to current commit. Images/scripts/stylesheets/embedded media not fetched separately. Not a notarized timestamp.",
+  "coverage": {
+    "linked_sources_saved": 2,
+    "linked_sources_total": 3,
+    "supplementary_sources_saved": 0,
+    "github_pins_saved": 1
+  },
+  "archive_bundle": {
+    "name": "industry-evidence-2026-12-07-update-04.zip",
+    "sha256": "0737d9de6ae1cb9d7495ebf29a7b82c2728c8877839c326a51a8a6744f151185",
+    "storage": "Private GitHub archive",
+    "bytes": 100533
+  },
+  "cases": [
+    {
+      "group": 0,
+      "project": "ViTMatte",
+      "venue": "Information Fusion 2024",
+      "org": "Foundry · Nuke",
+      "en": "Foundry has integrated ViTMatte into its official Cattery model library for Nuke 16, releasing ViTMatte-B and ViTMatte-S in Nuke’s native .cat format. The models support high-quality alpha matting for professional visual-effects workflows, including hair, fur and motion blur.",
+      "zh": "Foundry 将 ViTMatte 纳入专业影视特效合成软件 Nuke 16 的官方 Cattery 模型库，发布原生 .cat 格式的 ViTMatte-B 和 ViTMatte-S，用于高质量 Alpha 抠图，支持头发、毛发和运动模糊等复杂细节的处理。",
+      "sources": [
+        [
+          "Foundry Cattery model page",
+          "Foundry Cattery 模型页面",
+          "https://community.foundry.com/cattery/38821/vitmatte"
+        ],
+        [
+          "Foundry AI solutions",
+          "Foundry 官方 AI 产品介绍",
+          "https://colorway.foundry.com/ai-solutions"
+        ],
+        [
+          "Original project",
+          "原项目",
+          "https://github.com/hustvl/ViTMatte"
+        ]
+      ],
+      "archive_case_id": "6d0435c03e64",
+      "source_ids": [
+        "community-foundry-com-cattery-38821-vitmatte-3b7271a555",
+        "colorway-foundry-com-ai-solutions-8f0cae1b7e",
+        "github-com-hustvl-vitmatte-d316036073"
+      ]
+    }
+  ]
+}

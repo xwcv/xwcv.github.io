@@ -186,8 +186,8 @@
     "project": "MapTR · MapTRv2 · DiffusionDrive · VAD · Senna",
     "venue": "ICLR 2023 · IJCV 2025 · CVPR 2025 · ICCV 2023 · IJCV 2026",
     "org": "Huawei Ascend · Driving SDK",
-    "en": "Huawei Ascend’s official Driving SDK supports five of our driving models. MapTR, MapTRv2 and DiffusionDrive are release-tested and actively maintained; VAD and Senna remain available as development-validated reference models.",
-    "zh": "华为昇腾 Driving SDK 官方支持团队五项驾驶模型：MapTR、MapTRv2 和 DiffusionDrive 已通过版本测试发布且持续维护；VAD 和 Senna 已通过开发自验，作为参考模型保留。",
+    "en": "Huawei Ascend’s official Driving SDK supports five of our driving models. MapTR, MapTRv2 and DiffusionDrive are release-tested and actively maintained; VAD and Senna remain available as development-validated reference models. Huawei’s official model documentation records Ascend 950 support for MapTRv2 and DiffusionDrive, including an eight-card MapTRv2 training benchmark on Atlas 950 SuperPoD.",
+    "zh": "华为昇腾 Driving SDK 官方支持团队五项驾驶模型：MapTR、MapTRv2 和 DiffusionDrive 已通过版本测试发布且持续维护；VAD 和 Senna 已通过开发自验，作为参考模型保留。 华为官方适配文档进一步确认 MapTRv2 和 DiffusionDrive 已支持 Ascend 950 系列产品，并公布 MapTRv2 在 Atlas 950 SuperPoD 上的八卡训练测试结果。",
     "sources": [
       [
         "Official supported models",
@@ -203,6 +203,16 @@
         "MapTRv2 official example",
         "MapTRv2 官方适配实例",
         "https://github.com/Ascend/DrivingSDK/blob/master/model_examples/MapTRv2/README.md"
+      ],
+      [
+        "MapTRv2 — Ascend 950 support",
+        "MapTRv2 昇腾950适配",
+        "https://gitcode.com/Ascend/DrivingSDK/blob/master/model_examples/MapTRv2/README.md"
+      ],
+      [
+        "DiffusionDrive — Ascend 950 support",
+        "DiffusionDrive 昇腾950适配",
+        "https://gitcode.com/Ascend/DrivingSDK/blob/branch_v26.1.0/model_examples/DiffusionDrive/README.md"
       ]
     ],
     "media": {

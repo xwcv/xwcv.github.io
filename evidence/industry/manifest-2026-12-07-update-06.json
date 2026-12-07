@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "archive_date": "2026-12-07",
+  "batch": "update-06",
+  "site": "https://xwcv.github.io/industry.html",
+  "case_count": 3,
+  "source_count": 8,
+  "sources": [
+    {
+      "id": "huggingface-co-microsoft-llm2clip-eva02-l-14-336-65d331199c",
+      "url": "https://huggingface.co/microsoft/LLM2CLIP-EVA02-L-14-336",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Microsoft model card"
+      ],
+      "web": {
+        "requested_url": "https://huggingface.co/microsoft/LLM2CLIP-EVA02-L-14-336",
+        "final_url": "https://huggingface.co/microsoft/LLM2CLIP-EVA02-L-14-336",
+        "retrieved_at": "2026-12-07T11:32:58+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/huggingface-co-microsoft-llm2clip-eva02-l-14-336-65d331199c/original.html",
+        "sha256": "755e4967f9bc4aeca2d0ffd558095e78d4e21ca9921504a0de88cf118a6e7bf9",
+        "bytes": 131432,
+        "title": "microsoft/LLM2CLIP-EVA02-L-14-336 · Hugging Face",
+        "reader_file": "snapshots/huggingface-co-microsoft-llm2clip-eva02-l-14-336-65d331199c/original.reader.txt",
+        "text_chars": 4605
+      },
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "LLM2CLIP-EVA02-L-14-336"
+        }
+      ]
+    },
+    {
+      "id": "www-microsoft-com-en-us-research-project-llm2clip-512ebdbc58",
+      "url": "https://www.microsoft.com/en-us/research/project/llm2clip/",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Microsoft Research project"
+      ],
+      "web": {
+        "requested_url": "https://www.microsoft.com/en-us/research/project/llm2clip/",
+        "final_url": "https://www.microsoft.com/en-us/research/project/llm2clip/",
+        "retrieved_at": "2026-12-07T11:32:58+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "status": "saved",
+        "file": "snapshots/www-microsoft-com-en-us-research-project-llm2clip-512ebdbc58/original.html",
+        "sha256": "792ff927be24ee23cee9de3decca7d5d9ac9354bef837eee218fe0316250cd85",
+        "bytes": 191570,
+        "title": "LLM2CLIP: Powerful Language Model Unlocks Richer Visual Representation - Microsoft Research Your Privacy Choices Opt-Out Icon Your Privacy Choices Opt-Out Icon",
+        "reader_file": "snapshots/www-microsoft-com-en-us-research-project-llm2clip-512ebdbc58/original.reader.txt",
+        "text_chars": 2999
+      },
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "EVA02"
+        }
+      ]
+    },
+    {
+      "id": "aaai-org-about-aaai-aaai-awards-aaai-conference-paper-awards-and-recognitio-df4d46ad6a",
+      "url": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "AAAI 2026 award list"
+      ],
+      "web": {
+        "requested_url": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+        "final_url": "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/",
+        "retrieved_at": "2026-12-07T11:32:58+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=UTF-8",
+        "status": "saved",
+        "file": "snapshots/aaai-org-about-aaai-aaai-awards-aaai-conference-paper-awards-and-recognitio-df4d46ad6a/original.html",
+        "sha256": "bae036fc0657c1b27c2800638ac4218bf221bbaedac77fe72971d669d00954d9",
+        "bytes": 194239,
+        "title": "AAAI Conference Paper Awards and Recognition - AAAI",
+        "reader_file": "snapshots/aaai-org-about-aaai-aaai-awards-aaai-conference-paper-awards-and-recognitio-df4d46ad6a/original.reader.txt",
+        "text_chars": 28478
+      },
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "AAAI-26 Outstanding Paper Awards"
+        }
+      ]
+    },
+    {
+      "id": "github-com-autowarefoundation-autoware-documentation-blob-main-docs-design--6384877d19",
+      "url": "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "Autoware architecture"
+      ],
+      "web": {
+        "requested_url": "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md",
+        "final_url": "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md",
+        "retrieved_at": "2026-12-07T11:32:58+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-autowarefoundation-autoware-documentation-blob-main-docs-design--6384877d19/original.html",
+        "sha256": "5d45749d14309a2c61a9dbeadd3a2f82d49aef67b47b720930d841f114c4e727",
+        "bytes": 233555,
+        "title": "autoware-documentation/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md at main · autowarefoundation/autoware-documentation · GitHub",
+        "reader_file": "snapshots/github-com-autowarefoundation-autoware-documentation-blob-main-docs-design--6384877d19/original.reader.txt",
+        "text_chars": 7218
+      },
+      "github": {
+        "status": "saved",
+        "commit": "5004c6fb5b98ade8681aeb79970224775277b89a",
+        "permalink": "https://github.com/autowarefoundation/autoware-documentation/blob/5004c6fb5b98ade8681aeb79970224775277b89a/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md",
+        "repository": "autowarefoundation/autoware-documentation",
+        "path": "docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/autowarefoundation/autoware-documentation/5004c6fb5b98ade8681aeb79970224775277b89a/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md",
+          "final_url": "https://raw.githubusercontent.com/autowarefoundation/autoware-documentation/5004c6fb5b98ade8681aeb79970224775277b89a/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md",
+          "retrieved_at": "2026-12-07T11:33:07+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-autowarefoundation-autoware-documentation-blob-main-docs-design--6384877d19/pinned-source.txt",
+          "sha256": "b73746342be5b3a34c6e468900eca6eb2ca6b08bb0b01edfb501607a21836be2",
+          "bytes": 8105
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 2,
+          "quote": "autoware_tensorrt_vad"
+        }
+      ]
+    },
+    {
+      "id": "github-com-autowarefoundation-autoware-documentation-blob-main-docs-home-ro-09310d7b44",
+      "url": "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/home/roadmap/timelines/carla-simulator-support.md",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "Official simulator support"
+      ],
+      "web": {
+        "requested_url": "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/home/roadmap/timelines/carla-simulator-support.md",
+        "final_url": "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/home/roadmap/timelines/carla-simulator-support.md",
+        "retrieved_at": "2026-12-07T11:32:58+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-autowarefoundation-autoware-documentation-blob-main-docs-home-ro-09310d7b44/original.html",
+        "sha256": "1fbc200e50b2cb91626f1e018ea9612e1af201fc7809542850d8ff38044652e4",
+        "bytes": 224009,
+        "title": "autoware-documentation/docs/home/roadmap/timelines/carla-simulator-support.md at main · autowarefoundation/autoware-documentation · GitHub",
+        "reader_file": "snapshots/github-com-autowarefoundation-autoware-documentation-blob-main-docs-home-ro-09310d7b44/original.reader.txt",
+        "text_chars": 5186
+      },
+      "github": {
+        "status": "saved",
+        "commit": "5004c6fb5b98ade8681aeb79970224775277b89a",
+        "permalink": "https://github.com/autowarefoundation/autoware-documentation/blob/5004c6fb5b98ade8681aeb79970224775277b89a/docs/home/roadmap/timelines/carla-simulator-support.md",
+        "repository": "autowarefoundation/autoware-documentation",
+        "path": "docs/home/roadmap/timelines/carla-simulator-support.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/autowarefoundation/autoware-documentation/5004c6fb5b98ade8681aeb79970224775277b89a/docs/home/roadmap/timelines/carla-simulator-support.md",
+          "final_url": "https://raw.githubusercontent.com/autowarefoundation/autoware-documentation/5004c6fb5b98ade8681aeb79970224775277b89a/docs/home/roadmap/timelines/carla-simulator-support.md",
+          "retrieved_at": "2026-12-07T11:33:07+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-autowarefoundation-autoware-documentation-blob-main-docs-home-ro-09310d7b44/pinned-source.txt",
+          "sha256": "20dff069f536c684b8d1f983c3ce16d8a1ddf60d44a1edc5a507035fbc96e0c3",
+          "bytes": 8307
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 2,
+          "quote": "autoware_tensorrt_vad"
+        }
+      ]
+    },
+    {
+      "id": "github-com-autowarefoundation-autoware-documentation-blob-main-docs-design--e1e1df15b1",
+      "url": "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "Development roadmap"
+      ],
+      "web": {
+        "requested_url": "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md",
+        "final_url": "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md",
+        "retrieved_at": "2026-12-07T11:32:58+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-autowarefoundation-autoware-documentation-blob-main-docs-design--e1e1df15b1/original.html",
+        "sha256": "110b51cb8e8d26a100b1d0455b145b0885ed2e30df1212e36fff3ecd5caff842",
+        "bytes": 209012,
+        "title": "autoware-documentation/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md at main · autowarefoundation/autoware-documentation · GitHub",
+        "reader_file": "snapshots/github-com-autowarefoundation-autoware-documentation-blob-main-docs-design--e1e1df15b1/original.reader.txt",
+        "text_chars": 3571
+      },
+      "github": {
+        "status": "saved",
+        "commit": "5004c6fb5b98ade8681aeb79970224775277b89a",
+        "permalink": "https://github.com/autowarefoundation/autoware-documentation/blob/5004c6fb5b98ade8681aeb79970224775277b89a/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md",
+        "repository": "autowarefoundation/autoware-documentation",
+        "path": "docs/design/autoware-architecture-v2/roadmap/development-roadmap.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/autowarefoundation/autoware-documentation/5004c6fb5b98ade8681aeb79970224775277b89a/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md",
+          "final_url": "https://raw.githubusercontent.com/autowarefoundation/autoware-documentation/5004c6fb5b98ade8681aeb79970224775277b89a/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md",
+          "retrieved_at": "2026-12-07T11:33:07+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-autowarefoundation-autoware-documentation-blob-main-docs-design--e1e1df15b1/pinned-source.txt",
+          "sha256": "1de5f1e8bd6b225df1289a8e32aa538abfbc29aec22f33e8f7e4e01200398719",
+          "bytes": 6630
+        }
+      }
+    },
+    {
+      "id": "github-com-open-mmlab-mmtracking-blob-master-configs-mot-bytetrack-readme-m-3c4e716bcf",
+      "url": "https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/bytetrack/README.md",
+      "case_ids": [
+        3
+      ],
+      "labels": [
+        "MMTracking model documentation"
+      ],
+      "web": {
+        "requested_url": "https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/bytetrack/README.md",
+        "final_url": "https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/bytetrack/README.md",
+        "retrieved_at": "2026-12-07T11:33:03+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-open-mmlab-mmtracking-blob-master-configs-mot-bytetrack-readme-m-3c4e716bcf/original.html",
+        "sha256": "45845b2c5f7cb815e1a48256d887eac9ee5666d25b3dc09d40beaa3dd3e0364b",
+        "bytes": 217292,
+        "title": "mmtracking/configs/mot/bytetrack/README.md at master · open-mmlab/mmtracking · GitHub",
+        "reader_file": "snapshots/github-com-open-mmlab-mmtracking-blob-master-configs-mot-bytetrack-readme-m-3c4e716bcf/original.reader.txt",
+        "text_chars": 3170
+      },
+      "github": {
+        "status": "saved",
+        "commit": "e79491ec8f0b8c86fda947fbaaa824c66ab2a991",
+        "permalink": "https://github.com/open-mmlab/mmtracking/blob/e79491ec8f0b8c86fda947fbaaa824c66ab2a991/configs/mot/bytetrack/README.md",
+        "repository": "open-mmlab/mmtracking",
+        "path": "configs/mot/bytetrack/README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/open-mmlab/mmtracking/e79491ec8f0b8c86fda947fbaaa824c66ab2a991/configs/mot/bytetrack/README.md",
+          "final_url": "https://raw.githubusercontent.com/open-mmlab/mmtracking/e79491ec8f0b8c86fda947fbaaa824c66ab2a991/configs/mot/bytetrack/README.md",
+          "retrieved_at": "2026-12-07T11:33:11+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-open-mmlab-mmtracking-blob-master-configs-mot-bytetrack-readme-m-3c4e716bcf/pinned-source.txt",
+          "sha256": "c061620339da94662b74d6a39484a163eb2342c65a63038748a18fb024896f80",
+          "bytes": 6583
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 3,
+          "quote": "ByteTrack"
+        }
+      ]
+    },
+    {
+      "id": "github-com-open-mmlab-mmdetection-blob-main-configs-bytetrack-readme-md-6547d871de",
+      "url": "https://github.com/open-mmlab/mmdetection/blob/main/configs/bytetrack/README.md",
+      "case_ids": [
+        3
+      ],
+      "labels": [
+        "MMDetection model documentation"
+      ],
+      "web": {
+        "requested_url": "https://github.com/open-mmlab/mmdetection/blob/main/configs/bytetrack/README.md",
+        "final_url": "https://github.com/open-mmlab/mmdetection/blob/main/configs/bytetrack/README.md",
+        "retrieved_at": "2026-12-07T11:33:04+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-open-mmlab-mmdetection-blob-main-configs-bytetrack-readme-md-6547d871de/original.html",
+        "sha256": "24bfded4d0f52bf211e663fc48e1f6ba26fd08156d26408d3a32f230d2a39c25",
+        "bytes": 266835,
+        "title": "mmdetection/configs/bytetrack/README.md at main · open-mmlab/mmdetection · GitHub",
+        "reader_file": "snapshots/github-com-open-mmlab-mmdetection-blob-main-configs-bytetrack-readme-md-6547d871de/original.reader.txt",
+        "text_chars": 6338
+      },
+      "github": {
+        "status": "saved",
+        "commit": "cfd5d3a985b0249de009b67d04f37263e11cdf3d",
+        "permalink": "https://github.com/open-mmlab/mmdetection/blob/cfd5d3a985b0249de009b67d04f37263e11cdf3d/configs/bytetrack/README.md",
+        "repository": "open-mmlab/mmdetection",
+        "path": "configs/bytetrack/README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/open-mmlab/mmdetection/cfd5d3a985b0249de009b67d04f37263e11cdf3d/configs/bytetrack/README.md",
+          "final_url": "https://raw.githubusercontent.com/open-mmlab/mmdetection/cfd5d3a985b0249de009b67d04f37263e11cdf3d/configs/bytetrack/README.md",
+          "retrieved_at": "2026-12-07T11:33:11+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-open-mmlab-mmdetection-blob-main-configs-bytetrack-readme-md-6547d871de/pinned-source.txt",
+          "sha256": "fbc47a76720692127d86879310292a1af1bc5488cf0af63a814c9c7a2d52a13c",
+          "bytes": 10417
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 3,
+          "quote": "ByteTrack"
+        }
+      ]
+    }
+  ],
+  "capture_method": "Unauthenticated HTTPS retrieval (HTML response body or published file), with derived reader text; GitHub file content also pinned to current commit. Images/scripts/stylesheets/embedded media not fetched separately. Not a notarized timestamp.",
+  "coverage": {
+    "linked_sources_saved": 8,
+    "linked_sources_total": 8,
+    "supplementary_sources_saved": 0,
+    "github_pins_saved": 5
+  },
+  "archive_bundle": {
+    "name": "industry-evidence-2026-12-07-update-06.zip",
+    "sha256": "c553fdcb212156e8dff146817218089f25ca9a50c04395cd57834c7376d2db12",
+    "storage": "Private GitHub archive",
+    "bytes": 398731
+  },
+  "cases": [
+    {
+      "group": 0,
+      "project": "EVA-02",
+      "venue": "Image and Vision Computing 2024",
+      "org": "Microsoft Research · Tongji University",
+      "en": "Microsoft Research and Tongji University build LLM2CLIP on EVA-02 visual encoders and release EVA02 model weights. LLM2CLIP received an Outstanding Paper Award at AAAI 2026.",
+      "zh": "微软研究院与同济大学基于 EVA-02 视觉编码器构建 LLM2CLIP，并公开发布相应模型权重。LLM2CLIP 获 AAAI 2026 杰出论文奖。",
+      "sources": [
+        [
+          "Microsoft model card",
+          "微软官方模型卡",
+          "https://huggingface.co/microsoft/LLM2CLIP-EVA02-L-14-336"
+        ],
+        [
+          "Microsoft Research project",
+          "微软研究院项目页",
+          "https://www.microsoft.com/en-us/research/project/llm2clip/"
+        ],
+        [
+          "AAAI 2026 award list",
+          "AAAI 2026 获奖名单",
+          "https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/"
+        ]
+      ],
+      "media": {
+        "headline": "LLM2CLIP",
+        "sub": "AAAI 2026 Outstanding Paper"
+      },
+      "archive_case_id": "84009ea219e9",
+      "source_ids": [
+        "huggingface-co-microsoft-llm2clip-eva02-l-14-336-65d331199c",
+        "www-microsoft-com-en-us-research-project-llm2clip-512ebdbc58",
+        "aaai-org-about-aaai-aaai-awards-aaai-conference-paper-awards-and-recognitio-df4d46ad6a"
+      ]
+    },
+    {
+      "group": 1,
+      "project": "VAD",
+      "venue": "ICCV 2023",
+      "org": "Autoware Foundation",
+      "en": "Autoware Universe includes a released VAD package as a trajectory generator in its end-to-end planning architecture. Its official documentation lists the VAD integration in version 0.53.1, with a CARLA-trained model; it is not enabled by default.",
+      "zh": "Autoware Universe 已公开发布 VAD 模型软件包，将其纳入端到端规划架构作为轨迹生成器。官方文档确认 0.53.1 版集成基于 CARLA 训练的 VAD 模型，默认启动配置尚未启用。",
+      "sources": [
+        [
+          "Autoware architecture",
+          "Autoware 架构文档",
+          "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md"
+        ],
+        [
+          "Official simulator support",
+          "官方仿真支持清单",
+          "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/home/roadmap/timelines/carla-simulator-support.md"
+        ],
+        [
+          "Development roadmap",
+          "开发路线图",
+          "https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md"
+        ]
+      ],
+      "media": {
+        "headline": "Autoware Universe",
+        "sub": "VAD · Released integration"
+      },
+      "archive_case_id": "5988ec381eda",
+      "source_ids": [
+        "github-com-autowarefoundation-autoware-documentation-blob-main-docs-design--6384877d19",
+        "github-com-autowarefoundation-autoware-documentation-blob-main-docs-home-ro-09310d7b44",
+        "github-com-autowarefoundation-autoware-documentation-blob-main-docs-design--e1e1df15b1"
+      ]
+    },
+    {
+      "group": 1,
+      "project": "ByteTrack",
+      "venue": "ECCV 2022",
+      "org": "OpenMMLab · MMTracking / MMDetection",
+      "en": "OpenMMLab incorporates ByteTrack in MMTracking and MMDetection, with official algorithm implementations, model-zoo entries and pretrained checkpoints.",
+      "zh": "OpenMMLab 的 MMTracking 与 MMDetection 集成 ByteTrack，提供官方算法实现、模型库条目和预训练权重。",
+      "sources": [
+        [
+          "MMTracking model documentation",
+          "MMTracking 模型文档",
+          "https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/bytetrack/README.md"
+        ],
+        [
+          "MMDetection model documentation",
+          "MMDetection 模型文档",
+          "https://github.com/open-mmlab/mmdetection/blob/main/configs/bytetrack/README.md"
+        ]
+      ],
+      "media": {
+        "headline": "MMTracking",
+        "sub": "ByteTrack · Model zoo"
+      },
+      "archive_case_id": "f213fc3baf0f",
+      "source_ids": [
+        "github-com-open-mmlab-mmtracking-blob-master-configs-mot-bytetrack-readme-m-3c4e716bcf",
+        "github-com-open-mmlab-mmdetection-blob-main-configs-bytetrack-readme-md-6547d871de"
+      ]
+    }
+  ]
+}

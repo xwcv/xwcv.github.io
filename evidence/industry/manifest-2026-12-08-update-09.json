@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "archive_date": "2026-12-08",
+  "batch": "update-09",
+  "site": "https://xwcv.github.io/industry.html",
+  "case_count": 2,
+  "source_count": 7,
+  "sources": [
+    {
+      "id": "github-com-ultralytics-ultralytics-blob-main-ultralytics-cfg-trackers-bytet-aa0c4eeb21",
+      "url": "https://github.com/ultralytics/ultralytics/blob/main/ultralytics/cfg/trackers/bytetrack.yaml",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Official ByteTrack configuration"
+      ],
+      "web": {
+        "requested_url": "https://github.com/ultralytics/ultralytics/blob/main/ultralytics/cfg/trackers/bytetrack.yaml",
+        "final_url": "https://github.com/ultralytics/ultralytics/blob/main/ultralytics/cfg/trackers/bytetrack.yaml",
+        "retrieved_at": "2026-12-08T01:06:42+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-ultralytics-ultralytics-blob-main-ultralytics-cfg-trackers-bytet-aa0c4eeb21/original.html",
+        "sha256": "db51d9d03f36f67a4945e63049a9ebc16ca1d1dca3b255b6a1aa277283c57c97",
+        "bytes": 183519,
+        "title": "ultralytics/ultralytics/cfg/trackers/bytetrack.yaml at main · ultralytics/ultralytics · GitHub",
+        "reader_file": "snapshots/github-com-ultralytics-ultralytics-blob-main-ultralytics-cfg-trackers-bytet-aa0c4eeb21/original.reader.txt",
+        "text_chars": 1202
+      },
+      "github": {
+        "status": "saved",
+        "commit": "0947604bbdcb00f3fa58fa37db8d78de94059d4d",
+        "permalink": "https://github.com/ultralytics/ultralytics/blob/0947604bbdcb00f3fa58fa37db8d78de94059d4d/ultralytics/cfg/trackers/bytetrack.yaml",
+        "repository": "ultralytics/ultralytics",
+        "path": "ultralytics/cfg/trackers/bytetrack.yaml",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/ultralytics/ultralytics/0947604bbdcb00f3fa58fa37db8d78de94059d4d/ultralytics/cfg/trackers/bytetrack.yaml",
+          "final_url": "https://raw.githubusercontent.com/ultralytics/ultralytics/0947604bbdcb00f3fa58fa37db8d78de94059d4d/ultralytics/cfg/trackers/bytetrack.yaml",
+          "retrieved_at": "2026-12-08T01:06:51+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-ultralytics-ultralytics-blob-main-ultralytics-cfg-trackers-bytet-aa0c4eeb21/pinned-source.txt",
+          "sha256": "395701d947a749179dee3e327b1181b730c4ca98e7cac5a2ab05280aae573b8b",
+          "bytes": 856
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "tracker_type: bytetrack"
+        }
+      ]
+    },
+    {
+      "id": "github-com-ultralytics-ultralytics-blob-main-docs-en-modes-track-md-0f4a0d3713",
+      "url": "https://github.com/ultralytics/ultralytics/blob/main/docs/en/modes/track.md",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Official tracking documentation source"
+      ],
+      "web": {
+        "requested_url": "https://github.com/ultralytics/ultralytics/blob/main/docs/en/modes/track.md",
+        "final_url": "https://github.com/ultralytics/ultralytics/blob/main/docs/en/modes/track.md",
+        "retrieved_at": "2026-12-08T01:06:42+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-ultralytics-ultralytics-blob-main-docs-en-modes-track-md-0f4a0d3713/original.html",
+        "sha256": "4d79048e829c74590673e7d683b951b83e864c36fde5cda7b968c006c22f9027",
+        "bytes": 498060,
+        "title": "ultralytics/docs/en/modes/track.md at main · ultralytics/ultralytics · GitHub",
+        "reader_file": "snapshots/github-com-ultralytics-ultralytics-blob-main-docs-en-modes-track-md-0f4a0d3713/original.reader.txt",
+        "text_chars": 36267
+      },
+      "github": {
+        "status": "saved",
+        "commit": "0947604bbdcb00f3fa58fa37db8d78de94059d4d",
+        "permalink": "https://github.com/ultralytics/ultralytics/blob/0947604bbdcb00f3fa58fa37db8d78de94059d4d/docs/en/modes/track.md",
+        "repository": "ultralytics/ultralytics",
+        "path": "docs/en/modes/track.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/ultralytics/ultralytics/0947604bbdcb00f3fa58fa37db8d78de94059d4d/docs/en/modes/track.md",
+          "final_url": "https://raw.githubusercontent.com/ultralytics/ultralytics/0947604bbdcb00f3fa58fa37db8d78de94059d4d/docs/en/modes/track.md",
+          "retrieved_at": "2026-12-08T01:06:51+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-ultralytics-ultralytics-blob-main-docs-en-modes-track-md-0f4a0d3713/pinned-source.txt",
+          "sha256": "e57972e2cf06f6f07d2c22ea26dd0ff755fa184782f54e2df40b0468bcbf8799",
+          "bytes": 52949
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "TrackTrack"
+        }
+      ]
+    },
+    {
+      "id": "modelscope-cn-models-damo-xr-lab-4dgaussian-splatting-for-real-time-dynamic-24bf379ed6",
+      "url": "https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "ModelScope model card"
+      ],
+      "web": {
+        "requested_url": "https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering",
+        "final_url": "https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering",
+        "retrieved_at": "2026-12-08T01:06:42+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "review_required",
+        "title": "4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering…",
+        "error": "Client-rendered shell; model card README separately preserved from official ModelScope repository endpoint."
+      }
+    },
+    {
+      "id": "www-modelscope-ai-models-damo-xr-lab-4dgaussian-splatting-for-real-time-dyn-a8246148fb",
+      "url": "https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "ModelScope international model card"
+      ],
+      "web": {
+        "requested_url": "https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering",
+        "final_url": "https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering",
+        "retrieved_at": "2026-12-08T01:06:42+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "review_required",
+        "title": "4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering…",
+        "error": "Client-rendered shell; model card README separately preserved from official ModelScope repository endpoint."
+      }
+    },
+    {
+      "id": "github-com-hustvl-4dgaussians-91e4c779ec",
+      "url": "https://github.com/hustvl/4DGaussians",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "Original research project"
+      ],
+      "web": {
+        "requested_url": "https://github.com/hustvl/4DGaussians",
+        "final_url": "https://github.com/hustvl/4DGaussians",
+        "retrieved_at": "2026-12-08T01:06:42+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-hustvl-4dgaussians-91e4c779ec/original.html",
+        "sha256": "c282eed1e0781e7e9436863c5f23361e3b1e9439348204814b29845ec184d85b",
+        "bytes": 371054,
+        "title": "GitHub - hustvl/4DGaussians: [CVPR 2024] 4D Gaussian Splatting for Real-Time Dynamic Scene Rendering · GitHub",
+        "reader_file": "snapshots/github-com-hustvl-4dgaussians-91e4c779ec/original.reader.txt",
+        "text_chars": 11685
+      },
+      "github": {
+        "status": "saved",
+        "commit": "843d5ac636c37e4b611242287754f3d4ed150144",
+        "permalink": "https://github.com/hustvl/4DGaussians/blob/843d5ac636c37e4b611242287754f3d4ed150144/README.md",
+        "repository": "hustvl/4DGaussians",
+        "path": "README.md",
+        "snapshot": {
+          "requested_url": "https://raw.githubusercontent.com/hustvl/4DGaussians/843d5ac636c37e4b611242287754f3d4ed150144/README.md",
+          "final_url": "https://raw.githubusercontent.com/hustvl/4DGaussians/843d5ac636c37e4b611242287754f3d4ed150144/README.md",
+          "retrieved_at": "2026-12-08T01:06:51+00:00",
+          "http_status": 200,
+          "content_type": "text/plain; charset=utf-8",
+          "status": "saved",
+          "file": "snapshots/github-com-hustvl-4dgaussians-91e4c779ec/pinned-source.txt",
+          "sha256": "b6bc3b450330ec548d5bfc8001eae2ea600615f900126ed047d553dc19fdf9af",
+          "bytes": 13347
+        }
+      },
+      "evidence_fragments": [
+        {
+          "case": 2,
+          "quote": "4D Gaussian Splatting for Real-Time Dynamic Scene Rendering"
+        }
+      ]
+    },
+    {
+      "id": "github-com-orgs-ultralytics-discussions-17651-ab0ecef3c4",
+      "url": "https://github.com/orgs/ultralytics/discussions/17651",
+      "case_ids": [
+        1
+      ],
+      "labels": [
+        "Negative evidence: DeepStream discussion"
+      ],
+      "web": {
+        "requested_url": "https://github.com/orgs/ultralytics/discussions/17651",
+        "final_url": "https://github.com/orgs/ultralytics/discussions/17651",
+        "retrieved_at": "2026-12-08T01:06:42+00:00",
+        "http_status": 200,
+        "content_type": "text/html; charset=utf-8",
+        "status": "saved",
+        "file": "snapshots/github-com-orgs-ultralytics-discussions-17651-ab0ecef3c4/original.html",
+        "sha256": "c04745285fab3d83506d9ce6c4dcfe60c980072891fce3e315758c3f11ac4457",
+        "bytes": 327962,
+        "title": "zh/guides/deepstream-nvidia-jetson/ · ultralytics · Discussion #17651 · GitHub",
+        "reader_file": "snapshots/github-com-orgs-ultralytics-discussions-17651-ab0ecef3c4/original.reader.txt",
+        "text_chars": 7793
+      },
+      "supplemental": true,
+      "note": "Historical negative evidence only; does not establish NVIDIA adoption.",
+      "evidence_fragments": [
+        {
+          "case": 1,
+          "quote": "currently, there is no implementation of ByteTrack with DeepStream in our repository"
+        }
+      ]
+    },
+    {
+      "id": "modelscope-damo-4dgs-original-readme",
+      "url": "https://www.modelscope.ai/api/v1/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering/repo?Revision=master&FilePath=README.md",
+      "case_ids": [
+        2
+      ],
+      "labels": [
+        "Official ModelScope model repository README"
+      ],
+      "supplemental": true,
+      "web": {
+        "requested_url": "https://www.modelscope.ai/api/v1/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering/repo?Revision=master&FilePath=README.md",
+        "final_url": "https://www.modelscope.ai/api/v1/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering/repo?Revision=master&FilePath=README.md",
+        "retrieved_at": "2026-12-08T01:07:28+00:00",
+        "http_status": 200,
+        "content_type": "application/x-genesis-rom",
+        "status": "saved",
+        "file": "snapshots/modelscope-damo-4dgs-original-readme/README.md",
+        "sha256": "341d6c7ccbd4b0f849de0e56429a4a0cd691c028de71c4208641258d184fc5b3",
+        "bytes": 7074
+      },
+      "evidence_fragments": [
+        {
+          "case": 2,
+          "quote": "Damo_XR_Lab"
+        }
+      ]
+    }
+  ],
+  "capture_method": "Unauthenticated HTTPS retrieval (HTML response body or published file), with derived reader text; GitHub file content also pinned to current commit. Images/scripts/stylesheets/embedded media not fetched separately. Not a notarized timestamp.",
+  "coverage": {
+    "linked_sources_saved": 3,
+    "linked_sources_total": 5,
+    "supplementary_sources_saved": 2,
+    "github_pins_saved": 3
+  },
+  "archive_bundle": {
+    "name": "industry-evidence-2026-12-08-update-09.zip",
+    "sha256": "09a5453bdcc99e04d76d97b8709f4f5c51353beea5b3faea4c67f19742a8f701",
+    "storage": "Private GitHub archive",
+    "bytes": 296120
+  },
+  "cases": [
+    {
+      "group": 1,
+      "project": "ByteTrack",
+      "venue": "ECCV 2022",
+      "org": "Ultralytics · Roboflow",
+      "en": "ByteTrack is supported as a tracking option in Ultralytics YOLO. Roboflow’s Supervision documentation also provides a workflow using ByteTrackTracker from the trackers package.",
+      "zh": "Ultralytics YOLO 将 ByteTrack 纳入内置跟踪算法；Roboflow 的 Supervision 文档也提供基于 trackers 软件包中 ByteTrackTracker 的工作流。",
+      "sources": [
+        [
+          "Official ByteTrack configuration",
+          "官方 ByteTrack 配置",
+          "https://github.com/ultralytics/ultralytics/blob/main/ultralytics/cfg/trackers/bytetrack.yaml"
+        ],
+        [
+          "Official tracking documentation source",
+          "官方跟踪文档源码",
+          "https://github.com/ultralytics/ultralytics/blob/main/docs/en/modes/track.md"
+        ]
+      ],
+      "media": {
+        "src": "res/proj/bytetrack.jpg",
+        "en": "ByteTrack research illustration",
+        "zh": "ByteTrack 原研究示意图"
+      },
+      "archive_case_id": "1dfb20f40b78",
+      "source_ids": [
+        "github-com-ultralytics-ultralytics-blob-main-ultralytics-cfg-trackers-bytet-aa0c4eeb21",
+        "github-com-ultralytics-ultralytics-blob-main-docs-en-modes-track-md-0f4a0d3713",
+        "github-com-orgs-ultralytics-discussions-17651-ab0ecef3c4"
+      ]
+    },
+    {
+      "group": 0,
+      "project": "4D Gaussian Splatting",
+      "venue": "CVPR 2024",
+      "org": "Alibaba DAMO Academy · ModelScope",
+      "en": "The DAMO Academy XR Lab publishes the original HUSTVL 4D Gaussian Splatting model on ModelScope, with training, rendering and evaluation documentation and an integrated GPU inference pipeline for the pretrained model.",
+      "zh": "阿里达摩院 XR 实验室在魔搭 ModelScope 发布 HUSTVL 原始 4D Gaussian Splatting 模型，提供训练、渲染与评估文档，并为预训练模型提供集成的 GPU 推理接口。",
+      "sources": [
+        [
+          "ModelScope model card",
+          "魔搭模型卡",
+          "https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering"
+        ],
+        [
+          "ModelScope international model card",
+          "ModelScope 国际版模型卡",
+          "https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering"
+        ],
+        [
+          "Original research project",
+          "原研究项目",
+          "https://github.com/hustvl/4DGaussians"
+        ]
+      ],
+      "media": {
+        "src": "res/proj/4dgs.jpg",
+        "en": "4D Gaussian Splatting research illustration",
+        "zh": "4D Gaussian Splatting 原研究示意图"
+      },
+      "archive_case_id": "95d9647d6287",
+      "source_ids": [
+        "modelscope-cn-models-damo-xr-lab-4dgaussian-splatting-for-real-time-dynamic-24bf379ed6",
+        "www-modelscope-ai-models-damo-xr-lab-4dgaussian-splatting-for-real-time-dyn-a8246148fb",
+        "github-com-hustvl-4dgaussians-91e4c779ec",
+        "modelscope-damo-4dgs-original-readme"
+      ]
+    }
+  ]
+}

@@ -397,6 +397,44 @@ HYGON's training cookbook lists MapTRv2 as validated on BW1000 and BW1100 HCU pl
 Turbo-VAED integration is grounded in the released code and configuration; HYGON documents hardware validation. Neither establishes commercial production deployment.
 
 
+
+## 2026-12-08 — supplemental batch 09
+
+- [Source manifest (JSON)](manifest-2026-12-08-update-09.json): 3/5 original links captured; 2 supplemental sources; 3 pinned GitHub source files.
+- [Evidence digest (PDF)](evidence-digest-2026-12-08-update-09.pdf): one citation card per case.
+- Private bundle: `industry-evidence-2026-12-08-update-09.zip` · SHA-256: `09a5453bdcc99e04d76d97b8709f4f5c51353beea5b3faea4c67f19742a8f701`.
+
+### New case
+
+### Existing case (supplement). ByteTrack — Ultralytics · Roboflow
+
+ByteTrack is supported as a tracking option in Ultralytics YOLO. Roboflow’s Supervision documentation also provides a workflow using ByteTrackTracker from the trackers package.
+
+Ultralytics YOLO 将 ByteTrack 纳入内置跟踪算法；Roboflow 的 Supervision 文档也提供基于 trackers 软件包中 ByteTrackTracker 的工作流。
+
+- [Official ByteTrack configuration](https://github.com/ultralytics/ultralytics/blob/main/ultralytics/cfg/trackers/bytetrack.yaml) · 2026-12-08T01:06:42+00:00 UTC · Saved · [Pinned source](https://github.com/ultralytics/ultralytics/blob/0947604bbdcb00f3fa58fa37db8d78de94059d4d/ultralytics/cfg/trackers/bytetrack.yaml)
+  - Brief source excerpt: “tracker_type: bytetrack”
+- [Official tracking documentation source](https://github.com/ultralytics/ultralytics/blob/main/docs/en/modes/track.md) · 2026-12-08T01:06:42+00:00 UTC · Saved · [Pinned source](https://github.com/ultralytics/ultralytics/blob/0947604bbdcb00f3fa58fa37db8d78de94059d4d/docs/en/modes/track.md)
+  - Brief source excerpt: “TrackTrack”
+- [Negative evidence: DeepStream discussion](https://github.com/orgs/ultralytics/discussions/17651) · 2026-12-08T01:06:42+00:00 UTC · Saved
+  - Brief source excerpt: “currently, there is no implementation of ByteTrack with DeepStream in our repository”
+
+### 29. 4D Gaussian Splatting — Alibaba DAMO Academy · ModelScope
+
+The DAMO Academy XR Lab publishes the original HUSTVL 4D Gaussian Splatting model on ModelScope, with training, rendering and evaluation documentation and an integrated GPU inference pipeline for the pretrained model.
+
+阿里达摩院 XR 实验室在魔搭 ModelScope 发布 HUSTVL 原始 4D Gaussian Splatting 模型，提供训练、渲染与评估文档，并为预训练模型提供集成的 GPU 推理接口。
+
+- [ModelScope model card](https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering) · 2026-12-08T01:06:42+00:00 UTC · Not captured
+- [ModelScope international model card](https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering) · 2026-12-08T01:06:42+00:00 UTC · Not captured
+- [Original research project](https://github.com/hustvl/4DGaussians) · 2026-12-08T01:06:42+00:00 UTC · Saved · [Pinned source](https://github.com/hustvl/4DGaussians/blob/843d5ac636c37e4b611242287754f3d4ed150144/README.md)
+  - Brief source excerpt: “4D Gaussian Splatting for Real-Time Dynamic Scene Rendering”
+- [Official ModelScope model repository README](https://www.modelscope.ai/api/v1/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering/repo?Revision=master&FilePath=README.md) · 2026-12-08T01:07:28+00:00 UTC · Saved
+  - Brief source excerpt: “Damo_XR_Lab”
+
+The Ultralytics links supplement the existing case, not a new case. The DeepStream discussion is historical negative evidence, not adoption. DAMO XR ModelScope model hosting and pipeline integration do not establish commercial production deployment.
+
+
 ## Maintenance
 
 1. Update `data/industry.json` for the public site. Verify each new claim against an authoritative source, and distinguish product adoption from collaboration.

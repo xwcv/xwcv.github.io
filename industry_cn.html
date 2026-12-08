@@ -93,9 +93,9 @@
 <h1>产业应用与转化</h1>
 <p>精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发案例。每条案例附原始出处，区分产品采用、工程参考、临床验证与合作研究。</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>28</strong><span>公开证据案例</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>29</strong><span>公开证据案例</span></div>
 <div class="impact-stats" aria-label="按证据分类">
-<a href="#impact-0"><strong>11</strong><span>产品与模型集成</span></a>
+<a href="#impact-0"><strong>12</strong><span>产品与模型集成</span></a>
 <a href="#impact-1"><strong>12</strong><span>工程工具链与参考实现</span></a>
 <a href="#impact-2"><strong>1</strong><span>临床转化</span></a>
 <a href="#impact-3"><strong>4</strong><span>产业联合研发</span></a>
@@ -107,7 +107,7 @@
 <a class="impact-feature" href="#case-26bf2e265cfd"><span>Huawei Ascend</span><strong>昇腾 950 · MapTRv2</strong><small>五项驾驶模型官方适配 <span aria-hidden="true">↘</span></small></a>
 <a class="impact-feature" href="#case-84009ea219e9"><span>Microsoft Research</span><strong>LLM2CLIP · EVA-02</strong><small>AAAI 2026 杰出论文奖 <span aria-hidden="true">↘</span></small></a>
 </div></aside>
-<section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><div class="impact-section-head"><h2 id="impact-heading-0">产品与模型集成</h2><span>11</span></div><p>面向公开发布的产品或模型，有具体组件采用证据。</p><div class="impact-grid">
+<section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><div class="impact-section-head"><h2 id="impact-heading-0">产品与模型集成</h2><span>12</span></div><p>面向公开发布的产品或模型，有具体组件采用证据。</p><div class="impact-grid">
 <article class="impact-card">
 <div class="impact-card-heading" id="case-65ef95024a5c">
 <div class="impact-card-title"><h3>Google DeepMind · AlphaFold 2</h3>
@@ -218,6 +218,16 @@
 <p>NVIDIA Research 的 Eagle 多模态模型引入基于检测任务预训练的 EVA-02 视觉分支，官方实现提供对应权重获取说明。这是 Eagle 开放研究模型中的实际集成。</p>
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md">Eagle 官方实现 <span aria-hidden="true">↗</span></a></div>
 </article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-95d9647d6287">
+<div class="impact-card-title"><h3>Alibaba DAMO Academy · ModelScope</h3>
+<div class="impact-project">4D Gaussian Splatting</div>
+<span class="impact-venue">CVPR 2024</span></div>
+<figure class="impact-media"><a href="res/proj/4dgs.jpg" target="_blank" rel="noopener" aria-label="查看原研究图: 4D Gaussian Splatting 原研究示意图"><img src="res/proj/4dgs.jpg" alt="4D Gaussian Splatting 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
+<p>阿里达摩院 XR 实验室在魔搭 ModelScope 发布 HUSTVL 原始 4D Gaussian Splatting 模型，提供训练、渲染与评估文档，并为预训练模型提供集成的 GPU 推理接口。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">魔搭模型卡 <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope 国际版模型卡 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">原研究项目 <span aria-hidden="true">↗</span></a></div>
+</article>
 </div></section>
 <section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程工具链与参考实现</h2><span>12</span></div><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
 <article class="impact-card">
@@ -248,7 +258,7 @@
 <figure class="impact-media"><a href="res/proj/bytetrack.jpg" target="_blank" rel="noopener" aria-label="查看原研究图: ByteTrack 原研究示意图"><img src="res/proj/bytetrack.jpg" alt="ByteTrack 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
 </div>
 <p>Ultralytics YOLO 将 ByteTrack 纳入内置跟踪算法；Roboflow 的 Supervision 文档也提供基于 trackers 软件包中 ByteTrackTracker 的工作流。</p>
-<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://docs.ultralytics.com/modes/track">Ultralytics 跟踪文档 <span aria-hidden="true">↗</span></a><a href="https://supervision.roboflow.com/latest/how_to/track_objects/">Roboflow Supervision <span aria-hidden="true">↗</span></a><a href="https://github.com/FoundationVision/ByteTrack">原项目 <span aria-hidden="true">↗</span></a></div>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://docs.ultralytics.com/modes/track">Ultralytics 跟踪文档 <span aria-hidden="true">↗</span></a><a href="https://supervision.roboflow.com/latest/how_to/track_objects/">Roboflow Supervision <span aria-hidden="true">↗</span></a><a href="https://github.com/FoundationVision/ByteTrack">原项目 <span aria-hidden="true">↗</span></a><a href="https://github.com/ultralytics/ultralytics/blob/main/ultralytics/cfg/trackers/bytetrack.yaml">官方 ByteTrack 配置 <span aria-hidden="true">↗</span></a><a href="https://github.com/ultralytics/ultralytics/blob/main/docs/en/modes/track.md">官方跟踪文档源码 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-574ed4f355a0">

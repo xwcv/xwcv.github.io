@@ -272,6 +272,16 @@
         "Original project",
         "原项目",
         "https://github.com/FoundationVision/ByteTrack"
+      ],
+      [
+        "Official ByteTrack configuration",
+        "官方 ByteTrack 配置",
+        "https://github.com/ultralytics/ultralytics/blob/main/ultralytics/cfg/trackers/bytetrack.yaml"
+      ],
+      [
+        "Official tracking documentation source",
+        "官方跟踪文档源码",
+        "https://github.com/ultralytics/ultralytics/blob/main/docs/en/modes/track.md"
       ]
     ],
     "media": {
@@ -722,6 +732,36 @@
     "media": {
       "headline": "BW1000 · BW1100",
       "sub": "Validated on HYGON HCU"
+    }
+  },
+  {
+    "group": 0,
+    "project": "4D Gaussian Splatting",
+    "venue": "CVPR 2024",
+    "org": "Alibaba DAMO Academy · ModelScope",
+    "en": "The DAMO Academy XR Lab publishes the original HUSTVL 4D Gaussian Splatting model on ModelScope, with training, rendering and evaluation documentation and an integrated GPU inference pipeline for the pretrained model.",
+    "zh": "阿里达摩院 XR 实验室在魔搭 ModelScope 发布 HUSTVL 原始 4D Gaussian Splatting 模型，提供训练、渲染与评估文档，并为预训练模型提供集成的 GPU 推理接口。",
+    "sources": [
+      [
+        "ModelScope model card",
+        "魔搭模型卡",
+        "https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering"
+      ],
+      [
+        "ModelScope international model card",
+        "ModelScope 国际版模型卡",
+        "https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering"
+      ],
+      [
+        "Original research project",
+        "原研究项目",
+        "https://github.com/hustvl/4DGaussians"
+      ]
+    ],
+    "media": {
+      "src": "res/proj/4dgs.jpg",
+      "en": "4D Gaussian Splatting research illustration",
+      "zh": "4D Gaussian Splatting 原研究示意图"
     }
   }
 ]

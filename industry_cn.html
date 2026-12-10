@@ -93,10 +93,10 @@
 <h1>产业应用与转化</h1>
 <p>精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发案例。每条案例附原始出处，区分产品采用、工程参考、临床验证与合作研究。</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>29</strong><span>公开证据案例</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>30</strong><span>公开证据案例</span></div>
 <div class="impact-stats" aria-label="按证据分类">
 <a href="#impact-0"><strong>12</strong><span>产品与模型集成</span></a>
-<a href="#impact-1"><strong>12</strong><span>工程工具链与参考实现</span></a>
+<a href="#impact-1"><strong>13</strong><span>工程工具链与参考实现</span></a>
 <a href="#impact-2"><strong>1</strong><span>临床转化</span></a>
 <a href="#impact-3"><strong>4</strong><span>产业联合研发</span></a>
 </div></div>
@@ -229,7 +229,7 @@
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">魔搭模型卡 <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope 国际版模型卡 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">原研究项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程工具链与参考实现</h2><span>12</span></div><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程工具链与参考实现</h2><span>13</span></div><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
 <article class="impact-card">
 <div class="impact-card-heading" id="case-26bf2e265cfd">
 <div class="impact-card-title"><h3>Huawei Ascend · Driving SDK</h3>
@@ -350,6 +350,16 @@
 <p>海光 HCU 训练适配文档将 MapTRv2 列为 BW1000 与 BW1100 平台均已验证的模型，BW1100 指南记录了 BF16 稳定运行及推荐的八卡训练配置。</p>
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://github.com/HYGON-AI/train-cookbook-das/blob/main/README.md">海光官方已验证模型清单 <span aria-hidden="true">↗</span></a><a href="https://github.com/HYGON-AI/train-cookbook-das/blob/main/docs/model-framework/mmcv/BW1100/Maptrv2.md">BW1100 MapTRv2 适配指南 <span aria-hidden="true">↗</span></a></div>
 </article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-475f50ee0c34">
+<div class="impact-card-title"><h3>Qualcomm · AI Hub</h3>
+<div class="impact-project">YOLO-World</div>
+<span class="impact-venue">CVPR 2024</span></div>
+<figure class="impact-media"><a href="res/proj/yoloworld.png" target="_blank" rel="noopener" aria-label="查看原研究图: YOLO-World 原研究示意图"><img src="res/proj/yoloworld.png" alt="YOLO-World 原研究示意图" loading="lazy" decoding="async"></a><figcaption>原研究图 ↗</figcaption></figure>
+</div>
+<p>高通 AI Hub 提供官方优化的 YOLO-Worldv2-S 模型配置、面向移动与边缘设备的性能分析和导出流程。受许可证限制，不直接分发预编译模型；这属于官方工程适配，并非商业产品部署证明。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://aihub.qualcomm.com/models/yolo_world">高通 AI Hub 模型页 <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/qualcomm/YOLO-WORLD/blob/main/README.md">高通模型卡及性能数据 <span aria-hidden="true">↗</span></a><a href="https://github.com/qualcomm/ai-hub-models/blob/main/src/qai_hub_models/models/yolo_world/README.md">AI Hub 导出实现 <span aria-hidden="true">↗</span></a></div>
+</article>
 </div></section>
 <section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><div class="impact-section-head"><h2 id="impact-heading-2">临床转化</h2><span>1</span></div><p>临床研究证据与常规部署、监管审批分别表述。</p><div class="impact-grid">
 <article class="impact-card">
@@ -359,8 +369,8 @@
 <span class="impact-venue">Nature Medicine 2026</span></div>
 <div class="impact-evidence-visual"><strong>1,068</strong><span>Clinical trial participants</span></div>
 </div>
-<p>GenDSA-V2 在一项纳入 1,068 名患者的随机对照试验中得到验证，研究目标是降低数字减影血管造影术中的辐射剂量。论文包含临床与医疗设备企业合作者；临床验证不等同于监管审批或常规商业部署。</p>
-<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://doi.org/10.1038/s41591-025-04042-6">临床试验论文 <span aria-hidden="true">↗</span></a><a href="https://github.com/ZrH42/GenDSA-V2">原项目 <span aria-hidden="true">↗</span></a></div>
+<p>GenDSA-V2 在一项纳入 1,068 名患者的随机对照试验中得到验证，用于降低数字减影血管造影术辐射剂量。东软医疗于 2026 年 8 月 5 日发布的官方文章明确确认该技术已集成到其 DSA 平台。平台集成与临床验证不等同于监管审批或常规商业部署。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://doi.org/10.1038/s41591-025-04042-6">临床试验论文 <span aria-hidden="true">↗</span></a><a href="https://github.com/ZrH42/GenDSA-V2">原项目 <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/pulse/generative-ai-enables-substantial-radiation-8mhvc">东软医疗官方平台集成说明 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
 <section class="impact-section" id="impact-3" aria-labelledby="impact-heading-3"><div class="impact-section-head"><h2 id="impact-heading-3">产业联合研发</h2><span>4</span></div><p>公开联合研发与代码发布，不等同于量产或商用。</p><div class="impact-grid">

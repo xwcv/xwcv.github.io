@@ -435,6 +435,29 @@ The DAMO Academy XR Lab publishes the original HUSTVL 4D Gaussian Splatting mode
 The Ultralytics links supplement the existing case, not a new case. The DeepStream discussion is historical negative evidence, not adoption. DAMO XR ModelScope model hosting and pipeline integration do not establish commercial production deployment.
 
 
+## 2026-12-10 — supplemental batch 10
+
+- [Source manifest](manifest-2026-12-10-update-10-public.json) · [Evidence digest](evidence-digest-2026-12-10-update-10-public.pdf).
+- Private bundle: `industry-evidence-2026-12-10-update-10-public.zip` · SHA-256: `2e93849e2004b2068bee5539863217ee6e6a51b960a6d542442e8d5ccc644ccd`.
+
+### Qualcomm · AI Hub — YOLO-World
+
+Qualcomm AI Hub provides an official optimized YOLO-Worldv2-S model configuration, device-specific performance profiling, and export workflows for mobile and edge platforms. Licensing restrictions prevent direct distribution of pre-exported assets; this is official engineering support, not evidence of commercial product deployment.
+
+高通 AI Hub 提供官方优化的 YOLO-Worldv2-S 模型配置、面向移动与边缘设备的性能分析和导出流程。受许可证限制，不直接分发预编译模型；这属于官方工程适配，并非商业产品部署证明。
+
+- [Qualcomm AI Hub model](https://aihub.qualcomm.com/models/yolo_world)
+- [Qualcomm model card and benchmarks](https://huggingface.co/qualcomm/YOLO-WORLD/blob/main/README.md)
+- [AI Hub export implementation](https://github.com/qualcomm/ai-hub-models/blob/main/src/qai_hub_models/models/yolo_world/README.md)
+
+### Clinical research partners · Neusoft Medical Systems — GenDSA-V2
+
+GenDSA-V2 was evaluated in a randomized controlled trial involving 1,068 patients for radiation-dose reduction in digital subtraction angiography. Neusoft Medical’s official August 5, 2026 article confirms integration into its DSA platform. Platform integration and clinical validation do not establish regulatory approval or routine commercial deployment.
+
+GenDSA-V2 在一项纳入 1,068 名患者的随机对照试验中得到验证，用于降低数字减影血管造影术辐射剂量。东软医疗于 2026 年 8 月 5 日发布的官方文章明确确认该技术已集成到其 DSA 平台。平台集成与临床验证不等同于监管审批或常规商业部署。
+
+- [Neusoft Medical official platform integration statement](https://www.linkedin.com/pulse/generative-ai-enables-substantial-radiation-8mhvc)
+
 ## Maintenance
 
 1. Update `data/industry.json` for the public site. Verify each new claim against an authoritative source, and distinguish product adoption from collaboration.

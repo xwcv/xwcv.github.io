@@ -471,8 +471,8 @@
     "project": "GenDSA-V2",
     "venue": "Nature Medicine 2026",
     "org": "Clinical research partners · Neusoft Medical Systems",
-    "en": "GenDSA-V2 was evaluated in a randomized controlled trial involving 1,068 patients for intraoperative radiation-dose reduction in digital subtraction angiography. The publication includes clinical and medical-device industry collaborators; clinical validation is distinguished from regulatory approval or routine commercial deployment.",
-    "zh": "GenDSA-V2 在一项纳入 1,068 名患者的随机对照试验中得到验证，研究目标是降低数字减影血管造影术中的辐射剂量。论文包含临床与医疗设备企业合作者；临床验证不等同于监管审批或常规商业部署。",
+    "en": "GenDSA-V2 was evaluated in a randomized controlled trial involving 1,068 patients for radiation-dose reduction in digital subtraction angiography. Neusoft Medical’s official August 5, 2026 article confirms integration into its DSA platform. Platform integration and clinical validation do not establish regulatory approval or routine commercial deployment.",
+    "zh": "GenDSA-V2 在一项纳入 1,068 名患者的随机对照试验中得到验证，用于降低数字减影血管造影术辐射剂量。东软医疗于 2026 年 8 月 5 日发布的官方文章明确确认该技术已集成到其 DSA 平台。平台集成与临床验证不等同于监管审批或常规商业部署。",
     "sources": [
       [
         "Clinical trial publication",
@@ -483,6 +483,11 @@
         "Original project",
         "原项目",
         "https://github.com/ZrH42/GenDSA-V2"
+      ],
+      [
+        "Neusoft Medical official platform integration statement",
+        "东软医疗官方平台集成说明",
+        "https://www.linkedin.com/pulse/generative-ai-enables-substantial-radiation-8mhvc"
       ]
     ],
     "media": {
@@ -762,6 +767,36 @@
       "src": "res/proj/4dgs.jpg",
       "en": "4D Gaussian Splatting research illustration",
       "zh": "4D Gaussian Splatting 原研究示意图"
+    }
+  },
+  {
+    "group": 1,
+    "project": "YOLO-World",
+    "venue": "CVPR 2024",
+    "org": "Qualcomm · AI Hub",
+    "en": "Qualcomm AI Hub provides an official optimized YOLO-Worldv2-S model configuration, device-specific performance profiling, and export workflows for mobile and edge platforms. Licensing restrictions prevent direct distribution of pre-exported assets; this is official engineering support, not evidence of commercial product deployment.",
+    "zh": "高通 AI Hub 提供官方优化的 YOLO-Worldv2-S 模型配置、面向移动与边缘设备的性能分析和导出流程。受许可证限制，不直接分发预编译模型；这属于官方工程适配，并非商业产品部署证明。",
+    "sources": [
+      [
+        "Qualcomm AI Hub model",
+        "高通 AI Hub 模型页",
+        "https://aihub.qualcomm.com/models/yolo_world"
+      ],
+      [
+        "Qualcomm model card and benchmarks",
+        "高通模型卡及性能数据",
+        "https://huggingface.co/qualcomm/YOLO-WORLD/blob/main/README.md"
+      ],
+      [
+        "AI Hub export implementation",
+        "AI Hub 导出实现",
+        "https://github.com/qualcomm/ai-hub-models/blob/main/src/qai_hub_models/models/yolo_world/README.md"
+      ]
+    ],
+    "media": {
+      "src": "res/proj/yoloworld.png",
+      "en": "YOLO-World research illustration",
+      "zh": "YOLO-World 原研究示意图"
     }
   }
 ]

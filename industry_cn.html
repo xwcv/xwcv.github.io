@@ -93,10 +93,10 @@
 <h1>产业应用与转化</h1>
 <p>精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发案例。每条案例附原始出处，区分产品采用、工程参考、临床验证与合作研究。</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>30</strong><span>公开证据案例</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>32</strong><span>公开证据案例</span></div>
 <div class="impact-stats" aria-label="按证据分类">
 <a href="#impact-0"><strong>12</strong><span>产品与模型集成</span></a>
-<a href="#impact-1"><strong>13</strong><span>工程工具链与参考实现</span></a>
+<a href="#impact-1"><strong>15</strong><span>工程工具链与参考实现</span></a>
 <a href="#impact-2"><strong>1</strong><span>临床转化</span></a>
 <a href="#impact-3"><strong>4</strong><span>产业联合研发</span></a>
 </div></div>
@@ -229,7 +229,7 @@
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">魔搭模型卡 <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope 国际版模型卡 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">原研究项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程工具链与参考实现</h2><span>13</span></div><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程工具链与参考实现</h2><span>15</span></div><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
 <article class="impact-card">
 <div class="impact-card-heading" id="case-26bf2e265cfd">
 <div class="impact-card-title"><h3>Huawei Ascend · Driving SDK</h3>
@@ -360,6 +360,26 @@
 <p>高通 AI Hub 提供官方优化的 YOLO-Worldv2-S 模型配置、面向移动与边缘设备的性能分析和导出流程。受许可证限制，不直接分发预编译模型；这属于官方工程适配，并非商业产品部署证明。</p>
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://aihub.qualcomm.com/models/yolo_world">高通 AI Hub 模型页 <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/qualcomm/YOLO-WORLD/blob/main/README.md">高通模型卡及性能数据 <span aria-hidden="true">↗</span></a><a href="https://github.com/qualcomm/ai-hub-models/blob/main/src/qai_hub_models/models/yolo_world/README.md">AI Hub 导出实现 <span aria-hidden="true">↗</span></a></div>
 </article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-fe8ff5416f64">
+<div class="impact-card-title"><h3>Intel · OpenVINO Model Server</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>YOLOX-Tiny + ByteTrack</strong><span>OpenVINO preview demo</span></div>
+</div>
+<p>Intel OpenVINO Model Server 的官方预览示例将 YOLOX-Tiny 与 ByteTrack 结合，用于视频及 RTSP 流的多目标跟踪。已合入主分支的参考实现包含 MediaPipe 图、跟踪代码及 Python 客户端。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://docs.openvino.ai/2026/model-server/ovms_docs_demos.html#mediapipe">OpenVINO 官方示例索引 <span aria-hidden="true">↗</span></a><a href="https://github.com/openvinotoolkit/model_server/pull/4420">已合入的实现（PR #4420） <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-dc19d013c559">
+<div class="impact-card-title"><h3>Hugging Face · Transformers</h3>
+<div class="impact-project">ViTMatte</div>
+<span class="impact-venue">Information Fusion 2024</span></div>
+<div class="impact-evidence-visual"><strong>ViTMatte</strong><span>Native Transformers support</span></div>
+</div>
+<p>Hugging Face Transformers 在正式版本中内置 ViTMatte 模型及图像处理器。官方示例直接加载 HUSTVL 的 ViTMatte-S 权重，输入图像与三分图（trimap）并输出 Alpha 蒙版。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://huggingface.co/docs/transformers/v5.22.1/en/model_doc/vitmatte">Transformers v5.22.1 官方文档 <span aria-hidden="true">↗</span></a><a href="https://github.com/huggingface/transformers/blob/v5.22.1/src/transformers/models/vitmatte/modeling_vitmatte.py">v5.22.1 版本源码 <span aria-hidden="true">↗</span></a></div>
+</article>
 </div></section>
 <section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><div class="impact-section-head"><h2 id="impact-heading-2">临床转化</h2><span>1</span></div><p>临床研究证据与常规部署、监管审批分别表述。</p><div class="impact-grid">
 <article class="impact-card">
@@ -416,7 +436,7 @@
 </article>
 </div></section>
 <!-- IMPACT:END -->
-<p class="impact-note">说明：此处仅列公开可核实的精选案例，不声称相关企业均为商业客户，也不以工具支持、研究合作或临床验证推断实际部署规模。成果归属于相应论文的全部作者。资料核实日期：2026 年 12 月 7 日。</p>
+<p class="impact-note">说明：此处仅列公开可核实的精选案例，不声称相关企业均为商业客户，也不以工具支持、研究合作或临床验证推断实际部署规模。成果归属于相应论文的全部作者。最新证据补充：2026 年 12 月 17 日。</p>
 </main>
 <footer class="bottombar"><a href="https://github.com/xwcv/xwcv.github.io">xwcv theme</a> · © 2026 王兴刚 · 更新于 2026 年 12 月</footer>
 </body>

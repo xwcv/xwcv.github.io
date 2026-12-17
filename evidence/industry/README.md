@@ -464,3 +464,24 @@ GenDSA-V2 在一项纳入 1,068 名患者的随机对照试验中得到验证，
 2. Make a dated offline capture of the original response or PDF. Retain original and resolved URL, retrieval time, status, bytes, SHA-256, and Git commit if applicable. Do not overwrite an older snapshot.
 3. Keep full third-party snapshots private; commit a new dated manifest and concise citation digest here, and append the new date to this index. Keep the archive bundle name and hash so it can be matched later.
 4. Run `python3 tools/build_site.py --check` and `python3 tools/check_site.py` for website changes.
+
+
+## 2026-12-17 — OpenVINO and Transformers
+
+### ByteTrack — Intel · OpenVINO Model Server
+
+OpenVINO Model Server includes an official preview demo that pairs YOLOX-Tiny with ByteTrack for multi-object tracking on video and RTSP streams. The MediaPipe graph, tracking code, and Python client are part of the merged reference implementation.
+
+Intel OpenVINO Model Server 的官方预览示例将 YOLOX-Tiny 与 ByteTrack 结合，用于视频及 RTSP 流的多目标跟踪。已合入主分支的参考实现包含 MediaPipe 图、跟踪代码及 Python 客户端。
+
+- [OpenVINO official demo index](https://docs.openvino.ai/2026/model-server/ovms_docs_demos.html#mediapipe) · Verified 2026-12-17
+- [Merged implementation (PR #4420)](https://github.com/openvinotoolkit/model_server/pull/4420) · Verified 2026-12-17
+
+### ViTMatte — Hugging Face · Transformers
+
+Hugging Face Transformers ships a native ViTMatte model and image processor. Its versioned example loads the original HUSTVL ViTMatte-S weights and uses an image and trimap to predict an alpha matte.
+
+Hugging Face Transformers 在正式版本中内置 ViTMatte 模型及图像处理器。官方示例直接加载 HUSTVL 的 ViTMatte-S 权重，输入图像与三分图（trimap）并输出 Alpha 蒙版。
+
+- [Transformers v5.22.1 documentation](https://huggingface.co/docs/transformers/v5.22.1/en/model_doc/vitmatte) · Verified 2026-12-17
+- [Implementation at v5.22.1](https://github.com/huggingface/transformers/blob/v5.22.1/src/transformers/models/vitmatte/modeling_vitmatte.py) · Verified 2026-12-17

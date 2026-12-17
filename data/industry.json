@@ -798,5 +798,53 @@
       "en": "YOLO-World research illustration",
       "zh": "YOLO-World 原研究示意图"
     }
+  },
+  {
+    "group": 1,
+    "project": "ByteTrack",
+    "venue": "ECCV 2022",
+    "org": "Intel · OpenVINO Model Server",
+    "en": "OpenVINO Model Server includes an official preview demo that pairs YOLOX-Tiny with ByteTrack for multi-object tracking on video and RTSP streams. The MediaPipe graph, tracking code, and Python client are part of the merged reference implementation.",
+    "zh": "Intel OpenVINO Model Server 的官方预览示例将 YOLOX-Tiny 与 ByteTrack 结合，用于视频及 RTSP 流的多目标跟踪。已合入主分支的参考实现包含 MediaPipe 图、跟踪代码及 Python 客户端。",
+    "sources": [
+      [
+        "OpenVINO official demo index",
+        "OpenVINO 官方示例索引",
+        "https://docs.openvino.ai/2026/model-server/ovms_docs_demos.html#mediapipe"
+      ],
+      [
+        "Merged implementation (PR #4420)",
+        "已合入的实现（PR #4420）",
+        "https://github.com/openvinotoolkit/model_server/pull/4420"
+      ]
+    ],
+    "media": {
+      "headline": "YOLOX-Tiny + ByteTrack",
+      "sub": "OpenVINO preview demo"
+    }
+  },
+  {
+    "group": 1,
+    "project": "ViTMatte",
+    "venue": "Information Fusion 2024",
+    "org": "Hugging Face · Transformers",
+    "en": "Hugging Face Transformers ships a native ViTMatte model and image processor. Its versioned example loads the original HUSTVL ViTMatte-S weights and uses an image and trimap to predict an alpha matte.",
+    "zh": "Hugging Face Transformers 在正式版本中内置 ViTMatte 模型及图像处理器。官方示例直接加载 HUSTVL 的 ViTMatte-S 权重，输入图像与三分图（trimap）并输出 Alpha 蒙版。",
+    "sources": [
+      [
+        "Transformers v5.22.1 documentation",
+        "Transformers v5.22.1 官方文档",
+        "https://huggingface.co/docs/transformers/v5.22.1/en/model_doc/vitmatte"
+      ],
+      [
+        "Implementation at v5.22.1",
+        "v5.22.1 版本源码",
+        "https://github.com/huggingface/transformers/blob/v5.22.1/src/transformers/models/vitmatte/modeling_vitmatte.py"
+      ]
+    ],
+    "media": {
+      "headline": "ViTMatte",
+      "sub": "Native Transformers support"
+    }
   }
 ]

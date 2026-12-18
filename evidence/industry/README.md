@@ -485,3 +485,12 @@ Hugging Face Transformers 在正式版本中内置 ViTMatte 模型及图像处�
 
 - [Transformers v5.22.1 documentation](https://huggingface.co/docs/transformers/v5.22.1/en/model_doc/vitmatte) · Verified 2026-12-17
 - [Implementation at v5.22.1](https://github.com/huggingface/transformers/blob/v5.22.1/src/transformers/models/vitmatte/modeling_vitmatte.py) · Verified 2026-12-17
+
+### 33. MapTR — Mercedes-Benz Group AG
+
+German granted patent DE102023003834B3 (published 2024-10-10) explicitly identifies MapTR as an alternative or additional approach for training the base model in its online road-modeling method. This is a proposed embodiment, not evidence of use in a released vehicle.
+
+奔驰集团德国授权专利 DE102023003834B3（2024 年 10 月 10 日公布授权）在在线道路建模的实施方案中明确将 MapTR 列为道路基础模型的备选或补充训练方法。此为专利方案证据，不代表车型量产采用。
+
+- [German grant PDF, page 7](https://patentimages.storage.googleapis.com/4e/76/1e/96334d379a82a9/DE102023003834B3.pdf#page=7): paragraph [0050] specifies the training option. Paragraph [0005] (page 2) describes MapTR as prior art; paragraph [0018] (page 4) also discusses the MapTR training example.
+- [MapTR paper, arXiv v2](https://arxiv.org/abs/2208.14437v2), the version cited in the patent.

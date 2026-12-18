@@ -8,7 +8,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-from pagegen import NAV_ITEMS, canonical, counterpart, page_context
+from pagegen import IMPACT_GROUPS, NAV_ITEMS, canonical, counterpart, page_context
 from sitegen import (
     RESOURCE_LABELS, ROOT, TOPICS, anchors, arxiv_id, load, normalize, paper_index,
     project_venue, title_info,
@@ -294,7 +294,7 @@ def main():
 
     cases = load("industry.json")
     report(bool(cases) and all(
-        case.get("group") in range(4) and all(case.get(key) for key in ("project", "venue", "org", "en", "zh"))
+        case.get("group") in range(len(IMPACT_GROUPS)) and all(case.get(key) for key in ("project", "venue", "org", "en", "zh"))
         and case.get("sources") and all(len(link) == 3 and all(link) and link[2].startswith("https://") for link in case["sources"])
         for case in cases
     ), "industry evidence records are bilingual and source-linked")

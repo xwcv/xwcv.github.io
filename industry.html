@@ -14,10 +14,10 @@
     </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Industry Impact - Xinggang Wang</title>
-<meta name="description" content="Selected examples of how research by my collaborators and me is used in industry, open-source engineering and clinical research, alongside publicly documented joint research. Each entry links to its evidence and distinguishes actual integration, reference implementations, clinical validation and collaboration.">
+<meta name="description" content="Selected examples of how research by my collaborators and me is used in industry, open-source engineering and clinical research, alongside publicly documented joint research and patent references. Each entry links to its evidence and distinguishes these from product deployment.">
 <meta name="author" content="Xinggang Wang">
 <meta property="og:title" content="Industry Impact - Xinggang Wang">
-<meta property="og:description" content="Selected examples of how research by my collaborators and me is used in industry, open-source engineering and clinical research, alongside publicly documented joint research. Each entry links to its evidence and distinguishes actual integration, reference implementations, clinical validation and collaboration.">
+<meta property="og:description" content="Selected examples of how research by my collaborators and me is used in industry, open-source engineering and clinical research, alongside publicly documented joint research and patent references. Each entry links to its evidence and distinguishes these from product deployment.">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://xwcv.github.io/industry.html">
@@ -40,7 +40,7 @@
 .impact-total{display:flex;min-width:108px;flex-direction:column;justify-content:center;gap:2px}
 .impact-total strong{font-size:34px;line-height:1;color:var(--primary);font-variant-numeric:tabular-nums}
 .impact-total span{font-size:11px;color:var(--muted)}
-.impact-stats{flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.impact-stats{flex:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
 .impact-stats a{padding:8px 9px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--text-light);display:flex;flex-direction:column;gap:3px;min-width:0;overflow-wrap:anywhere}
 .impact-stats a:hover,.impact-feature:hover{border-color:var(--accent);background:var(--accent-soft)}
 .impact-stats strong{font-size:20px;line-height:1.15;color:var(--accent);font-variant-numeric:tabular-nums}
@@ -80,7 +80,7 @@
 .impact-links a:not(:last-child):after{content:" ·";color:var(--muted);font-weight:400}
 .impact-links a:hover{text-decoration:underline}
 .impact-note{font-family:var(--font-sans);border-top:1px solid var(--border);margin:20px 0 30px;padding-top:12px;color:var(--muted);font-size:12px}
-@media(max-width:720px){.impact-overview{gap:12px}.impact-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-grid{grid-template-columns:1fr}.impact-section{margin:16px 0}}
+@media(max-width:720px){.impact-overview{gap:12px}.impact-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-stats a:last-child:nth-child(odd){grid-column:1/-1}.impact-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-grid{grid-template-columns:1fr}.impact-section{margin:16px 0}}
 @media(max-width:400px){.impact-intro{padding:18px 16px}.impact-overview{display:block}.impact-total{flex-direction:row;align-items:baseline;justify-content:flex-start;margin-bottom:8px;gap:8px}.impact-featured{padding:12px}.impact-card{padding:13px}.impact-media{flex-basis:100px}.impact-evidence-visual{flex-basis:96px}}
 @media(prefers-reduced-motion:reduce){.impact-card{transition:none}}
 </style>
@@ -91,14 +91,15 @@
 <header class="impact-intro">
 <p class="impact-kicker">HUST Vision Lab · Xinggang Wang</p>
 <h1>Industry Impact</h1>
-<p>Selected examples of how research by my collaborators and me is used in industry, open-source engineering and clinical research, alongside publicly documented joint research. Each entry links to its evidence and distinguishes actual integration, reference implementations, clinical validation and collaboration.</p>
+<p>Selected examples of how research by my collaborators and me is used in industry, open-source engineering and clinical research, alongside publicly documented joint research and patent references. Each entry links to its evidence and distinguishes these from product deployment.</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>32</strong><span>Documented cases</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>33</strong><span>Documented cases</span></div>
 <div class="impact-stats" aria-label="Browse by evidence type">
 <a href="#impact-0"><strong>12</strong><span>Product &amp; model integrations</span></a>
 <a href="#impact-1"><strong>15</strong><span>Engineering tools &amp; reference implementations</span></a>
 <a href="#impact-2"><strong>1</strong><span>Clinical translation</span></a>
 <a href="#impact-3"><strong>4</strong><span>Industry research collaborations</span></a>
+<a href="#impact-4"><strong>1</strong><span>Patent references</span></a>
 </div></div>
 </header>
 <aside class="impact-featured" aria-label="Selected highlights"><div class="impact-featured-label">SELECTED HIGHLIGHTS</div><div class="impact-featured-grid">
@@ -433,6 +434,18 @@
 </div>
 <p>Joint research on compact, efficient image inpainting with vivo AI Lab. The research release targets reduced model size and computation; it does not establish that Moebius ships in a specific phone.</p>
 <div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://hustvl.github.io/Moebius/">Project and affiliations <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/Moebius">Code <span aria-hidden="true">↗</span></a></div>
+</article>
+</div></section>
+<section class="impact-section" id="impact-4" aria-labelledby="impact-heading-4"><div class="impact-section-head"><h2 id="impact-heading-4">Patent references</h2><span>1</span></div><p>Technical approaches explicitly described in granted patents, distinct from product deployment.</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-b67b1569e123">
+<div class="impact-card-title"><h3>Mercedes-Benz Group AG</h3>
+<div class="impact-project">MapTR</div>
+<span class="impact-venue">ICLR 2023</span></div>
+<div class="impact-evidence-visual"><strong>DE102023003834B3</strong><span>Mercedes-Benz · 2024-10-10</span></div>
+</div>
+<p>Mercedes-Benz’s German granted patent DE102023003834B3 describes MapTR as an alternative or additional method for training the base model in its online road-modeling approach (paragraph [0050]). This is a proposed patent embodiment, not evidence of production deployment.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://patentimages.storage.googleapis.com/4e/76/1e/96334d379a82a9/DE102023003834B3.pdf#page=7">German patent grant (PDF, p. 7, para. [0050]) <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/2208.14437v2">MapTR paper cited by the patent <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
 <!-- IMPACT:END -->

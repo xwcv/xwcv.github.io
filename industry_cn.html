@@ -14,10 +14,10 @@
     </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>产业应用与转化 - 王兴刚</title>
-<meta name="description" content="精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发案例。每条案例附原始出处，区分产品采用、工程参考、临床验证与合作研究。">
+<meta name="description" content="精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发和专利技术参考。每条案例附原始出处，区分产品采用、工程参考、临床验证、合作研究与专利方案。">
 <meta name="author" content="Xinggang Wang">
 <meta property="og:title" content="产业应用与转化 - 王兴刚">
-<meta property="og:description" content="精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发案例。每条案例附原始出处，区分产品采用、工程参考、临床验证与合作研究。">
+<meta property="og:description" content="精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发和专利技术参考。每条案例附原始出处，区分产品采用、工程参考、临床验证、合作研究与专利方案。">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:url" content="https://xwcv.github.io/industry_cn.html">
@@ -40,7 +40,7 @@
 .impact-total{display:flex;min-width:108px;flex-direction:column;justify-content:center;gap:2px}
 .impact-total strong{font-size:34px;line-height:1;color:var(--primary);font-variant-numeric:tabular-nums}
 .impact-total span{font-size:11px;color:var(--muted)}
-.impact-stats{flex:1;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.impact-stats{flex:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
 .impact-stats a{padding:8px 9px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--text-light);display:flex;flex-direction:column;gap:3px;min-width:0;overflow-wrap:anywhere}
 .impact-stats a:hover,.impact-feature:hover{border-color:var(--accent);background:var(--accent-soft)}
 .impact-stats strong{font-size:20px;line-height:1.15;color:var(--accent);font-variant-numeric:tabular-nums}
@@ -80,7 +80,7 @@
 .impact-links a:not(:last-child):after{content:" ·";color:var(--muted);font-weight:400}
 .impact-links a:hover{text-decoration:underline}
 .impact-note{font-family:var(--font-sans);border-top:1px solid var(--border);margin:20px 0 30px;padding-top:12px;color:var(--muted);font-size:12px}
-@media(max-width:720px){.impact-overview{gap:12px}.impact-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-grid{grid-template-columns:1fr}.impact-section{margin:16px 0}}
+@media(max-width:720px){.impact-overview{gap:12px}.impact-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-stats a:last-child:nth-child(odd){grid-column:1/-1}.impact-featured-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.impact-grid{grid-template-columns:1fr}.impact-section{margin:16px 0}}
 @media(max-width:400px){.impact-intro{padding:18px 16px}.impact-overview{display:block}.impact-total{flex-direction:row;align-items:baseline;justify-content:flex-start;margin-bottom:8px;gap:8px}.impact-featured{padding:12px}.impact-card{padding:13px}.impact-media{flex-basis:100px}.impact-evidence-visual{flex-basis:96px}}
 @media(prefers-reduced-motion:reduce){.impact-card{transition:none}}
 </style>
@@ -91,14 +91,15 @@
 <header class="impact-intro">
 <p class="impact-kicker">华中科技大学 · HUST Vision Lab</p>
 <h1>产业应用与转化</h1>
-<p>精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发案例。每条案例附原始出处，区分产品采用、工程参考、临床验证与合作研究。</p>
+<p>精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发和专利技术参考。每条案例附原始出处，区分产品采用、工程参考、临床验证、合作研究与专利方案。</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>32</strong><span>公开证据案例</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>33</strong><span>公开证据案例</span></div>
 <div class="impact-stats" aria-label="按证据分类">
 <a href="#impact-0"><strong>12</strong><span>产品与模型集成</span></a>
 <a href="#impact-1"><strong>15</strong><span>工程工具链与参考实现</span></a>
 <a href="#impact-2"><strong>1</strong><span>临床转化</span></a>
 <a href="#impact-3"><strong>4</strong><span>产业联合研发</span></a>
+<a href="#impact-4"><strong>1</strong><span>专利技术参考</span></a>
 </div></div>
 </header>
 <aside class="impact-featured" aria-label="重点案例"><div class="impact-featured-label">重点案例</div><div class="impact-featured-grid">
@@ -433,6 +434,18 @@
 </div>
 <p>与 vivo AI Lab 联合研究轻量高效的图像修复模型，重点降低模型规模与计算开销；研究发布本身不能证明 Moebius 已搭载于某款手机。</p>
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://hustvl.github.io/Moebius/">项目及作者单位 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/Moebius">代码 <span aria-hidden="true">↗</span></a></div>
+</article>
+</div></section>
+<section class="impact-section" id="impact-4" aria-labelledby="impact-heading-4"><div class="impact-section-head"><h2 id="impact-heading-4">专利技术参考</h2><span>1</span></div><p>授权专利说明书明确列出的技术方案，不等同于产品部署。</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-b67b1569e123">
+<div class="impact-card-title"><h3>Mercedes-Benz Group AG</h3>
+<div class="impact-project">MapTR</div>
+<span class="impact-venue">ICLR 2023</span></div>
+<div class="impact-evidence-visual"><strong>DE102023003834B3</strong><span>Mercedes-Benz · 2024-10-10</span></div>
+</div>
+<p>奔驰集团德国授权专利 DE102023003834B3 在第 [0050] 段明确提出：在其在线道路建模方案中，可将 MapTR 作为道路基础模型的备选或补充训练方法。这是专利说明书中的实施方案，不代表已在量产车型部署。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://patentimages.storage.googleapis.com/4e/76/1e/96334d379a82a9/DE102023003834B3.pdf#page=7">德国授权专利原文（PDF 第 7 页，第 [0050] 段） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/2208.14437v2">专利所引 MapTR 论文 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
 <!-- IMPACT:END -->

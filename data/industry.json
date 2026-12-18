@@ -846,5 +846,29 @@
       "headline": "ViTMatte",
       "sub": "Native Transformers support"
     }
+  },
+  {
+    "group": 4,
+    "project": "MapTR",
+    "venue": "ICLR 2023",
+    "org": "Mercedes-Benz Group AG",
+    "en": "Mercedes-Benz’s German granted patent DE102023003834B3 describes MapTR as an alternative or additional method for training the base model in its online road-modeling approach (paragraph [0050]). This is a proposed patent embodiment, not evidence of production deployment.",
+    "zh": "奔驰集团德国授权专利 DE102023003834B3 在第 [0050] 段明确提出：在其在线道路建模方案中，可将 MapTR 作为道路基础模型的备选或补充训练方法。这是专利说明书中的实施方案，不代表已在量产车型部署。",
+    "sources": [
+      [
+        "German patent grant (PDF, p. 7, para. [0050])",
+        "德国授权专利原文（PDF 第 7 页，第 [0050] 段）",
+        "https://patentimages.storage.googleapis.com/4e/76/1e/96334d379a82a9/DE102023003834B3.pdf#page=7"
+      ],
+      [
+        "MapTR paper cited by the patent",
+        "专利所引 MapTR 论文",
+        "https://arxiv.org/abs/2208.14437v2"
+      ]
+    ],
+    "media": {
+      "headline": "DE102023003834B3",
+      "sub": "Mercedes-Benz · 2024-10-10"
+    }
   }
 ]

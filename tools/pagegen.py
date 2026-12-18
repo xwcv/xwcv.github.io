@@ -103,6 +103,8 @@ IMPACT_GROUPS = [
      "Clinical evidence, distinguished from routine deployment and regulatory approval.", "临床研究证据与常规部署、监管审批分别表述。"),
     ("Industry research collaborations", "产业联合研发",
      "Public joint research and code releases; not necessarily deployed products.", "公开联合研发与代码发布，不等同于量产或商用。"),
+    ("Patent references", "专利技术参考",
+     "Technical approaches explicitly described in granted patents, distinct from product deployment.", "授权专利说明书明确列出的技术方案，不等同于产品部署。"),
 ]
 
 

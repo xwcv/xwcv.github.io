@@ -494,3 +494,29 @@ German granted patent DE102023003834B3 (published 2024-10-10) explicitly identif
 
 - [German grant PDF, page 7](https://patentimages.storage.googleapis.com/4e/76/1e/96334d379a82a9/DE102023003834B3.pdf#page=7): paragraph [0050] specifies the training option. Paragraph [0005] (page 2) describes MapTR as prior art; paragraph [0018] (page 4) also discusses the MapTR training example.
 - [MapTR paper, arXiv v2](https://arxiv.org/abs/2208.14437v2), the version cited in the patent.
+
+### 34. MapTRv2 — Samsung Advanced Institute of Technology
+
+Samsung SAIT’s NeurIPS 2024 MapUnveiler adopts MapTRv2’s visual backbone, perspective-to-BEV module and map decoder as its frame-level mapping model. A Samsung European patent application by the same team also cites the architecture and training losses. This is documented research use, not a production claim.
+
+三星先进技术研究院（SAIT）在 NeurIPS 2024 发表的 MapUnveiler 中，采用 MapTRv2 的视觉骨干、透视到鸟瞰视角转换和地图解码器，构建单帧建图模块。同一团队的欧洲专利公开申请也明确提及 MapTRv2 架构及 MapTR 系列训练损失。这是公开研究采用，不代表产品部署。
+
+- [MapUnveiler paper (Fig. 2, p. 3)](https://papers.nips.cc/paper_files/paper/2024/file/c9850f81fb8b3a198ffb13b80da64e3f-Paper-Conference.pdf#page=3)
+- [European patent application EP4651095A1](https://data.epo.org/publication-server/rest/v1.2/publication-dates/2025-11-19/patents/EP4651095NWA1/document.pdf#page=8)
+
+### 35. MapTR — Black Sesame Technologies · NTU
+
+The NeurIPS 2023 MapVR paper from Black Sesame Technologies and Nanyang Technological University uses MapTR as its base model and compares MapTR with and without MapVR. Black Sesame’s US grant US12725273B2 also names MapTR as an example base map-vectorization model. The evidence concerns research use and a patent example, not vehicle deployment.
+
+黑芝麻智能与南洋理工大学在 NeurIPS 2023 的 MapVR 研究中，以 MapTR 为基础模型，对比了加入 MapVR 前后的结果。黑芝麻智能美国授权专利 US12725273B2 也将 MapTR 列为基础地图矢量化模型的例子。两项证据均不代表量产部署。
+
+- [MapVR paper (Table 1 and implementation details)](https://papers.nips.cc/paper_files/paper/2023/file/654f61ecd998c9095d30d42c03b832aa-Paper-Conference.pdf#page=7)
+- [US patent grant (p. 10, operation 302)](https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12725273#page=10)
+
+### 36. MapTR · MapTRv2 — SERES · Chengdu SERES Technology
+
+Chengdu SERES Technology’s Chinese granted patent CN118067114B names MapTR and MapTRv2 as implementation references for detecting lane lines and extracting map elements from sensor data (paragraph [0044], step S12). The patent does not establish use in a production vehicle.
+
+成都赛力斯科技有限公司的中国授权专利 CN118067114B 在第 [0044] 段（步骤 S12）明确提出，部分实施例可参考 MapTR / MapTRv2，从传感器数据检测车道线并提取地图要素。该授权文本不证明具体量产车型采用。
+
+- [Chinese patent grant (p. 9, para. [0044])](https://patentimages.storage.googleapis.com/50/15/60/46b8da496abbfa/CN118067114B.pdf#page=9)

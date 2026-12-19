@@ -520,3 +520,31 @@ Chengdu SERES Technology’s Chinese granted patent CN118067114B names MapTR and
 成都赛力斯科技有限公司的中国授权专利 CN118067114B 在第 [0044] 段（步骤 S12）明确提出，部分实施例可参考 MapTR / MapTRv2，从传感器数据检测车道线并提取地图要素。该授权文本不证明具体量产车型采用。
 
 - [Chinese patent grant (p. 9, para. [0044])](https://patentimages.storage.googleapis.com/50/15/60/46b8da496abbfa/CN118067114B.pdf#page=9)
+
+### 37. ByteTrack — Toyota Motor Corporation
+
+Toyota’s Japanese patent JP7697441B2 describes ByteTrack as tracker 230 in an automated training-data generation example (paragraph [0047]). In a separate US patent, US12694644B2, Toyota describes ByteTrack as tracker 210 in an object re-identification system.
+
+丰田汽车的日本授权专利 JP7697441B2 在第 [0047] 段将 ByteTrack 列为自动生成训练数据的实施例中的跟踪器 230。另一件独立的美国授权专利 US12694644B2 将 ByteTrack 列为目标重识别系统中的跟踪器 210。
+
+- [Japanese patent grant (p. 9, para. [0047])](https://patentimages.storage.googleapis.com/71/45/81/c59ec47cc128ca/JP7697441B2.pdf#page=9) · Verified 2026-12-19
+- [US patent grant (tracker 210)](https://patents.google.com/patent/US12694644B2/en#:~:text=ByteTrack%20is%20used%20as%20the%20tracker%20210) · Verified 2026-12-19
+- [ByteTrack paper](https://arxiv.org/abs/2110.06864) · Verified 2026-12-19
+
+### 38. FairMOT — Microsoft Technology Licensing
+
+Microsoft’s US patent US12190588B2 names FairMOT as a framework into which its occlusion estimation and re-identification subsystems can be integrated.
+
+微软的美国授权专利 US12190588B2 将 FairMOT 列为可接入其遮挡估计和目标重识别模块的多目标跟踪框架。
+
+- [US patent grant (FairMOT in the description)](https://patents.google.com/patent/US12190588B2/en#:~:text=may%20be%20integrated%20into%20FairMOT) · Verified 2026-12-19
+- [FairMOT paper](https://arxiv.org/abs/2004.01888) · Verified 2026-12-19
+
+### 39. EVA — Salesforce
+
+Salesforce’s US patent US12462592B2 names EVA-CLIP ViT-G/14 as an implementation option for image encoder 119 in a vision–language pretraining framework and cites the original EVA paper.
+
+Salesforce 的美国授权专利 US12462592B2 将 EVA-CLIP ViT-G/14 列为视觉语言预训练框架中图像编码器 119 的实现选项，并引用 EVA 原论文。
+
+- [US patent grant (image encoder 119)](https://patents.google.com/patent/US12462592B2/en#:~:text=from%20EVA-CLIP) · Verified 2026-12-19
+- [EVA paper cited by the patent](https://arxiv.org/abs/2211.07636) · Verified 2026-12-19

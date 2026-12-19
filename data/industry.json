@@ -937,5 +937,82 @@
       "headline": "CN118067114B",
       "sub": "SERES · 2024-07-26"
     }
+  },
+  {
+    "group": 4,
+    "project": "ByteTrack",
+    "venue": "ECCV 2022",
+    "org": "Toyota Motor Corporation",
+    "en": "Toyota’s Japanese patent JP7697441B2 describes ByteTrack as tracker 230 in an automated training-data generation example (paragraph [0047]). In a separate US patent, US12694644B2, Toyota describes ByteTrack as tracker 210 in an object re-identification system.",
+    "zh": "丰田汽车的日本授权专利 JP7697441B2 在第 [0047] 段将 ByteTrack 列为自动生成训练数据的实施例中的跟踪器 230。另一件独立的美国授权专利 US12694644B2 将 ByteTrack 列为目标重识别系统中的跟踪器 210。",
+    "sources": [
+      [
+        "Japanese patent grant (p. 9, para. [0047])",
+        "日本授权专利（第 9 页，第 [0047] 段）",
+        "https://patentimages.storage.googleapis.com/71/45/81/c59ec47cc128ca/JP7697441B2.pdf#page=9"
+      ],
+      [
+        "US patent grant (tracker 210)",
+        "美国授权专利（跟踪器 210）",
+        "https://patents.google.com/patent/US12694644B2/en#:~:text=ByteTrack%20is%20used%20as%20the%20tracker%20210"
+      ],
+      [
+        "ByteTrack paper",
+        "ByteTrack 原论文",
+        "https://arxiv.org/abs/2110.06864"
+      ]
+    ],
+    "media": {
+      "headline": "JP7697441B2",
+      "sub": "Toyota · US12694644B2"
+    }
+  },
+  {
+    "group": 4,
+    "project": "FairMOT",
+    "venue": "IJCV 2021",
+    "org": "Microsoft Technology Licensing",
+    "en": "Microsoft’s US patent US12190588B2 names FairMOT as a framework into which its occlusion estimation and re-identification subsystems can be integrated.",
+    "zh": "微软的美国授权专利 US12190588B2 将 FairMOT 列为可接入其遮挡估计和目标重识别模块的多目标跟踪框架。",
+    "sources": [
+      [
+        "US patent grant (FairMOT in the description)",
+        "美国授权专利（说明书 FairMOT 段落）",
+        "https://patents.google.com/patent/US12190588B2/en#:~:text=may%20be%20integrated%20into%20FairMOT"
+      ],
+      [
+        "FairMOT paper",
+        "FairMOT 原论文",
+        "https://arxiv.org/abs/2004.01888"
+      ]
+    ],
+    "media": {
+      "headline": "US12190588B2",
+      "sub": "Microsoft · 2025-01-07"
+    }
+  },
+  {
+    "group": 4,
+    "project": "EVA",
+    "venue": "CVPR 2023",
+    "org": "Salesforce",
+    "en": "Salesforce’s US patent US12462592B2 names EVA-CLIP ViT-G/14 as an implementation option for image encoder 119 in a vision–language pretraining framework and cites the original EVA paper.",
+    "zh": "Salesforce 的美国授权专利 US12462592B2 将 EVA-CLIP ViT-G/14 列为视觉语言预训练框架中图像编码器 119 的实现选项，并引用 EVA 原论文。",
+    "sources": [
+      [
+        "US patent grant (image encoder 119)",
+        "美国授权专利（图像编码器 119）",
+        "https://patents.google.com/patent/US12462592B2/en#:~:text=from%20EVA-CLIP"
+      ],
+      [
+        "EVA paper cited by the patent",
+        "专利所引 EVA 论文",
+        "https://arxiv.org/abs/2211.07636"
+      ]
+    ],
+    "media": {
+      "headline": "US12462592B2",
+      "sub": "Salesforce · 2025-11-04"
+    }
   }
 ]

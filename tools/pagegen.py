@@ -100,11 +100,11 @@ IMPACT_GROUPS = [
     ("Engineering tools & reference implementations", "工程工具链与参考实现",
      "Documented integrations in developer tools, model libraries, cloud examples and reference pipelines.", "覆盖开发者工具、模型库、云端参考方案和工程流程。"),
     ("Clinical translation", "临床转化",
-     "Clinical evidence, distinguished from routine deployment and regulatory approval.", "临床研究证据与常规部署、监管审批分别表述。"),
+     "Clinical studies and documented integration into medical platforms.", "临床研究及医疗平台集成案例。"),
     ("Industry research collaborations", "产业联合研发",
-     "Public joint research and code releases; not necessarily deployed products.", "公开联合研发与代码发布，不等同于量产或商用。"),
+     "Joint research projects and publicly released code.", "联合研发项目与公开代码。"),
     ("Patent references", "专利技术参考",
-     "Technical approaches explicitly described in granted patents, distinct from product deployment.", "授权专利说明书明确列出的技术方案，不等同于产品部署。"),
+     "Technical approaches described in granted patent specifications.", "授权专利说明书中列明的技术方案。"),
 ]
 
 

@@ -77,8 +77,8 @@
     "project": "MapTRv2",
     "venue": "IJCV 2025",
     "org": "Samsung Advanced Institute of Technology",
-    "en": "Samsung SAIT’s NeurIPS 2024 MapUnveiler adopts MapTRv2’s visual backbone, perspective-to-BEV module and map decoder as its frame-level mapping model. A Samsung European patent application by the same team also cites the architecture and training losses. This is documented research use, not a production claim.",
-    "zh": "三星先进技术研究院（SAIT）在 NeurIPS 2024 发表的 MapUnveiler 中，采用 MapTRv2 的视觉骨干、透视到鸟瞰视角转换和地图解码器，构建单帧建图模块。同一团队的欧洲专利公开申请也明确提及 MapTRv2 架构及 MapTR 系列训练损失。这是公开研究采用，不代表产品部署。",
+    "en": "Samsung SAIT’s NeurIPS 2024 MapUnveiler adopts MapTRv2’s visual backbone, perspective-to-BEV module and map decoder as its frame-level mapping model. A Samsung European patent application by the same team also cites the architecture and training losses.",
+    "zh": "三星先进技术研究院（SAIT）在 NeurIPS 2024 发表的 MapUnveiler 中，采用 MapTRv2 的视觉骨干、透视到鸟瞰视角转换和地图解码器，构建单帧建图模块。同一团队的欧洲专利公开申请也明确提及 MapTRv2 架构及 MapTR 系列训练损失。",
     "sources": [
       [
         "MapUnveiler paper (Fig. 2, p. 3)",
@@ -101,8 +101,8 @@
     "project": "MapTR",
     "venue": "ICLR 2023",
     "org": "Black Sesame Technologies · NTU",
-    "en": "The NeurIPS 2023 MapVR paper from Black Sesame Technologies and Nanyang Technological University uses MapTR as its base model and compares MapTR with and without MapVR. Black Sesame’s US grant US12725273B2 also names MapTR as an example base map-vectorization model. The evidence concerns research use and a patent example, not vehicle deployment.",
-    "zh": "黑芝麻智能与南洋理工大学在 NeurIPS 2023 的 MapVR 研究中，以 MapTR 为基础模型，对比了加入 MapVR 前后的结果。黑芝麻智能美国授权专利 US12725273B2 也将 MapTR 列为基础地图矢量化模型的例子。两项证据均不代表量产部署。",
+    "en": "The NeurIPS 2023 MapVR paper from Black Sesame Technologies and Nanyang Technological University uses MapTR as its base model and compares MapTR with and without MapVR. Black Sesame’s US grant US12725273B2 also names MapTR as an example base map-vectorization model.",
+    "zh": "黑芝麻智能与南洋理工大学在 NeurIPS 2023 的 MapVR 研究中，以 MapTR 为基础模型，对比了加入 MapVR 前后的结果。黑芝麻智能美国授权专利 US12725273B2 也将 MapTR 列为基础地图矢量化模型的例子。",
     "sources": [
       [
         "MapVR paper (Table 1 and implementation details)",
@@ -343,8 +343,8 @@
     "project": "ByteTrack · FairMOT",
     "venue": "ECCV 2022 · IJCV 2021",
     "org": "Amazon Web Services",
-    "en": "AWS published a SageMaker reference workflow for training and deploying ByteTrack on custom data, building on its earlier FairMOT example. This is a developer reference solution, not a claim about AWS’s internal products.",
-    "zh": "AWS 发布了利用 SageMaker 训练和部署 ByteTrack 的参考工作流，并在此前发布过 FairMOT 的部署案例。这是面向开发者的参考方案，不代表 AWS 内部产品采用。",
+    "en": "AWS published a SageMaker reference workflow for training and deploying ByteTrack on custom data, building on its earlier FairMOT example.",
+    "zh": "AWS 发布了利用 SageMaker 训练和部署 ByteTrack 的参考工作流，并在此前发布过 FairMOT 的部署案例。",
     "sources": [
       [
         "AWS technical article",
@@ -417,8 +417,8 @@
     "project": "4D Gaussian Splatting",
     "venue": "CVPR 2024",
     "org": "Backblaze Labs",
-    "en": "Backblaze’s open-source volumetric-capture reference pipeline uses HUSTVL’s 4DGaussians implementation as its CUDA reconstruction engine, connecting capture, training, and artifacts with B2 object storage. It is a reference sample rather than a verified production deployment.",
-    "zh": "Backblaze Labs 的开源体积视频采集参考流程采用 HUSTVL 的 4DGaussians 实现作为 CUDA 动态重建引擎，并将采集、训练和产物与 B2 对象存储集成。目前属于参考实现，而非已证实的生产部署。",
+    "en": "Backblaze’s open-source volumetric-capture reference pipeline uses HUSTVL’s 4DGaussians implementation as its CUDA reconstruction engine, connecting capture, training, and artifacts with B2 object storage.",
+    "zh": "Backblaze Labs 的开源体积视频采集参考流程采用 HUSTVL 的 4DGaussians 实现作为 CUDA 动态重建引擎，并将采集、训练和产物与 B2 对象存储集成。",
     "sources": [
       [
         "Official Backblaze project",
@@ -519,8 +519,8 @@
     "project": "GenDSA-V2",
     "venue": "Nature Medicine 2026",
     "org": "Clinical research partners · Neusoft Medical Systems",
-    "en": "GenDSA-V2 was evaluated in a randomized controlled trial involving 1,068 patients for radiation-dose reduction in digital subtraction angiography. Neusoft Medical’s official August 5, 2026 article confirms integration into its DSA platform. Platform integration and clinical validation do not establish regulatory approval or routine commercial deployment.",
-    "zh": "GenDSA-V2 在一项纳入 1,068 名患者的随机对照试验中得到验证，用于降低数字减影血管造影术辐射剂量。东软医疗于 2026 年 8 月 5 日发布的官方文章明确确认该技术已集成到其 DSA 平台。平台集成与临床验证不等同于监管审批或常规商业部署。",
+    "en": "GenDSA-V2 was evaluated in a randomized controlled trial involving 1,068 patients for radiation-dose reduction in digital subtraction angiography. Neusoft Medical’s official August 5, 2026 article confirms integration into its DSA platform.",
+    "zh": "GenDSA-V2 在一项纳入 1,068 名患者的随机对照试验中得到验证，用于降低数字减影血管造影术辐射剂量。东软医疗于 2026 年 8 月 5 日发布的官方文章明确确认该技术已集成到其 DSA 平台。",
     "sources": [
       [
         "Clinical trial publication",
@@ -548,8 +548,8 @@
     "project": "ReCogDrive · UniDriveVLA",
     "venue": "ICLR 2026 · arXiv 2026",
     "org": "Xiaomi EV",
-    "en": "Joint research on vision–language–action models for autonomous driving, with publicly released code and research checkpoints in Xiaomi Research’s repositories. Public evidence establishes research collaboration, not deployment in a production vehicle.",
-    "zh": "与小米汽车开展自动驾驶视觉语言动作模型联合研究，小米研究 GitHub 仓库公开了相关代码和研究权重。公开证据证明联合研发，不代表已在量产车辆部署。",
+    "en": "Joint research on vision–language–action models for autonomous driving, with publicly released code and research checkpoints in Xiaomi Research’s repositories.",
+    "zh": "与小米汽车开展自动驾驶视觉语言动作模型联合研究，小米研究 GitHub 仓库公开了相关代码和研究权重。",
     "sources": [
       [
         "ReCogDrive",
@@ -618,8 +618,8 @@
     "project": "Moebius",
     "venue": "ECCV 2026",
     "org": "vivo AI Lab",
-    "en": "Joint research on compact, efficient image inpainting with vivo AI Lab. The research release targets reduced model size and computation; it does not establish that Moebius ships in a specific phone.",
-    "zh": "与 vivo AI Lab 联合研究轻量高效的图像修复模型，重点降低模型规模与计算开销；研究发布本身不能证明 Moebius 已搭载于某款手机。",
+    "en": "Joint research on compact, efficient image inpainting with vivo AI Lab. The research release targets reduced model size and computation.",
+    "zh": "与 vivo AI Lab 联合研究轻量高效的图像修复模型，重点降低模型规模与计算开销。",
     "sources": [
       [
         "Project and affiliations",
@@ -666,8 +666,8 @@
     "project": "EVA-02",
     "venue": "Image and Vision Computing 2024",
     "org": "Zhipu AI · Tsinghua University",
-    "en": "The publicly released CogVLM-17B uses a pretrained EVA2-CLIP-E visual encoder, as documented in the original paper. This establishes adoption in the released research model, not in later commercial models.",
-    "zh": "智谱 AI 与清华大学公开发布的 CogVLM-17B 使用预训练 EVA2-CLIP-E 视觉编码器，原论文明确记载。证据支持该公开研究模型的采用，不代表后续商业模型同样使用。",
+    "en": "The publicly released CogVLM-17B uses a pretrained EVA2-CLIP-E visual encoder, as documented in the original paper.",
+    "zh": "智谱 AI 与清华大学公开发布的 CogVLM-17B 使用预训练 EVA2-CLIP-E 视觉编码器，原论文明确记载。",
     "sources": [
       [
         "CogVLM paper (Sec. 2.1)",
@@ -709,8 +709,8 @@
     "project": "Vision Mamba",
     "venue": "ICML 2024",
     "org": "AMD ROCm",
-    "en": "AMD published a Vision Mamba reference implementation guide running the HUSTVL Vim code with HIP on AMD Instinct MI210 GPUs, documenting training, inference and performance evaluation under ROCm. It is a hardware-porting and evaluation case, not a claim of production deployment.",
-    "zh": "AMD 发布了基于 ROCm 的 Vision Mamba 参考实施指南，将 HUSTVL Vim 代码通过 HIP 运行于 AMD Instinct MI210 GPU，并记录训练、推理和性能评估。这是硬件适配与评测案例，而非量产部署声明。",
+    "en": "AMD published a Vision Mamba reference implementation guide running the HUSTVL Vim code with HIP on AMD Instinct MI210 GPUs, documenting training, inference and performance evaluation under ROCm.",
+    "zh": "AMD 发布了基于 ROCm 的 Vision Mamba 参考实施指南，将 HUSTVL Vim 代码通过 HIP 运行于 AMD Instinct MI210 GPU，并记录训练、推理和性能评估。",
     "sources": [
       [
         "AMD official ROCm engineering article",
@@ -822,8 +822,8 @@
     "project": "YOLO-World",
     "venue": "CVPR 2024",
     "org": "Qualcomm · AI Hub",
-    "en": "Qualcomm AI Hub provides an official optimized YOLO-Worldv2-S model configuration, device-specific performance profiling, and export workflows for mobile and edge platforms. Licensing restrictions prevent direct distribution of pre-exported assets; this is official engineering support, not evidence of commercial product deployment.",
-    "zh": "高通 AI Hub 提供官方优化的 YOLO-Worldv2-S 模型配置、面向移动与边缘设备的性能分析和导出流程。受许可证限制，不直接分发预编译模型；这属于官方工程适配，并非商业产品部署证明。",
+    "en": "Qualcomm AI Hub provides an official optimized YOLO-Worldv2-S model configuration, device-specific performance profiling, and export workflows for mobile and edge platforms. Licensing restrictions prevent direct distribution of pre-exported assets.",
+    "zh": "高通 AI Hub 提供官方优化的 YOLO-Worldv2-S 模型配置、面向移动与边缘设备的性能分析和导出流程。受许可证限制，不直接分发预编译模型。",
     "sources": [
       [
         "Qualcomm AI Hub model",
@@ -900,8 +900,8 @@
     "project": "MapTR",
     "venue": "ICLR 2023",
     "org": "Mercedes-Benz Group AG",
-    "en": "Mercedes-Benz’s German granted patent DE102023003834B3 describes MapTR as an alternative or additional method for training the base model in its online road-modeling approach (paragraph [0050]). This is a proposed patent embodiment, not evidence of production deployment.",
-    "zh": "奔驰集团德国授权专利 DE102023003834B3 在第 [0050] 段明确提出：在其在线道路建模方案中，可将 MapTR 作为道路基础模型的备选或补充训练方法。这是专利说明书中的实施方案，不代表已在量产车型部署。",
+    "en": "Mercedes-Benz’s German granted patent DE102023003834B3 describes MapTR as an alternative or additional method for training the base model in its online road-modeling approach (paragraph [0050]).",
+    "zh": "奔驰集团德国授权专利 DE102023003834B3 在第 [0050] 段明确提出：在其在线道路建模方案中，可将 MapTR 作为道路基础模型的备选或补充训练方法。",
     "sources": [
       [
         "German patent grant (PDF, p. 7, para. [0050])",
@@ -924,8 +924,8 @@
     "project": "MapTR · MapTRv2",
     "venue": "ICLR 2023 · IJCV 2025",
     "org": "SERES · Chengdu SERES Technology",
-    "en": "Chengdu SERES Technology’s Chinese granted patent CN118067114B names MapTR and MapTRv2 as implementation references for detecting lane lines and extracting map elements from sensor data (paragraph [0044], step S12). The patent does not establish use in a production vehicle.",
-    "zh": "成都赛力斯科技有限公司的中国授权专利 CN118067114B 在第 [0044] 段（步骤 S12）明确提出，部分实施例可参考 MapTR / MapTRv2，从传感器数据检测车道线并提取地图要素。该授权文本不证明具体量产车型采用。",
+    "en": "Chengdu SERES Technology’s Chinese granted patent CN118067114B names MapTR and MapTRv2 as implementation references for detecting lane lines and extracting map elements from sensor data (paragraph [0044], step S12).",
+    "zh": "成都赛力斯科技有限公司的中国授权专利 CN118067114B 在第 [0044] 段（步骤 S12）明确提出，部分实施例可参考 MapTR / MapTRv2，从传感器数据检测车道线并提取地图要素。",
     "sources": [
       [
         "Chinese patent grant (p. 9, para. [0044])",

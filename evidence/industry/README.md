@@ -568,3 +568,21 @@ NAVER LABS 与首尔大学的韩国授权专利 KR102160224B1 在图 6 与步骤
 - [Korean patent grant (Fig. 6, step 320)](https://patents.google.com/patent/KR102160224B1/en) · Verified 2026-12-20
 - [Original Korean grant (PDF, p. 10, [0041])](https://patentimages.storage.googleapis.com/1d/63/10/0241dcc98feadb/KR102160224B1.pdf#page=10) · Verified 2026-12-20
 - [OICR original paper](https://openaccess.thecvf.com/content_cvpr_2017/papers/Tang_Multiple_Instance_Detection_CVPR_2017_paper.pdf) · Verified 2026-12-20
+
+### 42. ByteTrack — Ma et al. · Cell
+
+In a Cell study on ErbB receptor dynamics, Ma et al. use Piscis to detect and localize fluorescent particles, then ByteTrack to link the detections across frames into single-particle trajectories (STAR Methods, ref. 126).
+
+Ma 等在 Cell 正刊的 ErbB 受体动力学研究中，用 Piscis 检测和定位荧光颗粒，再用 ByteTrack 跨帧关联检测结果，生成单粒子轨迹（STAR Methods，参考文献 126）。
+
+- [Cell paper](https://doi.org/10.1016/j.cell.2026.04.010) · Verified 2026-12-20
+- [STAR Methods: single-particle tracking](https://pmc.ncbi.nlm.nih.gov/articles/PMC13195542/#S30) · Verified 2026-12-20
+
+### 43. ByteTrack — Science Advances · Research studies
+
+Two Science Advances studies use ByteTrack in multi-camera research. A 2025 markerless motion-capture study uses it to generate single-view tracklets of freely moving monkeys before multi-view fusion. A separate 2026 outdoor 3D trajectory study uses it to link detections across frames in the multi-object tracking pipeline.
+
+两篇 Science Advances 论文在多相机研究中采用 ByteTrack。2025 年猴群无标记三维动作捕捉研究用它生成单视角轨迹片段，再做多视角融合；另一篇 2026 年外场三维轨迹测量论文用它关联多目标跟踪流程中的跨帧检测结果。
+
+- [2025 primate motion capture (Methods, ref. 59)](https://doi.org/10.1126/sciadv.adn1355) · Verified 2026-12-20
+- [2026 outdoor trajectory measurement (Methods, ref. 43)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13488927/#R43) · Verified 2026-12-20

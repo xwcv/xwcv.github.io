@@ -93,10 +93,10 @@
 <h1>产业应用与转化</h1>
 <p>精选本人及合作者的研究成果在产业产品、开源工程生态与临床研究中的实际应用，并记录公开可核实的联合研发和专利技术参考。每条案例附原始出处。</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>41</strong><span>公开证据案例</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>43</strong><span>公开证据案例</span></div>
 <div class="impact-stats" aria-label="按证据分类">
 <a href="#impact-0"><strong>14</strong><span>产品与模型集成</span></a>
-<a href="#impact-1"><strong>15</strong><span>工程工具链与参考实现</span></a>
+<a href="#impact-1"><strong>17</strong><span>工程工具链与参考实现</span></a>
 <a href="#impact-2"><strong>1</strong><span>临床转化</span></a>
 <a href="#impact-3"><strong>4</strong><span>产业联合研发</span></a>
 <a href="#impact-4"><strong>7</strong><span>专利技术参考</span></a>
@@ -250,7 +250,7 @@
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">魔搭模型卡 <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope 国际版模型卡 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">原研究项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程工具链与参考实现</h2><span>15</span></div><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程工具链与参考实现</h2><span>17</span></div><p>覆盖开发者工具、模型库、云端参考方案和工程流程。</p><div class="impact-grid">
 <article class="impact-card">
 <div class="impact-card-heading" id="case-26bf2e265cfd">
 <div class="impact-card-title"><h3>Huawei Ascend · Driving SDK</h3>
@@ -400,6 +400,26 @@
 </div>
 <p>Hugging Face Transformers 在正式版本中内置 ViTMatte 模型及图像处理器。官方示例直接加载 HUSTVL 的 ViTMatte-S 权重，输入图像与三分图（trimap）并输出 Alpha 蒙版。</p>
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://huggingface.co/docs/transformers/v5.22.1/en/model_doc/vitmatte">Transformers v5.22.1 官方文档 <span aria-hidden="true">↗</span></a><a href="https://github.com/huggingface/transformers/blob/v5.22.1/src/transformers/models/vitmatte/modeling_vitmatte.py">v5.22.1 版本源码 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-a8e2c398b2ea">
+<div class="impact-card-title"><h3>Ma et al. · Cell</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>Cell</strong><span>2026 · Single-particle imaging</span></div>
+</div>
+<p>Ma 等在 Cell 正刊的 ErbB 受体动力学研究中，用 Piscis 检测和定位荧光颗粒，再用 ByteTrack 跨帧关联检测结果，生成单粒子轨迹（STAR Methods，参考文献 126）。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://doi.org/10.1016/j.cell.2026.04.010">Cell 正刊论文 <span aria-hidden="true">↗</span></a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13195542/#S30">STAR Methods：单粒子追踪 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-f293eb577dd5">
+<div class="impact-card-title"><h3>Science Advances · Research studies</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>Science Advances</strong><span>2025–2026 · Multi-camera tracking</span></div>
+</div>
+<p>两篇 Science Advances 论文在多相机研究中采用 ByteTrack。2025 年猴群无标记三维动作捕捉研究用它生成单视角轨迹片段，再做多视角融合；另一篇 2026 年外场三维轨迹测量论文用它关联多目标跟踪流程中的跨帧检测结果。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://doi.org/10.1126/sciadv.adn1355">2025 猴群动作捕捉（Methods，参考文献 59） <span aria-hidden="true">↗</span></a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13488927/#R43">2026 外场轨迹测量（Methods，参考文献 43） <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
 <section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><div class="impact-section-head"><h2 id="impact-heading-2">临床转化</h2><span>1</span></div><p>临床研究及医疗平台集成案例。</p><div class="impact-grid">

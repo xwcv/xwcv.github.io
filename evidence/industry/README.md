@@ -548,3 +548,23 @@ Salesforce 的美国授权专利 US12462592B2 将 EVA-CLIP ViT-G/14 列为视觉
 
 - [US patent grant (image encoder 119)](https://patents.google.com/patent/US12462592B2/en#:~:text=from%20EVA-CLIP) · Verified 2026-12-19
 - [EVA paper cited by the patent](https://arxiv.org/abs/2211.07636) · Verified 2026-12-19
+
+### 40. YOLOP — BYD
+
+BYD’s Chinese patent CN117392635B describes using YOLOP on surround-view bird’s-eye images to detect parking-space entrances and segment parking lines. A separate grant, CN117893978B, gives a rain-specific YOLOP training example for detecting pedestrians and vehicles, segmenting drivable areas, and identifying lane lines.
+
+比亚迪的中国授权专利 CN117392635B 在车位检测实施例中，以环视俯视图为输入，用 YOLOP 检测车位入口并分割车位线。另一件授权专利 CN117893978B 以雨天为例，说明如何用雨天图像训练 YOLOP，识别行人、车辆、可行驶区域和车道线。
+
+- [Parking-space detection grant (p. 7, [0077])](https://patentimages.storage.googleapis.com/c4/e5/aa/58ad2148a34528/CN117392635B.pdf#page=7) · Verified 2026-12-20
+- [Rainy-scene perception grant (Fig. 4, step 203)](https://patents.google.com/patent/CN117893978B/zh) · Verified 2026-12-20
+- [YOLOP original paper](https://doi.org/10.1007/s11633-022-1339-y) · Verified 2026-12-20
+
+### 41. OICR — NAVER LABS · Seoul National University
+
+Figure 6 and step 320 of Korean granted patent KR102160224B1 describe using OICR (module 611) to score object proposals, then using those scores to generate supervision masks for training a weakly supervised object segmentation network.
+
+NAVER LABS 与首尔大学的韩国授权专利 KR102160224B1 在图 6 与步骤 320 中，以 OICR（模块 611）为例，为候选区域打分，再根据得分生成监督掩码，用于训练弱监督目标分割网络。
+
+- [Korean patent grant (Fig. 6, step 320)](https://patents.google.com/patent/KR102160224B1/en) · Verified 2026-12-20
+- [Original Korean grant (PDF, p. 10, [0041])](https://patentimages.storage.googleapis.com/1d/63/10/0241dcc98feadb/KR102160224B1.pdf#page=10) · Verified 2026-12-20
+- [OICR original paper](https://openaccess.thecvf.com/content_cvpr_2017/papers/Tang_Multiple_Instance_Detection_CVPR_2017_paper.pdf) · Verified 2026-12-20

@@ -1014,5 +1014,63 @@
       "headline": "US12462592B2",
       "sub": "Salesforce · 2025-11-04"
     }
+  },
+  {
+    "group": 4,
+    "project": "YOLOP",
+    "venue": "Machine Intelligence Research 2022",
+    "org": "BYD",
+    "en": "BYD’s Chinese patent CN117392635B describes using YOLOP on surround-view bird’s-eye images to detect parking-space entrances and segment parking lines. A separate grant, CN117893978B, gives a rain-specific YOLOP training example for detecting pedestrians and vehicles, segmenting drivable areas, and identifying lane lines.",
+    "zh": "比亚迪的中国授权专利 CN117392635B 在车位检测实施例中，以环视俯视图为输入，用 YOLOP 检测车位入口并分割车位线。另一件授权专利 CN117893978B 以雨天为例，说明如何用雨天图像训练 YOLOP，识别行人、车辆、可行驶区域和车道线。",
+    "sources": [
+      [
+        "Parking-space detection grant (p. 7, [0077])",
+        "车位检测授权专利（第 7 页，第 [0077] 段）",
+        "https://patentimages.storage.googleapis.com/c4/e5/aa/58ad2148a34528/CN117392635B.pdf#page=7"
+      ],
+      [
+        "Rainy-scene perception grant (Fig. 4, step 203)",
+        "雨天感知授权专利（图 4，步骤 203）",
+        "https://patents.google.com/patent/CN117893978B/zh"
+      ],
+      [
+        "YOLOP original paper",
+        "YOLOP 原论文",
+        "https://doi.org/10.1007/s11633-022-1339-y"
+      ]
+    ],
+    "media": {
+      "headline": "CN117392635B",
+      "sub": "BYD · CN117893978B"
+    }
+  },
+  {
+    "group": 4,
+    "project": "OICR",
+    "venue": "CVPR 2017",
+    "org": "NAVER LABS · Seoul National University",
+    "en": "Figure 6 and step 320 of Korean granted patent KR102160224B1 describe using OICR (module 611) to score object proposals, then using those scores to generate supervision masks for training a weakly supervised object segmentation network.",
+    "zh": "NAVER LABS 与首尔大学的韩国授权专利 KR102160224B1 在图 6 与步骤 320 中，以 OICR（模块 611）为例，为候选区域打分，再根据得分生成监督掩码，用于训练弱监督目标分割网络。",
+    "sources": [
+      [
+        "Korean patent grant (Fig. 6, step 320)",
+        "韩国授权专利（图 6，步骤 320）",
+        "https://patents.google.com/patent/KR102160224B1/en"
+      ],
+      [
+        "Original Korean grant (PDF, p. 10, [0041])",
+        "韩国授权专利原文（PDF 第 10 页，第 [0041] 段）",
+        "https://patentimages.storage.googleapis.com/1d/63/10/0241dcc98feadb/KR102160224B1.pdf#page=10"
+      ],
+      [
+        "OICR original paper",
+        "OICR 原论文",
+        "https://openaccess.thecvf.com/content_cvpr_2017/papers/Tang_Multiple_Instance_Detection_CVPR_2017_paper.pdf"
+      ]
+    ],
+    "media": {
+      "headline": "KR102160224B1",
+      "sub": "NAVER LABS · SNU"
+    }
   }
 ]

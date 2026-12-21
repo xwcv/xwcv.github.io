@@ -29,6 +29,74 @@
     ]
   },
   {
+    "id": "moetok-sparse-expert-routing-for-1d-visual-tokenizers",
+    "section": "major",
+    "year_group": "2027",
+    "li_html": "<li><p>\n    Jiahao Guo#, Bao Tang#, Haoxiang Cao, Jingfeng Yao, Bo Li, Wenyu Liu, Kun Gai, Changqian Yu, Xinggang Wang*. <strong>MoETok: Sparse Expert Routing for 1D Visual Tokenizers</strong>. International Conference on Learning Representations (<strong>ICLR</strong>) 2027. <a href=\"https://arxiv.org/abs/2610.41992\">arxiv</a>, <a href=\"https://gjhhust.github.io/moetok-project\">project page</a>.\n  </p></li>",
+    "topics": [
+      "generative-model"
+    ]
+  },
+  {
+    "id": "can-discrete-tokens-serve-as-semantically-lossless-represen",
+    "section": "major",
+    "year_group": "2027",
+    "li_html": "<li><p>\n    Jialv Zou#, Xiaotong Li#, Zhengrong Yue, Xu Huang, Yaxin Luo, Wenhao Yan, Haodong Li, Wenyu Liu, Xinggang Wang*. <strong>Can Discrete Tokens Serve as Semantically Lossless Representations of Visual Signals?</strong> International Conference on Learning Representations (<strong>ICLR</strong>) 2027. <a href=\"https://arxiv.org/abs/2610.37662\">arxiv</a>, <a href=\"https://github.com/hustvl/FVQ\">code</a>, <a href=\"https://doctor-james.github.io/FVQ-Page/\">project page</a>.\n  </p></li>",
+    "topics": [
+      "generative-model",
+      "visual-representation"
+    ]
+  },
+  {
+    "id": "condensedrive-knowledge-dense-token-sparse-visual-encoder-f",
+    "section": "major",
+    "year_group": "2027",
+    "li_html": "<li><p>\n    Shengzhen Li, Yongkang Li, Hao Gao, Chenxi Wu, Yajing Sun, Lu Hou, Wenyu Liu, Xinggang Wang. <strong>ConDenseDrive: Knowledge-Dense, Token-Sparse Visual Encoder for End-to-End Autonomous Driving</strong>. International Conference on Learning Representations (<strong>ICLR</strong>) 2027. <a href=\"https://arxiv.org/abs/2610.16908\">arxiv</a>.\n  </p></li>",
+    "topics": [
+      "autonomous-driving"
+    ]
+  },
+  {
+    "id": "multimodal-flow-unified-flow-modeling-of-language-and-vision-in",
+    "section": "major",
+    "year_group": "2027",
+    "li_html": "<li><p>\n    Hongyuan Tao, Xinggang Wang*, Lianghui Zhu, Yongkang Li, Yunchao Wei, Bin Feng, Shaoyu Chen, Qian Zhang, Chang Huang, Kai Yu. <strong>Multimodal Flow: Unified Flow Modeling of Language and Vision in Embedding Spaces</strong>. International Conference on Learning Representations (<strong>ICLR</strong>) 2027. <a href=\"https://arxiv.org/abs/2609.40362\">arxiv</a>, <a href=\"https://github.com/hustvl/Multimodal-Flow\">code</a>, <a href=\"https://hustvl.github.io/Multimodal-Flow/\">project page</a>, <a href=\"bib/tao2026multimodal.txt\">bib</a>.\n  </p></li>",
+    "topics": [
+      "multimodal-llm",
+      "generative-model"
+    ]
+  },
+  {
+    "id": "tosa-trainable-online-sparse-attention",
+    "section": "major",
+    "year_group": "2027",
+    "li_html": "<li><p>\n    Ruting Jia, Lianghui Zhu, Bin Ouyang, Haocheng Shen, Longjin Ran, Wenyu Liu, Xinggang Wang. <strong>ToSA: Trainable Online Sparse Attention</strong>. International Conference on Learning Representations (<strong>ICLR</strong>) 2027. <a href=\"https://openreview.net/pdf?id=RNK7zYtkhd\">pdf</a>.\n  </p></li>",
+    "topics": [
+      "efficient-llm",
+      "visual-representation"
+    ]
+  },
+  {
+    "id": "reworldmodel-rethinking-visual-representation-learning-in-l",
+    "section": "major",
+    "year_group": "2027",
+    "li_html": "<li><p>\n    Yijing Wang, Lianghui Zhu, Hui Sun, Qian Zhang, Wenyu Liu, Xinggang Wang. <strong>ReWorldModel: Rethinking Visual Representation Learning in Latent World Models</strong>. International Conference on Learning Representations (<strong>ICLR</strong>) 2027. <a href=\"https://openreview.net/pdf?id=F0J9eQ9C87\">pdf</a>.\n  </p></li>",
+    "topics": [
+      "world-model",
+      "visual-representation"
+    ]
+  },
+  {
+    "id": "localmem-learning-to-archive-and-retrieve-long-term-memory",
+    "section": "major",
+    "year_group": "2027",
+    "li_html": "<li><p>\n    Bin Ouyang, Lianghui Zhu, Ruting Jia, Shikang Wang, Haocheng Shen, Longjin Ran, Wenyu Liu, Xinggang Wang. <strong>LocalMem: Learning to Archive and Retrieve Long-Term Memory for LLM Agents</strong>. International Conference on Learning Representations (<strong>ICLR</strong>) 2027. <a href=\"https://openreview.net/pdf?id=H8VNDfcFds\">pdf</a>.\n  </p></li>",
+    "topics": [
+      "multimodal-llm",
+      "efficient-llm"
+    ]
+  },
+  {
     "id": "infinitevl-synergizing-linear-and-sparse-attention-for-highly-ef",
     "section": "major",
     "year_group": "2026",
@@ -2045,25 +2113,6 @@
     ]
   },
   {
-    "id": "moetok-sparse-expert-routing-for-1d-visual-tokenizers",
-    "section": "tech",
-    "year_group": "",
-    "li_html": "<li><p>\n  Jiahao Guo#, Bao Tang#, Haoxiang Cao, Jingfeng Yao, Bo Li, Wenyu Liu, Kun Gai, Changqian Yu, Xinggang Wang*. <strong>MoETok: Sparse Expert Routing for 1D Visual Tokenizers</strong>. arXiv preprint <a href=\"https://arxiv.org/abs/2610.41992\">arXiv:2610.41992</a> (2026). <a href=\"https://gjhhust.github.io/moetok-project\">project page</a>\n  </p></li>",
-    "topics": [
-      "generative-model"
-    ]
-  },
-  {
-    "id": "can-discrete-tokens-serve-as-semantically-lossless-represen",
-    "section": "tech",
-    "year_group": "",
-    "li_html": "<li><p>\n  Jialv Zou#, Xiaotong Li#, Zhengrong Yue, Xu Huang, Yaxin Luo, Wenhao Yan, Haodong Li, Wenyu Liu, Xinggang Wang*. <strong>Can Discrete Tokens Serve as Semantically Lossless Representations of Visual Signals?</strong> arXiv preprint <a href=\"https://arxiv.org/abs/2610.37662\">arXiv:2610.37662</a> (2026). <a href=\"https://github.com/hustvl/FVQ\">code</a>, <a href=\"https://doctor-james.github.io/FVQ-Page/\">project page</a>\n  </p></li>",
-    "topics": [
-      "generative-model",
-      "visual-representation"
-    ]
-  },
-  {
     "id": "drivewla-unifying-future-dynamics-and-scene-semantics-throug",
     "section": "tech",
     "year_group": "",
@@ -2071,25 +2120,6 @@
     "topics": [
       "autonomous-driving",
       "world-model"
-    ]
-  },
-  {
-    "id": "condensedrive-knowledge-dense-token-sparse-visual-encoder-f",
-    "section": "tech",
-    "year_group": "",
-    "li_html": "<li><p>\n  Shengzhen Li, Yongkang Li, Hao Gao, Chenxi Wu, Yajing Sun, Lu Hou, Wenyu Liu, Xinggang Wang. <strong>ConDenseDrive: Knowledge-Dense, Token-Sparse Visual Encoder for End-to-End Autonomous Driving</strong>. arXiv preprint <a href=\"https://arxiv.org/abs/2610.16908\">arXiv:2610.16908</a> (2026).\n  </p></li>",
-    "topics": [
-      "autonomous-driving"
-    ]
-  },
-  {
-    "id": "multimodal-flow-unified-flow-modeling-of-language-and-vision-in",
-    "section": "tech",
-    "year_group": "",
-    "li_html": "<li><p>\n  Hongyuan Tao, Xinggang Wang*, Lianghui Zhu, Yongkang Li, Yunchao Wei, Bin Feng, Shaoyu Chen, Qian Zhang, Chang Huang, Kai Yu. <strong>Multimodal Flow: Unified Flow Modeling of Language and Vision in Embedding Spaces</strong>. arXiv preprint <a href=\"https://arxiv.org/abs/2609.40362\">arXiv:2609.40362</a> (2026). <a href=\"https://github.com/hustvl/Multimodal-Flow\">code</a>, <a href=\"https://hustvl.github.io/Multimodal-Flow/\">project page</a>, <a href=\"bib/tao2026multimodal.txt\">bib</a></p></li>",
-    "topics": [
-      "multimodal-llm",
-      "generative-model"
     ]
   },
   {

@@ -1,6 +1,6 @@
-# Industry Impact Evidence Archive
+# Research Impact Evidence Archive
 
-This is the source register for [Industry Impact](https://xwcv.github.io/industry.html). It is versioned in Git, rather than using a separate database. It records the provenance of evidence, not an assertion of commercial deployment. Full third-party HTML and source files are retained in the private offline bundle; this public directory contains only the register, brief evidence excerpts and the citation digest.
+This is the source register for [Research Impact](https://xwcv.github.io/impact.html). It is versioned in Git, rather than using a separate database. It records the provenance of evidence, not an assertion of commercial deployment. Full third-party HTML and source files are retained in the private offline bundle; this public directory contains only the register, brief evidence excerpts and the citation digest.
 
 ## 2026-12-07 snapshot
 

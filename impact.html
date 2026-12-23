@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<script>
+      (function () {
+        var t = null;
+        try { t = localStorage.getItem('theme'); } catch (e) {}
+        if (t !== 'light' && t !== 'dark') {
+          t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', t);
+      })();
+    </script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Impact - Xinggang Wang</title>
+<meta name="description" content="Selected examples of how research by my collaborators and me is used in industry, open-source engineering, scientific and clinical research, alongside publicly documented joint research and patent references. Each entry links to its original sources.">
+<meta name="author" content="Xinggang Wang">
+<meta property="og:title" content="Research Impact - Xinggang Wang">
+<meta property="og:description" content="Selected examples of how research by my collaborators and me is used in industry, open-source engineering, scientific and clinical research, alongside publicly documented joint research and patent references. Each entry links to its original sources.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:url" content="https://xwcv.github.io/impact.html">
+<meta property="og:url" content="https://xwcv.github.io/impact.html">
+<meta property="og:image" content="https://xwcv.github.io/res/og-card.png">
+<link rel="canonical" href="https://xwcv.github.io/impact.html">
+<link rel="alternate" hreflang="en" href="https://xwcv.github.io/impact.html">
+<link rel="alternate" hreflang="zh-CN" href="https://xwcv.github.io/impact_cn.html">
+<link rel="alternate" hreflang="x-default" href="https://xwcv.github.io/impact.html">
+<link rel="icon" type="image/png" href="res/logo.png">
+<link rel="stylesheet" type="text/css" href="res/xwcv.css?v=20261222-3">
+<script src="res/site.js?v=20261201-1" defer></script>
+<link rel="stylesheet" href="res/impact.css?v=20261223-1">
+<script src="res/impact.js?v=20261223-1" defer></script>
+</head>
+<body>
+<nav class="topnav" aria-label="Main navigation"><div class="container"><a href="index.html">HOME</a><a href="pubs.html">PUBLICATIONS</a><a href="projs.html">PROJECTS</a><a href="group.html">GROUP</a><a class="lang" data-lang-switch href="impact_cn.html" lang="zh">中文</a><button class="theme-toggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode"><svg class="icon-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg><svg class="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></button></div></nav>
+<main class="container">
+<header class="impact-intro">
+<p class="impact-kicker">HUST Vision Lab · Xinggang Wang</p>
+<h1>Research Impact</h1>
+<p>Selected examples of how research by my collaborators and me is used in industry, open-source engineering, scientific and clinical research, alongside publicly documented joint research and patent references. Each entry links to its original sources.</p>
+<!-- IMPACT:START -->
+<div class="impact-overview"><div class="impact-total"><strong>47</strong><span>Documented cases</span></div>
+<div class="impact-stats" aria-label="Browse by evidence type">
+<a href="#impact-0"><strong>14</strong><span>Product &amp; model integrations</span></a>
+<a href="#impact-1"><strong>20</strong><span>Engineering &amp; research applications</span></a>
+<a href="#impact-2"><strong>1</strong><span>Clinical translation</span></a>
+<a href="#impact-3"><strong>4</strong><span>Industry research collaborations</span></a>
+<a href="#impact-4"><strong>8</strong><span>Patent references</span></a>
+</div></div>
+</header>
+<aside class="impact-featured" aria-label="Selected highlights"><div class="impact-featured-label">SELECTED HIGHLIGHTS</div><div class="impact-featured-grid">
+<a class="impact-feature" href="#case-65ef95024a5c"><span>AlphaFold 2</span><strong>Nature 2021 · CCNet</strong><small>Cross-disciplinary adoption <span aria-hidden="true">↘</span></small></a>
+<a class="impact-feature" href="#case-0298d81093db"><span>Google Cloud</span><strong>Vertex AI · ByteTrack</strong><small>Official cloud model catalogue <span aria-hidden="true">↘</span></small></a>
+<a class="impact-feature" href="#case-26bf2e265cfd"><span>Huawei Ascend</span><strong>Ascend 950 · MapTRv2</strong><small>Five adapted driving models <span aria-hidden="true">↘</span></small></a>
+<a class="impact-feature" href="#case-84009ea219e9"><span>Microsoft Research</span><strong>LLM2CLIP · EVA-02</strong><small>AAAI 2026 Outstanding Paper <span aria-hidden="true">↘</span></small></a>
+</div></aside>
+<section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><div class="impact-section-head"><h2 id="impact-heading-0">Product &amp; model integrations</h2><span>14</span></div><p>Publicly documented use in a released product or model.</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-65ef95024a5c">
+<div class="impact-card-title"><h3>Google DeepMind · AlphaFold 2</h3>
+<div class="impact-project">CCNet</div>
+<span class="impact-venue">ICCV 2019</span></div>
+<figure class="impact-media"><a href="res/proj/ccnet.png" target="_blank" rel="noopener" aria-label="View research figure: CCNet research illustration"><img src="res/proj/ccnet.png" alt="CCNet research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>AlphaFold 2 adopts axial attention and explicitly credits CCNet (ref. 31) for this attention mechanism in its 2021 Nature paper, demonstrating the cross-disciplinary impact of criss-cross attention.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://doi.org/10.1038/s41586-021-03819-2">AlphaFold original Nature paper (ref. 31) <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/1811.11721">CCNet original paper <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-0298d81093db">
+<div class="impact-card-title"><h3>Google Cloud · Vertex AI</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>Vertex AI</strong><span>ByteTrack · Model Garden</span></div>
+</div>
+<p>Google Cloud officially lists ByteTrack Video Object Tracking in Vertex AI Model Garden, with a model card and a Colab entry for batch video predictions.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/model-garden/available-models?hl=zh-cn">Google Cloud official model catalog <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-84009ea219e9">
+<div class="impact-card-title"><h3>Microsoft Research · Tongji University</h3>
+<div class="impact-project">EVA-02</div>
+<span class="impact-venue">Image and Vision Computing 2024</span></div>
+<div class="impact-evidence-visual"><strong>LLM2CLIP</strong><span>AAAI 2026 Outstanding Paper</span></div>
+</div>
+<p>Microsoft Research and Tongji University build LLM2CLIP on EVA-02 visual encoders and release EVA02 model weights. LLM2CLIP received an Outstanding Paper Award at AAAI 2026.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://huggingface.co/microsoft/LLM2CLIP-EVA02-L-14-336">Microsoft model card <span aria-hidden="true">↗</span></a><a href="https://www.microsoft.com/en-us/research/project/llm2clip/">Microsoft Research project <span aria-hidden="true">↗</span></a><a href="https://aaai.org/about-aaai/aaai-awards/aaai-conference-paper-awards-and-recognition/">AAAI 2026 award list <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-6b74cc426ad9">
+<div class="impact-card-title"><h3>Samsung Advanced Institute of Technology</h3>
+<div class="impact-project">MapTRv2</div>
+<span class="impact-venue">IJCV 2025</span></div>
+<div class="impact-evidence-visual"><strong>MapUnveiler</strong><span>NeurIPS 2024 · MapTRv2 base</span></div>
+</div>
+<p>Samsung SAIT’s NeurIPS 2024 MapUnveiler adopts MapTRv2’s visual backbone, perspective-to-BEV module and map decoder as its frame-level mapping model. A Samsung European patent application by the same team also cites the architecture and training losses.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://papers.nips.cc/paper_files/paper/2024/file/c9850f81fb8b3a198ffb13b80da64e3f-Paper-Conference.pdf#page=3">MapUnveiler paper (Fig. 2, p. 3) <span aria-hidden="true">↗</span></a><a href="https://data.epo.org/publication-server/rest/v1.2/publication-dates/2025-11-19/patents/EP4651095NWA1/document.pdf#page=8">European patent application EP4651095A1 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-2a607650e092">
+<div class="impact-card-title"><h3>Black Sesame Technologies · NTU</h3>
+<div class="impact-project">MapTR</div>
+<span class="impact-venue">ICLR 2023</span></div>
+<div class="impact-evidence-visual"><strong>MapVR</strong><span>NeurIPS 2023 · MapTR base</span></div>
+</div>
+<p>The NeurIPS 2023 MapVR paper from Black Sesame Technologies and Nanyang Technological University uses MapTR as its base model and compares MapTR with and without MapVR. Black Sesame’s US grant US12725273B2 also names MapTR as an example base map-vectorization model.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://papers.nips.cc/paper_files/paper/2023/file/654f61ecd998c9095d30d42c03b832aa-Paper-Conference.pdf#page=7">MapVR paper (Table 1 and implementation details) <span aria-hidden="true">↗</span></a><a href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/12725273#page=10">US patent grant (p. 10, operation 302) <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-6d0435c03e64">
+<div class="impact-card-title"><h3>Foundry · Nuke</h3>
+<div class="impact-project">ViTMatte</div>
+<span class="impact-venue">Information Fusion 2024</span></div>
+<figure class="impact-media"><a href="res/proj/vitmatte.png" target="_blank" rel="noopener" aria-label="View research figure: ViTMatte research illustration"><img src="res/proj/vitmatte.png" alt="ViTMatte research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>Foundry has integrated ViTMatte into its official Cattery model library for Nuke 16, releasing ViTMatte-B and ViTMatte-S in Nuke’s native .cat format. The models support high-quality alpha matting for professional visual-effects workflows, including hair, fur and motion blur.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://community.foundry.com/cattery/38821/vitmatte">Foundry Cattery model page <span aria-hidden="true">↗</span></a><a href="https://colorway.foundry.com/ai-solutions">Foundry AI solutions <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/ViTMatte">Original project <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-a5914e12dca2">
+<div class="impact-card-title"><h3>CNAPS Studio</h3>
+<div class="impact-project">Moebius</div>
+<span class="impact-venue">ECCV 2026</span></div>
+<figure class="impact-media"><a href="res/proj/moebius.jpg" target="_blank" rel="noopener" aria-label="View research figure: Moebius research illustration"><img src="res/proj/moebius.jpg" alt="Moebius research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>CNAPS Studio offers Moebius as a dedicated image-editing model for mask-based object removal in its creative workflow platform.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://docs.cnaps.ai/moebius">Product documentation <span aria-hidden="true">↗</span></a><a href="https://docs.cnaps.ai/release-note/v1-2-0">Release notes <span aria-hidden="true">↗</span></a><a href="https://hustvl.github.io/Moebius/">Original project <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-c1a7af43c211">
+<div class="impact-card-title"><h3>Jina AI</h3>
+<div class="impact-project">EVA-02</div>
+<span class="impact-venue">Image and Vision Computing 2024</span></div>
+<figure class="impact-media"><a href="res/proj/eva.png" target="_blank" rel="noopener" aria-label="View research figure: EVA-02 research illustration"><img src="res/proj/eva.png" alt="EVA-02 research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>The released jina-clip-v2 multimodal embedding model uses EVA02-L14 as its visual encoder and is available through Jina AI’s embedding API.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://huggingface.co/jinaai/jina-clip-v2">Model card &amp; API <span aria-hidden="true">↗</span></a><a href="https://github.com/baaivision/EVA">Original project <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-83f20b5ec003">
+<div class="impact-card-title"><h3>Salesforce Research</h3>
+<div class="impact-project">EVA</div>
+<span class="impact-venue">CVPR 2023</span></div>
+<div class="impact-evidence-visual"><strong>BLIP-2</strong><span>EVA vision encoder</span></div>
+</div>
+<p>Salesforce’s released BLIP-2 implementation in LAVIS employs an EVA vision encoder, providing visual representations for its vision–language models.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/blip2_models/blip2.py">LAVIS BLIP-2 implementation <span aria-hidden="true">↗</span></a><a href="https://github.com/salesforce/LAVIS/blob/main/lavis/models/eva_vit.py">EVA encoder implementation <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-93c0a49687e7">
+<div class="impact-card-title"><h3>Ultralytics · Replicate</h3>
+<div class="impact-project">YOLO-World</div>
+<span class="impact-venue">CVPR 2024</span></div>
+<figure class="impact-media"><a href="res/proj/yoloworld.png" target="_blank" rel="noopener" aria-label="View research figure: YOLO-World research illustration"><img src="res/proj/yoloworld.png" alt="YOLO-World research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>YOLO-World is officially integrated into Ultralytics YOLO, with pretrained weights migrated directly from the original project and full software support for open-vocabulary object detection. Community-hosted YOLO-World models are also available through Replicate’s inference API.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://docs.ultralytics.com/models/yolo-world">Ultralytics YOLO-World <span aria-hidden="true">↗</span></a><a href="https://replicate.com/zsxkib/yolo-world">Community API model <span aria-hidden="true">↗</span></a><a href="https://github.com/AILab-CVC/YOLO-World">Original project <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-5c339ccc8c43">
+<div class="impact-card-title"><h3>SAS</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>SAS ESP</strong><span>2025 LTS</span></div>
+</div>
+<p>SAS Event Stream Processing added ByteTrack as an Object Tracker method in its May 2025 LTS release. Its product manual documents the implementation and recommends it over the IoU method in most cases.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://documentation.sas.com/api/collections/espcdc/v_077/docsets/espcreatewindows/content/espcreatewindows.pdf?locale=ol#page=128">Official product manual (pp. 122–125) <span aria-hidden="true">↗</span></a><a href="https://documentation.sas.com/api/collections/espcdc/v_055/docsets/espwn/content/espwn.pdf?locale=da#page=19">LTS release notes (May 2025) <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-c57cb0c4bae4">
+<div class="impact-card-title"><h3>Zhipu AI · Tsinghua University</h3>
+<div class="impact-project">EVA-02</div>
+<span class="impact-venue">Image and Vision Computing 2024</span></div>
+<div class="impact-evidence-visual"><strong>CogVLM-17B</strong><span>EVA2-CLIP-E</span></div>
+</div>
+<p>The publicly released CogVLM-17B uses a pretrained EVA2-CLIP-E visual encoder, as documented in the original paper.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://keg.cs.tsinghua.edu.cn/persons/jietang/publications/NeurIPS24-Wang-et-al-CogVLM.pdf#page=4">CogVLM paper (Sec. 2.1) <span aria-hidden="true">↗</span></a><a href="https://github.com/zai-org/CogVLM/blob/main/README.md">Official model repository <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-8796ab6502f3">
+<div class="impact-card-title"><h3>NVIDIA Research</h3>
+<div class="impact-project">EVA-02</div>
+<span class="impact-venue">Image and Vision Computing 2024</span></div>
+<div class="impact-evidence-visual"><strong>Eagle</strong><span>EVA-02 vision tower</span></div>
+</div>
+<p>NVIDIA Research’s Eagle multimodal model includes an EVA-02 detection-pretrained vision tower. The official implementation provides instructions for obtaining its checkpoint; this is evidence of integration in the released Eagle research model.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/NVlabs/EAGLE/blob/main/Eagle/README.md">Eagle official implementation <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-95d9647d6287">
+<div class="impact-card-title"><h3>Alibaba DAMO Academy · ModelScope</h3>
+<div class="impact-project">4D Gaussian Splatting</div>
+<span class="impact-venue">CVPR 2024</span></div>
+<figure class="impact-media"><a href="res/proj/4dgs.jpg" target="_blank" rel="noopener" aria-label="View research figure: 4D Gaussian Splatting research illustration"><img src="res/proj/4dgs.jpg" alt="4D Gaussian Splatting research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>The DAMO Academy XR Lab publishes the original HUSTVL 4D Gaussian Splatting model on ModelScope, with training, rendering and evaluation documentation and an integrated GPU inference pipeline for the pretrained model.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope model card <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope international model card <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">Original research project <span aria-hidden="true">↗</span></a></div>
+</article>
+</div></section>
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">Engineering &amp; research applications</h2><span>20</span></div><p>Documented integrations in developer tools, model libraries, reference pipelines and independent scientific studies.</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-26bf2e265cfd">
+<div class="impact-card-title"><h3>Huawei Ascend · Driving SDK</h3>
+<div class="impact-project">MapTR · MapTRv2 · DiffusionDrive · VAD · Senna</div>
+<span class="impact-venue">ICLR 2023 · IJCV 2025 · CVPR 2025 · ICCV 2023 · IJCV 2026</span></div>
+<figure class="impact-media"><a href="res/proj/maptr.jpg" target="_blank" rel="noopener" aria-label="View research figure: MapTR research illustration"><img src="res/proj/maptr.jpg" alt="MapTR research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>Huawei Ascend’s official Driving SDK supports five of our driving models. MapTR, MapTRv2 and DiffusionDrive are release-tested and actively maintained; VAD and Senna remain available as development-validated reference models. Huawei’s official model documentation records Ascend 950 support for MapTRv2 and DiffusionDrive, including an eight-card MapTRv2 training benchmark on Atlas 950 SuperPoD.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/Ascend/DrivingSDK/blob/master/docs/zh/models/support_list.md">Official supported models <span aria-hidden="true">↗</span></a><a href="https://github.com/Ascend/DrivingSDK/tree/master/model_examples">SDK model examples <span aria-hidden="true">↗</span></a><a href="https://github.com/Ascend/DrivingSDK/blob/master/model_examples/MapTRv2/README.md">MapTRv2 official example <span aria-hidden="true">↗</span></a><a href="https://gitcode.com/Ascend/DrivingSDK/blob/master/model_examples/MapTRv2/README.md">MapTRv2 — Ascend 950 support <span aria-hidden="true">↗</span></a><a href="https://gitcode.com/Ascend/DrivingSDK/blob/branch_v26.1.0/model_examples/DiffusionDrive/README.md">DiffusionDrive — Ascend 950 support <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-5988ec381eda">
+<div class="impact-card-title"><h3>Autoware Foundation</h3>
+<div class="impact-project">VAD</div>
+<span class="impact-venue">ICCV 2023</span></div>
+<div class="impact-evidence-visual"><strong>Autoware Universe</strong><span>VAD · Released integration</span></div>
+</div>
+<p>Autoware Universe includes a released VAD package as a trajectory generator in its end-to-end planning architecture. Its official documentation lists the VAD integration in version 0.53.1, with a CARLA-trained model; it is not enabled by default.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/detailed-architectural-interface.md">Autoware architecture <span aria-hidden="true">↗</span></a><a href="https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/home/roadmap/timelines/carla-simulator-support.md">Official simulator support <span aria-hidden="true">↗</span></a><a href="https://github.com/autowarefoundation/autoware-documentation/blob/main/docs/design/autoware-architecture-v2/roadmap/development-roadmap.md">Development roadmap <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-1dfb20f40b78">
+<div class="impact-card-title"><h3>Ultralytics · Roboflow</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<figure class="impact-media"><a href="res/proj/bytetrack.jpg" target="_blank" rel="noopener" aria-label="View research figure: ByteTrack research illustration"><img src="res/proj/bytetrack.jpg" alt="ByteTrack research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>ByteTrack is supported as a tracking option in Ultralytics YOLO. Roboflow’s Supervision documentation also provides a workflow using ByteTrackTracker from the trackers package.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://docs.ultralytics.com/modes/track">Ultralytics tracking docs <span aria-hidden="true">↗</span></a><a href="https://supervision.roboflow.com/latest/how_to/track_objects/">Roboflow Supervision <span aria-hidden="true">↗</span></a><a href="https://github.com/FoundationVision/ByteTrack">Original project <span aria-hidden="true">↗</span></a><a href="https://github.com/ultralytics/ultralytics/blob/main/ultralytics/cfg/trackers/bytetrack.yaml">Official ByteTrack configuration <span aria-hidden="true">↗</span></a><a href="https://github.com/ultralytics/ultralytics/blob/main/docs/en/modes/track.md">Official tracking documentation source <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-574ed4f355a0">
+<div class="impact-card-title"><h3>Amazon Web Services</h3>
+<div class="impact-project">ByteTrack · FairMOT</div>
+<span class="impact-venue">ECCV 2022 · IJCV 2021</span></div>
+<figure class="impact-media"><a href="res/proj/fairmot.jpg" target="_blank" rel="noopener" aria-label="View research figure: ByteTrack research illustration"><img src="res/proj/fairmot.jpg" alt="ByteTrack research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>AWS published a SageMaker reference workflow for training and deploying ByteTrack on custom data, building on its earlier FairMOT example.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://aws.amazon.com/blogs/machine-learning/implement-a-multi-object-tracking-solution-on-a-custom-dataset-with-amazon-sagemaker/">AWS technical article <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-181ae5e54ddb">
+<div class="impact-card-title"><h3>Baidu PaddlePaddle</h3>
+<div class="impact-project">FairMOT · ByteTrack</div>
+<span class="impact-venue">IJCV 2021 · ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>PP-Tracking</strong><span>Model library</span></div>
+</div>
+<p>PaddleDetection includes FairMOT and ByteTrack in its PP-Tracking toolkit, with model configurations and deployment documentation for multi-object tracking.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/configs/mot/README.md">PP-Tracking documentation <span aria-hidden="true">↗</span></a><a href="https://github.com/PaddlePaddle/PaddleDetection/blob/release/2.9/deploy/python/README.md">Deployment documentation <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-141b0d317a6c">
+<div class="impact-card-title"><h3>Backblaze Labs</h3>
+<div class="impact-project">4D Gaussian Splatting</div>
+<span class="impact-venue">CVPR 2024</span></div>
+<figure class="impact-media"><a href="res/proj/4dgs.jpg" target="_blank" rel="noopener" aria-label="View research figure: 4D Gaussian Splatting research illustration"><img src="res/proj/4dgs.jpg" alt="4D Gaussian Splatting research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>Backblaze’s open-source volumetric-capture reference pipeline uses HUSTVL’s 4DGaussians implementation as its CUDA reconstruction engine, connecting capture, training, and artifacts with B2 object storage.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://www.backblaze.com/labs/projects/4d-gaussian-splatting-volumetric-capture/">Official Backblaze project <span aria-hidden="true">↗</span></a><a href="https://github.com/backblaze-b2-samples/4d-gaussian-splatting-volumetric-capture">Reference code <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">Original project <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-0eaa10d3d383">
+<div class="impact-card-title"><h3>Hugging Face timm · OpenCLIP</h3>
+<div class="impact-project">EVA · EVA-02</div>
+<span class="impact-venue">CVPR 2023 · Image and Vision Computing 2024</span></div>
+<div class="impact-evidence-visual"><strong>timm / OpenCLIP</strong><span>Model ecosystem</span></div>
+</div>
+<p>EVA-family image encoders and pretrained model configurations are supported in timm and OpenCLIP, making the architectures accessible across the open-source model ecosystem.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://huggingface.co/docs/timm/en/models/eva">timm EVA models <span aria-hidden="true">↗</span></a><a href="https://github.com/mlfoundations/open_clip/blob/main/src/open_clip/model_configs/EVA02-E-14-plus.json">OpenCLIP model configuration <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-1d9dad28f94c">
+<div class="impact-card-title"><h3>OpenMMLab</h3>
+<div class="impact-project">CCNet · Mask Scoring R-CNN</div>
+<span class="impact-venue">ICCV 2019 · CVPR 2019</span></div>
+<div class="impact-evidence-visual"><strong>OpenMMLab</strong><span>Model configurations</span></div>
+</div>
+<p>OpenMMLab’s MMSegmentation and MMDetection libraries include implementations of CCNet and Mask Scoring R-CNN, respectively, as reusable vision components.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/open-mmlab/mmsegmentation/tree/main/configs/ccnet">MMSegmentation CCNet <span aria-hidden="true">↗</span></a><a href="https://github.com/open-mmlab/mmdetection/tree/main/configs/ms_rcnn">MMDetection Mask Scoring R-CNN <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-f213fc3baf0f">
+<div class="impact-card-title"><h3>OpenMMLab · MMTracking / MMDetection</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>MMTracking</strong><span>ByteTrack · Model zoo</span></div>
+</div>
+<p>OpenMMLab incorporates ByteTrack in MMTracking and MMDetection, with official algorithm implementations, model-zoo entries and pretrained checkpoints.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/open-mmlab/mmtracking/blob/master/configs/mot/bytetrack/README.md">MMTracking model documentation <span aria-hidden="true">↗</span></a><a href="https://github.com/open-mmlab/mmdetection/blob/main/configs/bytetrack/README.md">MMDetection model documentation <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-cd88f6c1fe0b">
+<div class="impact-card-title"><h3>AMD ROCm</h3>
+<div class="impact-project">Vision Mamba</div>
+<span class="impact-venue">ICML 2024</span></div>
+<figure class="impact-media"><a href="res/proj/vim.png" target="_blank" rel="noopener" aria-label="View research figure: Vision Mamba research illustration"><img src="res/proj/vim.png" alt="Vision Mamba research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>AMD published a Vision Mamba reference implementation guide running the HUSTVL Vim code with HIP on AMD Instinct MI210 GPUs, documenting training, inference and performance evaluation under ROCm.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://rocm.blogs.amd.com/artificial-intelligence/vision-mamba/README.html">AMD official ROCm engineering article <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/Vim">Original project <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-c49bae5e2efb">
+<div class="impact-card-title"><h3>Sand.ai · SII-GAIR</h3>
+<div class="impact-project">Turbo-VAED</div>
+<span class="impact-venue">AAAI 2026</span></div>
+<div class="impact-evidence-visual"><strong>Video decoder</strong><span>Integrated in daVinci-MagiHuman</span></div>
+</div>
+<p>The open-source daVinci-MagiHuman audio-video generation model integrates Turbo-VAED as a video decoder. Its released inference pipeline calls the Turbo-VAED decoder, and the 1080p example enables it by default. The project explicitly acknowledges Turbo-VAED.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/GAIR-NLP/daVinci-MagiHuman">Official project and acknowledgements <span aria-hidden="true">↗</span></a><a href="https://github.com/SandAI-org/daVinci-MagiHuman/blob/main/inference/pipeline/video_generate.py">Released inference pipeline <span aria-hidden="true">↗</span></a><a href="https://github.com/GAIR-NLP/daVinci-MagiHuman/blob/main/example/sr_1080p/config.json">1080p example configuration <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.cn/models/GAIR/daVinci-MagiHuman">ModelScope model page <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-d1dd65a880f2">
+<div class="impact-card-title"><h3>HYGON · HCU</h3>
+<div class="impact-project">MapTRv2</div>
+<span class="impact-venue">IJCV 2025</span></div>
+<div class="impact-evidence-visual"><strong>BW1000 · BW1100</strong><span>Validated on HYGON HCU</span></div>
+</div>
+<p>HYGON&#x27;s training cookbook lists MapTRv2 as validated on BW1000 and BW1100 HCU platforms. The BW1100 guide documents stable BF16 operation and a recommended eight-card training configuration.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/HYGON-AI/train-cookbook-das/blob/main/README.md">HYGON official validated model list <span aria-hidden="true">↗</span></a><a href="https://github.com/HYGON-AI/train-cookbook-das/blob/main/docs/model-framework/mmcv/BW1100/Maptrv2.md">BW1100 MapTRv2 adaptation guide <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-475f50ee0c34">
+<div class="impact-card-title"><h3>Qualcomm · AI Hub</h3>
+<div class="impact-project">YOLO-World</div>
+<span class="impact-venue">CVPR 2024</span></div>
+<figure class="impact-media"><a href="res/proj/yoloworld.png" target="_blank" rel="noopener" aria-label="View research figure: YOLO-World research illustration"><img src="res/proj/yoloworld.png" alt="YOLO-World research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>Qualcomm AI Hub provides an official optimized YOLO-Worldv2-S model configuration, device-specific performance profiling, and export workflows for mobile and edge platforms. Licensing restrictions prevent direct distribution of pre-exported assets.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://aihub.qualcomm.com/models/yolo_world">Qualcomm AI Hub model <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/qualcomm/YOLO-WORLD/blob/main/README.md">Qualcomm model card and benchmarks <span aria-hidden="true">↗</span></a><a href="https://github.com/qualcomm/ai-hub-models/blob/main/src/qai_hub_models/models/yolo_world/README.md">AI Hub export implementation <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-fe8ff5416f64">
+<div class="impact-card-title"><h3>Intel · OpenVINO Model Server</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>YOLOX-Tiny + ByteTrack</strong><span>OpenVINO preview demo</span></div>
+</div>
+<p>OpenVINO Model Server includes an official preview demo that pairs YOLOX-Tiny with ByteTrack for multi-object tracking on video and RTSP streams. The MediaPipe graph, tracking code, and Python client are part of the merged reference implementation.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://docs.openvino.ai/2026/model-server/ovms_docs_demos.html#mediapipe">OpenVINO official demo index <span aria-hidden="true">↗</span></a><a href="https://github.com/openvinotoolkit/model_server/pull/4420">Merged implementation (PR #4420) <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-dc19d013c559">
+<div class="impact-card-title"><h3>Hugging Face · Transformers</h3>
+<div class="impact-project">ViTMatte</div>
+<span class="impact-venue">Information Fusion 2024</span></div>
+<div class="impact-evidence-visual"><strong>ViTMatte</strong><span>Native Transformers support</span></div>
+</div>
+<p>Hugging Face Transformers ships a native ViTMatte model and image processor. Its versioned example loads the original HUSTVL ViTMatte-S weights and uses an image and trimap to predict an alpha matte.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://huggingface.co/docs/transformers/v5.22.1/en/model_doc/vitmatte">Transformers v5.22.1 documentation <span aria-hidden="true">↗</span></a><a href="https://github.com/huggingface/transformers/blob/v5.22.1/src/transformers/models/vitmatte/modeling_vitmatte.py">Implementation at v5.22.1 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-a8e2c398b2ea">
+<div class="impact-card-title"><h3>Ma et al. · Cell</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>Cell</strong><span>2026 · Single-particle imaging</span></div>
+</div>
+<p>In a Cell study on ErbB receptor dynamics, Ma et al. use Piscis to detect and localize fluorescent particles, then ByteTrack to link the detections across frames into single-particle trajectories (STAR Methods, ref. 126).</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://doi.org/10.1016/j.cell.2026.04.010">Cell paper <span aria-hidden="true">↗</span></a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13195542/#S30">STAR Methods: single-particle tracking <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-f293eb577dd5">
+<div class="impact-card-title"><h3>Science Advances · Research studies</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>Science Advances</strong><span>2025–2026 · Multi-camera tracking</span></div>
+</div>
+<p>Two Science Advances studies use ByteTrack in multi-camera research. A 2025 markerless motion-capture study uses it to generate single-view tracklets of freely moving monkeys before multi-view fusion. A separate 2026 outdoor 3D trajectory study uses it to link detections across frames in the multi-object tracking pipeline.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://doi.org/10.1126/sciadv.adn1355">2025 primate motion capture (Methods, ref. 59) <span aria-hidden="true">↗</span></a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13488927/#R43">2026 outdoor trajectory measurement (Methods, ref. 43) <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-ef3519d5d632">
+<div class="impact-card-title"><h3>Tsinghua University · Beihang University</h3>
+<div class="impact-project">YOLO-World</div>
+<span class="impact-venue">CVPR 2024</span></div>
+<div class="impact-evidence-visual"><strong>Nature Communications</strong><span>2026 · Embodied navigation</span></div>
+</div>
+<p>The Nature Communications study BSC-Nav uses YOLO-World-X (WorldV2) to detect landmarks for embodied spatial memory. The real-robot experiments combine these detections with depth and pose to update spatial memory; the paper documents the physical deployment in Figure 5 and the model configuration in Methods (ref. 73).</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://doi.org/10.1038/s41467-026-74358-5">Nature Communications paper (Fig. 5, Methods) <span aria-hidden="true">↗</span></a><a href="https://github.com/Heathcliff-saku/BSC-Nav/blob/467466ef685d9b31f5a4f95f20fe9d69baf8f400/memory_creater.py#L507-L546">BSC-Nav implementation <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-4b6d49b97ec9">
+<div class="impact-card-title"><h3>MIT Senseable City Laboratory · European research partners</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>348,200</strong><span>Trajectories · 39 public squares</span></div>
+</div>
+<p>Wolff et al. use ByteTrack to extract pedestrian trajectories for urban research. Their Scientific Data study releases 348,200 processed trajectories from 391 video recordings across 39 European squares, together with code and data for reproducible spatial analysis.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://doi.org/10.1038/s41597-026-06686-6">Scientific Data paper (pp. 3–5, ref. 38) <span aria-hidden="true">↗</span></a><a href="https://zenodo.org/records/18267205">Zenodo dataset <span aria-hidden="true">↗</span></a><a href="https://github.com/kaktusracing/pedestrian_trajectories/blob/main/Object_detection.py">Tracking implementation <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-3bc6e73da002">
+<div class="impact-card-title"><h3>Chouchene et al. · COMPASS tokamak</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>COMPASS</strong><span>Scientific Reports · Plasma imaging</span></div>
+</div>
+<p>A Scientific Reports study evaluates ByteTrack on turbulent plasma structures recorded by high-speed imaging in the COMPASS tokamak. Among the tested trackers, ByteTrack yields the most extensive global velocity-map coverage and reveals a coherent shear zone even with downsampled footage (Figures 9–11).</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://doi.org/10.1038/s41598-024-79251-z">Scientific Reports paper (Figures 9–11, Table 3) <span aria-hidden="true">↗</span></a><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11564565/">Full text: filament tracking <span aria-hidden="true">↗</span></a></div>
+</article>
+</div></section>
+<section class="impact-section" id="impact-2" aria-labelledby="impact-heading-2"><div class="impact-section-head"><h2 id="impact-heading-2">Clinical translation</h2><span>1</span></div><p>Clinical studies and documented integration into medical platforms.</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-b794c8485f02">
+<div class="impact-card-title"><h3>Clinical research partners · Neusoft Medical Systems</h3>
+<div class="impact-project">GenDSA-V2</div>
+<span class="impact-venue">Nature Medicine 2026</span></div>
+<div class="impact-evidence-visual"><strong>1,068</strong><span>Clinical trial participants</span></div>
+</div>
+<p>GenDSA-V2 was evaluated in a randomized controlled trial involving 1,068 patients for radiation-dose reduction in digital subtraction angiography. Neusoft Medical’s official August 5, 2026 article confirms integration into its DSA platform.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://doi.org/10.1038/s41591-025-04042-6">Clinical trial publication <span aria-hidden="true">↗</span></a><a href="https://github.com/ZrH42/GenDSA-V2">Original project <span aria-hidden="true">↗</span></a><a href="https://www.linkedin.com/pulse/generative-ai-enables-substantial-radiation-8mhvc">Neusoft Medical official platform integration statement <span aria-hidden="true">↗</span></a></div>
+</article>
+</div></section>
+<section class="impact-section" id="impact-3" aria-labelledby="impact-heading-3"><div class="impact-section-head"><h2 id="impact-heading-3">Industry research collaborations</h2><span>4</span></div><p>Joint research projects and publicly released code.</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-4fa672da86b3">
+<div class="impact-card-title"><h3>Xiaomi EV</h3>
+<div class="impact-project">ReCogDrive · UniDriveVLA</div>
+<span class="impact-venue">ICLR 2026 · arXiv 2026</span></div>
+<figure class="impact-media"><a href="res/proj/recogdrive.jpg" target="_blank" rel="noopener" aria-label="View research figure: ReCogDrive research illustration"><img src="res/proj/recogdrive.jpg" alt="ReCogDrive research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>Joint research on vision–language–action models for autonomous driving, with publicly released code and research checkpoints in Xiaomi Research’s repositories.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/xiaomi-research/recogdrive">ReCogDrive <span aria-hidden="true">↗</span></a><a href="https://github.com/xiaomi-research/UniDriveVLA">UniDriveVLA <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-bf97beeb4a26">
+<div class="impact-card-title"><h3>Horizon Robotics</h3>
+<div class="impact-project">VAD · VADv2 · Senna</div>
+<span class="impact-venue">ICCV 2023 · ICLR 2026 · IJCV 2026</span></div>
+<figure class="impact-media"><a href="res/proj/vadv2.png" target="_blank" rel="noopener" aria-label="View research figure: VAD research illustration"><img src="res/proj/vadv2.png" alt="VAD research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>Research with Horizon Robotics on vectorized end-to-end driving representations, probabilistic planning, and vision–language-model-assisted driving planning.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/hustvl/VAD">VAD &amp; VADv2 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/Senna">Senna <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-804f74e31218">
+<div class="impact-card-title"><h3>MiniMax</h3>
+<div class="impact-project">VTP</div>
+<span class="impact-venue">ECCV 2026</span></div>
+<figure class="impact-media"><a href="res/proj/vtp.jpg" target="_blank" rel="noopener" aria-label="View research figure: VTP research illustration"><img src="res/proj/vtp.jpg" alt="VTP research illustration" loading="lazy" decoding="async"></a><figcaption>Research figure ↗</figcaption></figure>
+</div>
+<p>Joint research on scalable visual tokenizer pretraining for generation, with code and pretrained weights released through MiniMax’s official GitHub repository.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/MiniMax-AI/VTP">MiniMax VTP repository <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-5e376f99b22f">
+<div class="impact-card-title"><h3>vivo AI Lab</h3>
+<div class="impact-project">Moebius</div>
+<span class="impact-venue">ECCV 2026</span></div>
+<div class="impact-evidence-visual"><strong>Moebius</strong><span>Joint research</span></div>
+</div>
+<p>Joint research on compact, efficient image inpainting with vivo AI Lab. The research release targets reduced model size and computation.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://hustvl.github.io/Moebius/">Project and affiliations <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/Moebius">Code <span aria-hidden="true">↗</span></a></div>
+</article>
+</div></section>
+<section class="impact-section" id="impact-4" aria-labelledby="impact-heading-4"><div class="impact-section-head"><h2 id="impact-heading-4">Patent references</h2><span>8</span></div><p>Technical approaches described in granted patent specifications.</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-b67b1569e123">
+<div class="impact-card-title"><h3>Mercedes-Benz Group AG</h3>
+<div class="impact-project">MapTR</div>
+<span class="impact-venue">ICLR 2023</span></div>
+<div class="impact-evidence-visual"><strong>DE102023003834B3</strong><span>Mercedes-Benz · 2024-10-10</span></div>
+</div>
+<p>Mercedes-Benz’s German granted patent DE102023003834B3 describes MapTR as an alternative or additional method for training the base model in its online road-modeling approach (paragraph [0050]).</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://patentimages.storage.googleapis.com/4e/76/1e/96334d379a82a9/DE102023003834B3.pdf#page=7">German patent grant (PDF, p. 7, para. [0050]) <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/2208.14437v2">MapTR paper cited by the patent <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-2fd61be90824">
+<div class="impact-card-title"><h3>SERES · Chengdu SERES Technology</h3>
+<div class="impact-project">MapTR · MapTRv2</div>
+<span class="impact-venue">ICLR 2023 · IJCV 2025</span></div>
+<div class="impact-evidence-visual"><strong>CN118067114B</strong><span>SERES · 2024-07-26</span></div>
+</div>
+<p>Chengdu SERES Technology’s Chinese granted patent CN118067114B names MapTR and MapTRv2 as implementation references for detecting lane lines and extracting map elements from sensor data (paragraph [0044], step S12).</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://patentimages.storage.googleapis.com/50/15/60/46b8da496abbfa/CN118067114B.pdf#page=9">Chinese patent grant (p. 9, para. [0044]) <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-b254488310af">
+<div class="impact-card-title"><h3>Toyota Motor Corporation</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>JP7697441B2</strong><span>Toyota · US12694644B2</span></div>
+</div>
+<p>Toyota’s Japanese patent JP7697441B2 describes ByteTrack as tracker 230 in an automated training-data generation example (paragraph [0047]). In a separate US patent, US12694644B2, Toyota describes ByteTrack as tracker 210 in an object re-identification system.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://patentimages.storage.googleapis.com/71/45/81/c59ec47cc128ca/JP7697441B2.pdf#page=9">Japanese patent grant (p. 9, para. [0047]) <span aria-hidden="true">↗</span></a><a href="https://patents.google.com/patent/US12694644B2/en#:~:text=ByteTrack%20is%20used%20as%20the%20tracker%20210">US patent grant (tracker 210) <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/2110.06864">ByteTrack paper <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-793ebc2e4aae">
+<div class="impact-card-title"><h3>Microsoft Technology Licensing</h3>
+<div class="impact-project">FairMOT</div>
+<span class="impact-venue">IJCV 2021</span></div>
+<div class="impact-evidence-visual"><strong>US12190588B2</strong><span>Microsoft · 2025-01-07</span></div>
+</div>
+<p>Microsoft’s US patent US12190588B2 names FairMOT as a framework into which its occlusion estimation and re-identification subsystems can be integrated.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://patents.google.com/patent/US12190588B2/en#:~:text=may%20be%20integrated%20into%20FairMOT">US patent grant (FairMOT in the description) <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/2004.01888">FairMOT paper <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-6e2da6b35c5a">
+<div class="impact-card-title"><h3>Salesforce</h3>
+<div class="impact-project">EVA</div>
+<span class="impact-venue">CVPR 2023</span></div>
+<div class="impact-evidence-visual"><strong>US12462592B2</strong><span>Salesforce · 2025-11-04</span></div>
+</div>
+<p>Salesforce’s US patent US12462592B2 names EVA-CLIP ViT-G/14 as an implementation option for image encoder 119 in a vision–language pretraining framework and cites the original EVA paper.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://patents.google.com/patent/US12462592B2/en#:~:text=from%20EVA-CLIP">US patent grant (image encoder 119) <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/2211.07636">EVA paper cited by the patent <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-d523cc07429e">
+<div class="impact-card-title"><h3>BYD</h3>
+<div class="impact-project">YOLOP</div>
+<span class="impact-venue">Machine Intelligence Research 2022</span></div>
+<div class="impact-evidence-visual"><strong>CN117392635B</strong><span>BYD · CN117893978B</span></div>
+</div>
+<p>BYD’s Chinese patent CN117392635B describes using YOLOP on surround-view bird’s-eye images to detect parking-space entrances and segment parking lines. A separate grant, CN117893978B, gives a rain-specific YOLOP training example for detecting pedestrians and vehicles, segmenting drivable areas, and identifying lane lines.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://patentimages.storage.googleapis.com/c4/e5/aa/58ad2148a34528/CN117392635B.pdf#page=7">Parking-space detection grant (p. 7, [0077]) <span aria-hidden="true">↗</span></a><a href="https://patents.google.com/patent/CN117893978B/zh">Rainy-scene perception grant (Fig. 4, step 203) <span aria-hidden="true">↗</span></a><a href="https://doi.org/10.1007/s11633-022-1339-y">YOLOP original paper <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-d994c58fb213">
+<div class="impact-card-title"><h3>NAVER LABS · Seoul National University</h3>
+<div class="impact-project">OICR</div>
+<span class="impact-venue">CVPR 2017</span></div>
+<div class="impact-evidence-visual"><strong>KR102160224B1</strong><span>NAVER LABS · SNU</span></div>
+</div>
+<p>Figure 6 and step 320 of Korean granted patent KR102160224B1 describe using OICR (module 611) to score object proposals, then using those scores to generate supervision masks for training a weakly supervised object segmentation network.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://patents.google.com/patent/KR102160224B1/en">Korean patent grant (Fig. 6, step 320) <span aria-hidden="true">↗</span></a><a href="https://patentimages.storage.googleapis.com/1d/63/10/0241dcc98feadb/KR102160224B1.pdf#page=10">Original Korean grant (PDF, p. 10, [0041]) <span aria-hidden="true">↗</span></a><a href="https://openaccess.thecvf.com/content_cvpr_2017/papers/Tang_Multiple_Instance_Detection_CVPR_2017_paper.pdf">OICR original paper <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-c7d0c12c8e83">
+<div class="impact-card-title"><h3>Ford Global Technologies · Queensland University of Technology</h3>
+<div class="impact-project">YOLOP</div>
+<span class="impact-venue">Machine Intelligence Research 2022</span></div>
+<div class="impact-evidence-visual"><strong>US12586215B2</strong><span>Ford · Vehicle pose</span></div>
+</div>
+<p>The US patent US12586215B2, granted in March 2026, describes vehicle-pose estimation using relative motion between the host and target vehicles. Its specification names YOLOP as an example approach for detecting target vehicles in consecutive images and providing their bounding boxes (Figure 3).</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://patents.google.com/patent/US12586215B2/en#:~:text=e.g.%2C%20YOLOP">US patent grant (Fig. 3, description) <span aria-hidden="true">↗</span></a><a href="https://doi.org/10.1007/s11633-022-1339-y">YOLOP original paper <span aria-hidden="true">↗</span></a></div>
+</article>
+</div></section>
+<!-- IMPACT:END -->
+<p class="impact-note">Credit belongs to the respective research teams and all paper authors. Latest evidence addition: December 23, 2026.</p>
+</main>
+<footer class="bottombar"><a href="https://github.com/xwcv/xwcv.github.io">xwcv theme</a> · © 2026 Xinggang Wang · Last updated: December 2026</footer>
+</body>
+</html>

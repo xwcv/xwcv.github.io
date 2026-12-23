@@ -185,7 +185,7 @@ def sync_chrome_and_sitemap(outputs, config, papers, projects):
     outputs.setdefault("group_cn.html", read("group_cn.html"))
     outputs.setdefault("404.html", read("404.html"))
     cases = load("industry.json")
-    for path in ("industry.html", "industry_cn.html"):
+    for path in ("impact.html", "impact_cn.html"):
         outputs[path] = render_industry(read(path), language(path), cases)
     for path in list(outputs):
         if not path.endswith(".html"):

@@ -17,7 +17,7 @@ from sitegen import (
 PAGES = [
     "index.html", "index_cn.html", "pubs.html", "pubs_cn.html",
     "projs.html", "projs_cn.html", "group.html", "group_cn.html",
-    "industry.html", "industry_cn.html", "404.html",
+    "impact.html", "impact_cn.html", "404.html",
 ]
 PUBS = ["pubs.html", "pubs_cn.html"]
 PROJS = ["projs.html", "projs_cn.html"]
@@ -292,19 +292,21 @@ def main():
         report(hrefs == [project["href"] for project in projects],
                path + ": homepage retains all %d external project links" % len(projects))
 
+    report(not (ROOT / "industry.html").exists() and not (ROOT / "industry_cn.html").exists(), "retired industry page paths are absent")
     cases = load("industry.json")
     report(bool(cases) and all(
         case.get("group") in range(len(IMPACT_GROUPS)) and all(case.get(key) for key in ("project", "venue", "org", "en", "zh"))
         and case.get("sources") and all(len(link) == 3 and all(link) and link[2].startswith("https://") for link in case["sources"])
         for case in cases
     ), "industry evidence records are bilingual and source-linked")
-    for path in ("industry.html", "industry_cn.html"):
+    for path in ("impact.html", "impact_cn.html"):
         source = (ROOT / path).read_text(encoding="utf-8")
         report(source.count('<article class="impact-card">') == len(cases),
                path + ": all industry evidence records render")
+        report('res/impact.js?v=' in source and 'res/impact.css?v=' in source, path + ": shared impact filter assets are loaded")
         nav = re.search(r'<nav class="topnav".*?</nav>', source, re.S).group(0)
-        report('aria-current="page"' not in nav, path + ": industry retains the original main navigation")
-    for home, industry in (("index.html", "industry.html"), ("index_cn.html", "industry_cn.html")):
+        report('aria-current="page"' not in nav, path + ": impact retains the original main navigation")
+    for home, industry in (("index.html", "impact.html"), ("index_cn.html", "impact_cn.html")):
         source = (ROOT / home).read_text(encoding="utf-8")
         nav = re.search(r'<nav class="topnav".*?</nav>', source, re.S).group(0)
         report(source.count('href="' + industry + '"') == 1 and industry not in nav,

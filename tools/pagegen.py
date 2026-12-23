@@ -97,8 +97,8 @@ def build_sitemap(outputs):
 IMPACT_GROUPS = [
     ("Product & model integrations", "产品与模型集成",
      "Publicly documented use in a released product or model.", "面向公开发布的产品或模型，有具体组件采用证据。"),
-    ("Engineering tools & reference implementations", "工程工具链与参考实现",
-     "Documented integrations in developer tools, model libraries, cloud examples and reference pipelines.", "覆盖开发者工具、模型库、云端参考方案和工程流程。"),
+    ("Engineering & research applications", "工程与科研应用",
+     "Documented integrations in developer tools, model libraries, reference pipelines and independent scientific studies.", "涵盖开发者工具、模型库、参考工程方案及独立科研应用。"),
     ("Clinical translation", "临床转化",
      "Clinical studies and documented integration into medical platforms.", "临床研究及医疗平台集成案例。"),
     ("Industry research collaborations", "产业联合研发",

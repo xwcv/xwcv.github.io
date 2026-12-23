@@ -1120,5 +1120,106 @@
       "headline": "Science Advances",
       "sub": "2025–2026 · Multi-camera tracking"
     }
+  },
+  {
+    "group": 1,
+    "project": "YOLO-World",
+    "venue": "CVPR 2024",
+    "org": "Tsinghua University · Beihang University",
+    "en": "The Nature Communications study BSC-Nav uses YOLO-World-X (WorldV2) to detect landmarks for embodied spatial memory. The real-robot experiments combine these detections with depth and pose to update spatial memory; the paper documents the physical deployment in Figure 5 and the model configuration in Methods (ref. 73).",
+    "zh": "清华大学与北京航空航天大学在 Nature Communications 发表的 BSC-Nav 研究中，采用 YOLO-World-X（WorldV2）检测地标，构建具身空间记忆，并在真机实验中结合深度和位姿更新空间记忆。原论文图 5 及 Methods（参考文献 73）记录了真实机器人实验与模型配置。",
+    "sources": [
+      [
+        "Nature Communications paper (Fig. 5, Methods)",
+        "Nature Communications 原论文（图 5、Methods）",
+        "https://doi.org/10.1038/s41467-026-74358-5"
+      ],
+      [
+        "BSC-Nav implementation",
+        "BSC-Nav 开源实现",
+        "https://github.com/Heathcliff-saku/BSC-Nav/blob/467466ef685d9b31f5a4f95f20fe9d69baf8f400/memory_creater.py#L507-L546"
+      ]
+    ],
+    "media": {
+      "headline": "Nature Communications",
+      "sub": "2026 · Embodied navigation"
+    }
+  },
+  {
+    "group": 1,
+    "project": "ByteTrack",
+    "venue": "ECCV 2022",
+    "org": "MIT Senseable City Laboratory · European research partners",
+    "en": "Wolff et al. use ByteTrack to extract pedestrian trajectories for urban research. Their Scientific Data study releases 348,200 processed trajectories from 391 video recordings across 39 European squares, together with code and data for reproducible spatial analysis.",
+    "zh": "MIT Senseable City Laboratory 等团队在 Scientific Data 发表城市公共空间研究，采用 ByteTrack 提取行人轨迹，公开来自欧洲 39 个广场、391 段视频的 348,200 条经处理轨迹，并提供可复现的代码与数据。",
+    "sources": [
+      [
+        "Scientific Data paper (pp. 3–5, ref. 38)",
+        "Scientific Data 原论文（第 3–5 页，参考文献 38）",
+        "https://doi.org/10.1038/s41597-026-06686-6"
+      ],
+      [
+        "Zenodo dataset",
+        "Zenodo 数据档案",
+        "https://zenodo.org/records/18267205"
+      ],
+      [
+        "Tracking implementation",
+        "行人跟踪实现",
+        "https://github.com/kaktusracing/pedestrian_trajectories/blob/main/Object_detection.py"
+      ]
+    ],
+    "media": {
+      "headline": "348,200",
+      "sub": "Trajectories · 39 public squares"
+    }
+  },
+  {
+    "group": 1,
+    "project": "ByteTrack",
+    "venue": "ECCV 2022",
+    "org": "Chouchene et al. · COMPASS tokamak",
+    "en": "A Scientific Reports study evaluates ByteTrack on turbulent plasma structures recorded by high-speed imaging in the COMPASS tokamak. Among the tested trackers, ByteTrack yields the most extensive global velocity-map coverage and reveals a coherent shear zone even with downsampled footage (Figures 9–11).",
+    "zh": "Scientific Reports 论文在 COMPASS 托卡马克聚变装置的超高速成像实验中，使用 ByteTrack 跟踪等离子体湍流结构。对比测试显示，ByteTrack 的速度场总体覆盖范围最佳，在降采样视频上仍能呈现清晰的剪切区（图 9–11）。",
+    "sources": [
+      [
+        "Scientific Reports paper (Figures 9–11, Table 3)",
+        "Scientific Reports 原论文（图 9–11、表 3）",
+        "https://doi.org/10.1038/s41598-024-79251-z"
+      ],
+      [
+        "Full text: filament tracking",
+        "全文：等离子体结构跟踪",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11564565/"
+      ]
+    ],
+    "media": {
+      "headline": "COMPASS",
+      "sub": "Scientific Reports · Plasma imaging"
+    }
+  },
+  {
+    "group": 4,
+    "project": "YOLOP",
+    "venue": "Machine Intelligence Research 2022",
+    "org": "Ford Global Technologies · Queensland University of Technology",
+    "en": "The US patent US12586215B2, granted in March 2026, describes vehicle-pose estimation using relative motion between the host and target vehicles. Its specification names YOLOP as an example approach for detecting target vehicles in consecutive images and providing their bounding boxes (Figure 3).",
+    "zh": "福特与昆士兰科技大学于 2026 年 3 月获得的美国授权专利 US12586215B2，通过自车与目标车辆的相对运动估计车辆位姿。说明书明确将 YOLOP 列为连续图像中目标车辆识别与边界框定位的可选算法（图 3）。",
+    "sources": [
+      [
+        "US patent grant (Fig. 3, description)",
+        "美国授权专利（图 3 及说明书）",
+        "https://patents.google.com/patent/US12586215B2/en#:~:text=e.g.%2C%20YOLOP"
+      ],
+      [
+        "YOLOP original paper",
+        "YOLOP 原论文",
+        "https://doi.org/10.1007/s11633-022-1339-y"
+      ]
+    ],
+    "media": {
+      "headline": "US12586215B2",
+      "sub": "Ford · Vehicle pose"
+    }
   }
 ]

@@ -74,6 +74,35 @@
   },
   {
     "group": 1,
+    "project": "InfiniteVL",
+    "venue": "NeurIPS 2026",
+    "org": "Ant Group · Shanghai Jiao Tong University",
+    "en": "In an IBC 2026 study, researchers from Ant Group and Shanghai Jiao Tong University integrated InfiniteVL as one of six interchangeable vision-language backends in a real-time edge–cloud video understanding prototype. In server-side pseudo-replay tests (Table 2), InfiniteVL achieved the lowest input preparation latency (14.9 ms), with 70.3 ms to the first model token and 849.1 ms to first audio. The authors attribute the low preparation latency to reusable streaming state.",
+    "zh": "蚂蚁集团与上海交通大学研究人员在 IBC 2026 发表的实时视频理解研究中，将 InfiniteVL 作为六种可切换视觉语言模型后端之一，集成至实时端云协同原型系统。服务器侧伪回放测试（表 2）中，InfiniteVL 的输入准备延迟为六种后端中最低（14.9 ms），模型首 token 延迟 70.3 ms，首段语音延迟 849.1 ms。作者指出，输入准备阶段的低延迟得益于流式状态复用。",
+    "sources": [
+      [
+        "IBC 2026 research report",
+        "IBC 2026 官方研究报告",
+        "https://www.ibc.org/accelerating-innovation/reports/a-low-latency-interactive-system-for-real-time-video-understanding-based-on-vlms/22794"
+      ],
+      [
+        "Paper (Table 2, p. 7)",
+        "论文（第 7 页，表 2）",
+        "https://arxiv.org/pdf/2609.13986#page=7"
+      ],
+      [
+        "InfiniteVL original project",
+        "InfiniteVL 原项目",
+        "https://github.com/hustvl/InfiniteVL"
+      ]
+    ],
+    "media": {
+      "headline": "14.9 ms",
+      "sub": "IBC 2026 · Input preparation"
+    }
+  },
+  {
+    "group": 1,
     "project": "MapTRv2",
     "venue": "IJCV 2025",
     "org": "Samsung Advanced Institute of Technology",

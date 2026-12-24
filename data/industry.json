@@ -25,6 +25,40 @@
     }
   },
   {
+    "group": 1,
+    "project": "4D Gaussian Splatting",
+    "venue": "CVPR 2024",
+    "org": "Google DeepMind · Columbia University · UC San Diego",
+    "en": "CAT4D (CVPR 2025) builds its dynamic scene reconstruction pipeline on Wu et al.’s 4D-GS, retaining the original regularization terms while extending photometric supervision with multi-view videos generated from monocular inputs. On DyCheck, CAT4D reports masked PSNR of 17.39 dB versus 16.54 dB for the original 4D-GS baseline (Table 4). DeepMind’s published international patent application WO2025235892A1 explicitly identifies 4D-GS as a possible reconstruction process in paragraph [0128].",
+    "zh": "Google DeepMind、哥伦比亚大学与加州大学圣迭戈分校的 CAT4D（CVPR 2025）以吴冠君等人的 4D-GS 为动态场景重建基础，保留原正则化项，并利用由单目输入生成的多视角视频扩展光度监督。在 DyCheck 基准上，CAT4D 的掩码 PSNR 为 17.39 dB，原 4D-GS 基线为 16.54 dB（表 4）。DeepMind 的国际公开专利申请 WO2025235892A1 第 [0128] 段明确将 4D-GS 列为可选的四维重建实施方案。",
+    "sources": [
+      [
+        "CAT4D method (§3.5)",
+        "CAT4D 方法（§3.5）",
+        "https://arxiv.org/html/2411.18613v2#S3.SS5"
+      ],
+      [
+        "CVPR 2025 paper",
+        "CVPR 2025 原论文",
+        "https://openaccess.thecvf.com/content/CVPR2025/papers/Wu_CAT4D_Create_Anything_in_4D_with_Multi-View_Video_Diffusion_Models_CVPR_2025_paper.pdf"
+      ],
+      [
+        "CAT4D project and interactive demos",
+        "CAT4D 项目与交互演示",
+        "https://cat-4d.github.io/"
+      ],
+      [
+        "Published international patent application [0128]",
+        "国际公开专利申请（[0128] 段）",
+        "https://patents.google.com/patent/WO2025235892A1/en"
+      ]
+    ],
+    "media": {
+      "headline": "CAT4D",
+      "sub": "CVPR 2025 · 4D-GS reconstruction"
+    }
+  },
+  {
     "group": 0,
     "project": "ByteTrack",
     "venue": "ECCV 2022",

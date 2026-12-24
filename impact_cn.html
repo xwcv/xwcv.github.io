@@ -41,10 +41,10 @@
 <h1>科研影响力</h1>
 <p>精选本人及合作者的研究成果在产业产品、开源工程生态、科研与临床研究中的实际应用，并记录公开可核实的联合研发和专利技术参考。每条案例附原始出处。</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>58</strong><span>公开证据案例</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>60</strong><span>公开证据案例</span></div>
 <div class="impact-stats" aria-label="按证据分类">
-<a href="#impact-0"><strong>13</strong><span>产品与模型集成</span></a>
-<a href="#impact-1"><strong>30</strong><span>工程与科研应用</span></a>
+<a href="#impact-0"><strong>14</strong><span>产品与模型集成</span></a>
+<a href="#impact-1"><strong>31</strong><span>工程与科研应用</span></a>
 <a href="#impact-2"><strong>2</strong><span>临床转化</span></a>
 <a href="#impact-3"><strong>4</strong><span>产业联合研发</span></a>
 <a href="#impact-4"><strong>9</strong><span>专利技术参考</span></a>
@@ -56,7 +56,7 @@
 <a class="impact-feature" href="#case-26bf2e265cfd"><span>Huawei Ascend</span><strong>昇腾 950 · MapTRv2</strong><small>五项驾驶模型官方适配 <span aria-hidden="true">↘</span></small></a>
 <a class="impact-feature" href="#case-84009ea219e9"><span>Microsoft Research</span><strong>LLM2CLIP · EVA-02</strong><small>AAAI 2026 杰出论文奖 <span aria-hidden="true">↘</span></small></a>
 </div></aside>
-<section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><div class="impact-section-head"><h2 id="impact-heading-0">产品与模型集成</h2><span>13</span></div><p>面向公开发布的产品或模型，有具体组件采用证据。</p><div class="impact-grid">
+<section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><div class="impact-section-head"><h2 id="impact-heading-0">产品与模型集成</h2><span>14</span></div><p>面向公开发布的产品或模型，有具体组件采用证据。</p><div class="impact-grid">
 <article class="impact-card">
 <div class="impact-card-heading" id="case-65ef95024a5c">
 <div class="impact-card-title"><h3>Google DeepMind · AlphaFold 2</h3>
@@ -66,6 +66,16 @@
 </div>
 <p>AlphaFold 2 在 2021 年 Nature 原论文中明确引用 CCNet（参考文献 31），在 Evoformer 成对表征的轴向注意力中加入来自三角形第三条边的 logit 偏置（图 3c）。</p>
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://doi.org/10.1038/s41586-021-03819-2">AlphaFold Nature 原论文（参考文献31） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/1811.11721">CCNet 原论文 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-3e106e7a5a4d">
+<div class="impact-card-title"><h3>Alibaba Qwen · Qwen-Image 2.0 / 2.1</h3>
+<div class="impact-project">VA-VAE</div>
+<span class="impact-venue">CVPR 2025</span></div>
+<div class="impact-evidence-visual"><strong>Qwen-Image 2.0 / 2.1</strong><span>VA-VAE · Semantic alignment</span></div>
+</div>
+<p>阿里通义 Qwen-Image-2.0 在 VAE 训练中明确采用 VA-VAE 的语义对齐思想，训练早期强化对齐、后期逐渐放松，以兼顾重建质量与扩散生成能力。其 16 倍空间压缩 VAE 在 ImageNet 上达到 33.42 PSNR、0.9225 SSIM（表 1）。Qwen-Image-2.1 延续这一方法训练 RGB VAE，再扩展至 RGBA 以支持透明图像生成。专项技术报告 Qwen-Image-VAE-2.0 详述了语义对齐损失，并确认相关方法已集成至 Qwen-Image-2.0。 该报告独立对比中，原版 VA-VAE f16c32 的 gFID 为 6.03，Qwen f16c64 为 9.52（SiT 训练 80 轮、无 CFG，表 2）。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://arxiv.org/html/2605.10730v1#S3.SS1">Qwen-Image-2.0 技术报告（§3.1、表 1） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2612.18943v1#S3.SS1">Qwen-Image-2.1 技术报告（§3.1、参考文献 86） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2605.13565v1#S4.SS2">Qwen-Image-VAE-2.0 专项报告（§4.2、公式 2–4） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2605.13565v1#S6.SS2.SSS3">大模型集成验证（§6.2.3） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2605.13565v1#S6.T2">独立 SiT 实验评价（表 2） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/abs/2501.01423">VA-VAE 原论文 <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-0298d81093db">
@@ -188,7 +198,17 @@
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">魔搭模型卡 <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope 国际版模型卡 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">原研究项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程与科研应用</h2><span>30</span></div><p>涵盖开发者工具、模型库、参考工程方案及独立科研应用。</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程与科研应用</h2><span>31</span></div><p>涵盖开发者工具、模型库、参考工程方案及独立科研应用。</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-afd6c9da3c14">
+<div class="impact-card-title"><h3>Meta AI · SAM 1 / 2 / 3</h3>
+<div class="impact-project">OVIS</div>
+<span class="impact-venue">IJCV 2022 · NeurIPS 2021</span></div>
+<div class="impact-evidence-visual"><strong>SAM 1 / 2 / 3</strong><span>OVIS · 60.5 mAP (SAM 3)</span></div>
+</div>
+<p>Meta 的三代 Segment Anything 均采用 OVIS 遮挡视频实例分割数据集进行评估。SAM 纳入 2,044 张 OVIS 图像和 10,011 个掩码；SAM 2 明确说明 OVIS 视频还通过 MOSE 数据集进入其训练数据。SAM 3 在 OVIS 验证集上达到 60.5 mAP，GLEE 同时输入全部名词短语的对比结果为 38.7 mAP。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://arxiv.org/html/2304.02643">SAM 原论文（OVIS 评估及人工评分） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2408.00714">SAM 2 原论文（图 16、脚注 4） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2511.16719">SAM 3 原论文（公开视频基准） <span aria-hidden="true">↗</span></a><a href="https://doi.org/10.1007/s11263-022-01629-1">OVIS 原论文（IJCV） <span aria-hidden="true">↗</span></a></div>
+</article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-ea8206a954dd">
 <div class="impact-card-title"><h3>Google DeepMind · Columbia University · UC San Diego</h3>

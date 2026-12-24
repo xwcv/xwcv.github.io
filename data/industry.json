@@ -25,6 +25,84 @@
     }
   },
   {
+    "group": 0,
+    "project": "VA-VAE",
+    "venue": "CVPR 2025",
+    "org": "Alibaba Qwen · Qwen-Image 2.0 / 2.1",
+    "en": "Alibaba’s Qwen-Image-2.0 explicitly follows VA-VAE to align the VAE latent space with semantic features, using strong alignment early in training and relaxing it later. Its 16× spatial-compression VAE achieves 33.42 PSNR and 0.9225 SSIM on ImageNet (Table 1). Qwen-Image-2.1 continues this approach for its RGB VAE before extending it to RGBA for transparent image generation. The dedicated Qwen-Image-VAE-2.0 report documents the alignment objectives and confirms their integration in Qwen-Image-2.0. Its independent SiT comparison reports a gFID of 6.03 for the original VA-VAE f16c32, versus 9.52 for Qwen f16c64 (80 epochs, without CFG; Table 2).",
+    "zh": "阿里通义 Qwen-Image-2.0 在 VAE 训练中明确采用 VA-VAE 的语义对齐思想，训练早期强化对齐、后期逐渐放松，以兼顾重建质量与扩散生成能力。其 16 倍空间压缩 VAE 在 ImageNet 上达到 33.42 PSNR、0.9225 SSIM（表 1）。Qwen-Image-2.1 延续这一方法训练 RGB VAE，再扩展至 RGBA 以支持透明图像生成。专项技术报告 Qwen-Image-VAE-2.0 详述了语义对齐损失，并确认相关方法已集成至 Qwen-Image-2.0。 该报告独立对比中，原版 VA-VAE f16c32 的 gFID 为 6.03，Qwen f16c64 为 9.52（SiT 训练 80 轮、无 CFG，表 2）。",
+    "sources": [
+      [
+        "Qwen-Image-2.0 report (§3.1, Table 1)",
+        "Qwen-Image-2.0 技术报告（§3.1、表 1）",
+        "https://arxiv.org/html/2605.10730v1#S3.SS1"
+      ],
+      [
+        "Qwen-Image-2.1 report (§3.1, ref. 86)",
+        "Qwen-Image-2.1 技术报告（§3.1、参考文献 86）",
+        "https://arxiv.org/html/2612.18943v1#S3.SS1"
+      ],
+      [
+        "Qwen-Image-VAE-2.0 (§4.2, Eqs. 2–4)",
+        "Qwen-Image-VAE-2.0 专项报告（§4.2、公式 2–4）",
+        "https://arxiv.org/html/2605.13565v1#S4.SS2"
+      ],
+      [
+        "Foundation-model integration (§6.2.3)",
+        "大模型集成验证（§6.2.3）",
+        "https://arxiv.org/html/2605.13565v1#S6.SS2.SSS3"
+      ],
+      [
+        "Independent SiT evaluation (Table 2)",
+        "独立 SiT 实验评价（表 2）",
+        "https://arxiv.org/html/2605.13565v1#S6.T2"
+      ],
+      [
+        "VA-VAE original paper",
+        "VA-VAE 原论文",
+        "https://arxiv.org/abs/2501.01423"
+      ]
+    ],
+    "media": {
+      "headline": "Qwen-Image 2.0 / 2.1",
+      "sub": "VA-VAE · Semantic alignment"
+    }
+  },
+  {
+    "group": 1,
+    "project": "OVIS",
+    "venue": "IJCV 2022 · NeurIPS 2021",
+    "org": "Meta AI · SAM 1 / 2 / 3",
+    "en": "Meta uses OVIS, our occluded video instance segmentation benchmark, across three generations of Segment Anything. SAM evaluates masks on 2,044 OVIS images with 10,011 masks; SAM 2 evaluates OVIS and explicitly notes that OVIS videos enter its training mix through MOSE. SAM 3 reports 60.5 mAP on OVIS validation, compared with 38.7 for GLEE (all noun phrases at once).",
+    "zh": "Meta 的三代 Segment Anything 均采用 OVIS 遮挡视频实例分割数据集进行评估。SAM 纳入 2,044 张 OVIS 图像和 10,011 个掩码；SAM 2 明确说明 OVIS 视频还通过 MOSE 数据集进入其训练数据。SAM 3 在 OVIS 验证集上达到 60.5 mAP，GLEE 同时输入全部名词短语的对比结果为 38.7 mAP。",
+    "sources": [
+      [
+        "SAM paper (OVIS evaluation and human ratings)",
+        "SAM 原论文（OVIS 评估及人工评分）",
+        "https://arxiv.org/html/2304.02643"
+      ],
+      [
+        "SAM 2 paper (Fig. 16, footnote 4)",
+        "SAM 2 原论文（图 16、脚注 4）",
+        "https://arxiv.org/html/2408.00714"
+      ],
+      [
+        "SAM 3 paper (public video benchmarks)",
+        "SAM 3 原论文（公开视频基准）",
+        "https://arxiv.org/html/2511.16719"
+      ],
+      [
+        "OVIS original IJCV paper",
+        "OVIS 原论文（IJCV）",
+        "https://doi.org/10.1007/s11263-022-01629-1"
+      ]
+    ],
+    "media": {
+      "headline": "SAM 1 / 2 / 3",
+      "sub": "OVIS · 60.5 mAP (SAM 3)"
+    }
+  },
+  {
     "group": 1,
     "project": "4D Gaussian Splatting",
     "venue": "CVPR 2024",

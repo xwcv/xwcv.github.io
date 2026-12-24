@@ -4,8 +4,8 @@
     "project": "CCNet",
     "venue": "ICCV 2019",
     "org": "Google DeepMind · AlphaFold 2",
-    "en": "AlphaFold 2 adopts axial attention and explicitly credits CCNet (ref. 31) for this attention mechanism in its 2021 Nature paper, demonstrating the cross-disciplinary impact of criss-cross attention.",
-    "zh": "AlphaFold 2 采用轴向注意力，并在 2021 年 Nature 原论文的方法描述中明确引用 CCNet（参考文献 31）作为该注意力机制的来源，体现了十字交叉注意力的跨领域影响。",
+    "en": "In its 2021 Nature paper, AlphaFold 2 explicitly cites CCNet (ref. 31) for axial attention in the Evoformer pair representation, adding a logit bias from the third edge of the triangle (Fig. 3c).",
+    "zh": "AlphaFold 2 在 2021 年 Nature 原论文中明确引用 CCNet（参考文献 31），在 Evoformer 成对表征的轴向注意力中加入来自三角形第三条边的 logit 偏置（图 3c）。",
     "sources": [
       [
         "AlphaFold original Nature paper (ref. 31)",
@@ -29,8 +29,8 @@
     "project": "ByteTrack",
     "venue": "ECCV 2022",
     "org": "Google Cloud · Vertex AI",
-    "en": "Google Cloud officially lists ByteTrack Video Object Tracking in Vertex AI Model Garden, with a model card and a Colab entry for batch video predictions.",
-    "zh": "Google Cloud 将 ByteTrack Video Object Tracking 正式收录于 Vertex AI Model Garden 官方模型目录，并提供模型卡片和 Colab 入口，支持视频批量预测。",
+    "en": "Google Cloud lists ByteTrack Video Object Tracking among the open-source models supported by Vertex AI Model Garden’s tuning or serving recipes, with a model card and a Colab entry for batch video predictions.",
+    "zh": "Google Cloud 将 ByteTrack Video Object Tracking 列入 Vertex AI Model Garden 支持开源调优或服务方案的模型目录，并提供模型卡片和 Colab 入口，支持视频批量预测。",
     "sources": [
       [
         "Google Cloud official model catalog",
@@ -73,7 +73,7 @@
     }
   },
   {
-    "group": 0,
+    "group": 1,
     "project": "MapTRv2",
     "venue": "IJCV 2025",
     "org": "Samsung Advanced Institute of Technology",
@@ -97,7 +97,7 @@
     }
   },
   {
-    "group": 0,
+    "group": 1,
     "project": "MapTR",
     "venue": "ICLR 2023",
     "org": "Black Sesame Technologies · NTU",
@@ -231,6 +231,69 @@
   },
   {
     "group": 1,
+    "project": "MapTR",
+    "venue": "ICLR 2023",
+    "org": "Baidu Maps · DuMapNet",
+    "en": "Baidu Maps and Tsinghua University’s KDD 2024 DuMapNet explicitly adopts MapTR’s hierarchical matching for lane elements and lane-group polygons, and follows its direction loss. The authors report that DuMapNet has been in production since June 2023, supporting lane-level map generation for over 360 cities, with twentyfold production efficiency and a 95% cost reduction for the full system.",
+    "zh": "百度地图与清华大学的 KDD 2024 工作 DuMapNet 明确采用 MapTR 的层次匹配机制训练车道要素与车道组多边形，并沿用方向损失。作者报告 DuMapNet 自 2023 年 6 月投入生产，支持 360 多座城市的车道级地图生成，整个系统实现生产效率提升 20 倍、成本降低 95%。",
+    "sources": [
+      [
+        "KDD 2024 paper",
+        "KDD 2024 论文",
+        "https://doi.org/10.1145/3637528.3671579"
+      ],
+      [
+        "End-to-end training (§2.6)",
+        "端到端训练（§2.6）",
+        "https://arxiv.org/html/2406.14255v1#S2.SS6"
+      ],
+      [
+        "Production application (§5)",
+        "生产应用（§5）",
+        "https://arxiv.org/html/2406.14255v1#S5"
+      ]
+    ],
+    "media": {
+      "headline": "360+",
+      "sub": "Cities · DuMapNet"
+    }
+  },
+  {
+    "group": 1,
+    "project": "MapTR",
+    "venue": "ICLR 2023",
+    "org": "NavInfo · Autohome · Baidu",
+    "en": "The EGC-VMAP study by researchers from NavInfo, Beijing Institute of Graphic Communication, Autohome and Baidu adopts MapTR’s hierarchical instance- and point-level matching for city-scale crowdsourced mapping. On 10,000 scenes from six cities, adding EGC-VMAP to MapTR raises mAP from 34.35 to 38.43 (Table I). The authors report deployment of EGC-VMAP on NavInfo’s platform and a 90% reduction in manual annotation costs for the crowdsourced framework.",
+    "zh": "四维图新、北京印刷学院、汽车之家与百度研究人员提出 EGC-VMAP，采用 MapTR 的实例级与点级层次匹配机制，实现城市级众包建图。在覆盖六座城市、1 万个场景的数据集上，将 EGC-VMAP 与 MapTR 结合使 mAP 从 34.35 提升至 38.43（表 I）。作者报告 EGC-VMAP 已部署于四维图新平台，众包建图体系人工标注成本降低 90%。",
+    "sources": [
+      [
+        "Hierarchical matching (§IV-C)",
+        "层次匹配（§IV-C）",
+        "https://arxiv.org/html/2507.08901v1#S4.SS3"
+      ],
+      [
+        "City-scale dataset (§V-A)",
+        "城市级数据集（§V-A）",
+        "https://arxiv.org/html/2507.08901v1#S5.SS1"
+      ],
+      [
+        "MapTR experiment (Table I)",
+        "MapTR 实验（表 I）",
+        "https://arxiv.org/html/2507.08901v1#S5.SS2"
+      ],
+      [
+        "Deployment report (§I)",
+        "部署说明（§I）",
+        "https://arxiv.org/html/2507.08901v1#S1"
+      ]
+    ],
+    "media": {
+      "headline": "10,000",
+      "sub": "Scenes · 6 cities"
+    }
+  },
+  {
+    "group": 1,
     "project": "MapTR · MapTRv2 · DiffusionDrive · VAD · Senna",
     "venue": "ICLR 2023 · IJCV 2025 · CVPR 2025 · ICCV 2023 · IJCV 2026",
     "org": "Huawei Ascend · Driving SDK",
@@ -354,8 +417,8 @@
     ],
     "media": {
       "src": "res/proj/fairmot.jpg",
-      "en": "ByteTrack research illustration",
-      "zh": "ByteTrack 原研究示意图"
+      "en": "FairMOT research illustration",
+      "zh": "FairMOT 原研究示意图"
     }
   },
   {
@@ -852,8 +915,8 @@
     "project": "ByteTrack",
     "venue": "ECCV 2022",
     "org": "Intel · OpenVINO Model Server",
-    "en": "OpenVINO Model Server includes an official preview demo that pairs YOLOX-Tiny with ByteTrack for multi-object tracking on video and RTSP streams. The MediaPipe graph, tracking code, and Python client are part of the merged reference implementation.",
-    "zh": "Intel OpenVINO Model Server 的官方预览示例将 YOLOX-Tiny 与 ByteTrack 结合，用于视频及 RTSP 流的多目标跟踪。已合入主分支的参考实现包含 MediaPipe 图、跟踪代码及 Python 客户端。",
+    "en": "OpenVINO Model Server includes a preview reference demo that pairs YOLOX-Tiny with ByteTrack for video and RTSP streams. The MediaPipe graph, tracking code and Python client were contributed through Google Summer of Code 2026 and merged into the official repository.",
+    "zh": "Intel OpenVINO Model Server 收录了将 YOLOX-Tiny 与 ByteTrack 结合的视频及 RTSP 流多目标跟踪预览示例。该 MediaPipe 图、跟踪代码及 Python 客户端由 Google Summer of Code 2026 项目贡献，并已合入官方仓库。",
     "sources": [
       [
         "OpenVINO official demo index",
@@ -1078,8 +1141,8 @@
     "project": "ByteTrack",
     "venue": "ECCV 2022",
     "org": "Ma et al. · Cell",
-    "en": "In a Cell study on ErbB receptor dynamics, Ma et al. use Piscis to detect and localize fluorescent particles, then ByteTrack to link the detections across frames into single-particle trajectories (STAR Methods, ref. 126).",
-    "zh": "Ma 等在 Cell 正刊的 ErbB 受体动力学研究中，用 Piscis 检测和定位荧光颗粒，再用 ByteTrack 跨帧关联检测结果，生成单粒子轨迹（STAR Methods，参考文献 126）。",
+    "en": "In a Cell study on ErbB receptor dynamics, Ma et al. combine Piscis spot detection and localization with ByteTrack to generate single-particle trajectories for dimerization analysis (STAR Methods, ref. 122 in the published article).",
+    "zh": "Ma 等在 Cell 正刊的 ErbB 受体动力学研究中，结合 Piscis 荧光颗粒检测与定位和 ByteTrack 跨帧关联，生成用于受体二聚化分析的单粒子轨迹（正式发表版 STAR Methods，参考文献 122）。",
     "sources": [
       [
         "Cell paper",
@@ -1087,8 +1150,13 @@
         "https://doi.org/10.1016/j.cell.2026.04.010"
       ],
       [
-        "STAR Methods: single-particle tracking",
-        "STAR Methods：单粒子追踪",
+        "Published STAR Methods: single-particle tracking (ref. 122)",
+        "正式发表版 STAR Methods：单粒子追踪（参考文献 122）",
+        "https://www.sciencedirect.com/science/article/pii/S0092867426003995#:~:text=In%20addition%20to%20SLIMfast2"
+      ],
+      [
+        "Accepted manuscript (ref. 126)",
+        "接收稿（参考文献 126）",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC13195542/#S30"
       ]
     ],

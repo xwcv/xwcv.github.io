@@ -139,6 +139,58 @@ unless an automated workflow refreshes them; do not hand-edit them.
 5. Run the generator and checks. Project cards, homepage gallery, SEO lists and
    sitemap are updated together.
 
+## Research Impact evidence and attribution (mandatory)
+
+The public bilingual Impact page is generated from `data/industry.json`.
+Every new or revised case must be checked against its original source **before**
+publication. The title, description, evidence category, source-link labels and
+both languages must describe the same verified relationship.
+
+- **Never present third-party research as official adoption by a company.**
+  Hardware, SDK, cloud infrastructure, datasets, model hosting, or software
+  used by an independent research group do not make the provider an adopter.
+  Verify the adopting institution from the paper's author affiliations, the
+  actual repository owner/maintainer, the patent's applicant/assignee, or a
+  first-party product/engineering release. If a platform is merely used as a
+  test environment (e.g. MDC610 in an external paper), do not make the platform
+  vendor the adopting organization or imply its endorsement. Such research may
+  be considered independently under the verified authors/institution with the
+  actual role of the platform stated; publish only cases selected by the owner.
+- **Classify the evidence, not the reputation of the organization.** Distinguish
+  official product/model integration, official SDK/reference implementation,
+  external research/method reuse, comparison-only evaluation, joint research,
+  clinical integration, patent embodiment/option, and ordinary citation.
+  A community-contributed model hosted on a platform is not the platform's
+  own integration; a published paper by company researchers is research use,
+  not company-wide product deployment. A patent citation alone is not use;
+  verify the patent document's actual embodiment and named party, and distinguish
+  granted patents from published applications. Group related family members
+  instead of counting them twice.
+- For actual research use, locate the exact method, code, figure, table, claim
+  or patent paragraph establishing the role of the owner's work. Verify original
+  work author attribution as well (do not assign unrelated namesake methods or
+  works not authored by Xinggang Wang to this page). For coauthored external work,
+  correctly identify joint research instead of independent adoption.
+- Quantitative results must retain their original scope: name the evaluated
+  system, dataset, comparator and conditions when necessary. Whole-system
+  performance, speed, cost savings or deployment scale must not be assigned to
+  a reused component alone. Use the publisher/author's reported figures and
+  precise identifiers; do not infer additional customers or deployment.
+- Keep wording concise and affirmative: say precisely what the primary source
+  establishes rather than adding repetitive negative disclaimers. If the actor
+  or technical use is not verified, keep the lead in the private evidence archive
+  until resolved, rather than publishing a speculative claim.
+- Preserve persistent paper DOI/version, patent publication number and exact
+  locators, and commit-pinned repository sources. Use small, dated offline
+  captures for volatile corporate pages where appropriate; keep snapshots in the
+  private archive, not this public website. Do not duplicate durable paper or
+  patent PDFs in the repository.
+- Before any Impact update, review for duplication, correct project tag and
+  group, bilingual source-linked wording and title precision; regenerate
+  `impact.html` and `impact_cn.html`; run `python3 tools/build_site.py --check`,
+  `python3 tools/check_site.py` and `node --check res/impact.js`. Validate the
+  published MapTR/other work filters and new links after deployment.
+
 ### Controlled topics
 
 Project/paper topic slugs must come from this EN/CN vocabulary:

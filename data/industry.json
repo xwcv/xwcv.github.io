@@ -231,6 +231,93 @@
   },
   {
     "group": 1,
+    "project": "MapTR",
+    "venue": "ICLR 2023",
+    "org": "Baidu Maps · DuMapNet",
+    "en": "Baidu Maps and Tsinghua University’s KDD 2024 DuMapNet explicitly adopts MapTR’s hierarchical matching for lane elements and lane-group polygons, and follows its direction loss. The authors report that DuMapNet has been in production since June 2023, supporting lane-level map generation for over 360 cities, with twentyfold production efficiency and a 95% cost reduction for the full system.",
+    "zh": "百度地图与清华大学的 KDD 2024 工作 DuMapNet 明确采用 MapTR 的层次匹配机制训练车道要素与车道组多边形，并沿用方向损失。作者报告 DuMapNet 自 2023 年 6 月投入生产，支持 360 多座城市的车道级地图生成，整个系统实现生产效率提升 20 倍、成本降低 95%。",
+    "sources": [
+      [
+        "KDD 2024 paper",
+        "KDD 2024 论文",
+        "https://doi.org/10.1145/3637528.3671579"
+      ],
+      [
+        "End-to-end training (§2.6)",
+        "端到端训练（§2.6）",
+        "https://arxiv.org/html/2406.14255v1#S2.SS6"
+      ],
+      [
+        "Production application (§5)",
+        "生产应用（§5）",
+        "https://arxiv.org/html/2406.14255v1#S5"
+      ]
+    ],
+    "media": {
+      "headline": "360+",
+      "sub": "Cities · DuMapNet"
+    }
+  },
+  {
+    "group": 1,
+    "project": "MapTR",
+    "venue": "ICLR 2023",
+    "org": "NavInfo · Autohome · Baidu",
+    "en": "The EGC-VMAP study by researchers from NavInfo, Beijing Institute of Graphic Communication, Autohome and Baidu adopts MapTR’s hierarchical instance- and point-level matching for city-scale crowdsourced mapping. On 10,000 scenes from six cities, adding EGC-VMAP to MapTR raises mAP from 34.35 to 38.43 (Table I). The authors report deployment of EGC-VMAP on NavInfo’s platform and a 90% reduction in manual annotation costs for the crowdsourced framework.",
+    "zh": "四维图新、北京印刷学院、汽车之家与百度研究人员提出 EGC-VMAP，采用 MapTR 的实例级与点级层次匹配机制，实现城市级众包建图。在覆盖六座城市、1 万个场景的数据集上，将 EGC-VMAP 与 MapTR 结合使 mAP 从 34.35 提升至 38.43（表 I）。作者报告 EGC-VMAP 已部署于四维图新平台，众包建图体系人工标注成本降低 90%。",
+    "sources": [
+      [
+        "Hierarchical matching (§IV-C)",
+        "层次匹配（§IV-C）",
+        "https://arxiv.org/html/2507.08901v1#S4.SS3"
+      ],
+      [
+        "City-scale dataset (§V-A)",
+        "城市级数据集（§V-A）",
+        "https://arxiv.org/html/2507.08901v1#S5.SS1"
+      ],
+      [
+        "MapTR experiment (Table I)",
+        "MapTR 实验（表 I）",
+        "https://arxiv.org/html/2507.08901v1#S5.SS2"
+      ],
+      [
+        "Deployment report (§I)",
+        "部署说明（§I）",
+        "https://arxiv.org/html/2507.08901v1#S1"
+      ]
+    ],
+    "media": {
+      "headline": "10,000",
+      "sub": "Scenes · 6 cities"
+    }
+  },
+  {
+    "group": 1,
+    "project": "MapTR",
+    "venue": "ICLR 2023",
+    "org": "CCDC 2026 · In-vehicle validation",
+    "en": "A CCDC 2026 study reports deploying a MapTR-based lane detection model on Huawei’s MDC610 automotive computing platform. Its PyTorch-to-ONNX-to-OM workflow addresses Ascend operator compatibility and mixed-precision computation; road-scene experiments and in-vehicle tests report accuracy comparable to the original PyTorch model.",
+    "zh": "CCDC 2026 一项研究报告了基于 MapTR 的车道线检测模型在华为 MDC610 车载计算平台上的部署。研究构建 PyTorch 到 ONNX 再到 OM 的转换流程，解决昇腾算子兼容与混合精度计算问题；道路场景实验和实车测试报告精度与原 PyTorch 模型相当。",
+    "sources": [
+      [
+        "IEEE CCDC 2026 paper and abstract",
+        "IEEE CCDC 2026 论文与摘要",
+        "https://ieeexplore.ieee.org/abstract/document/11560439"
+      ],
+      [
+        "Publication DOI",
+        "论文 DOI",
+        "https://doi.org/10.1109/CCDC69976.2026.11560439"
+      ]
+    ],
+    "media": {
+      "headline": "MDC610",
+      "sub": "In-vehicle tests · CCDC 2026"
+    }
+  },
+  {
+    "group": 1,
     "project": "MapTR · MapTRv2 · DiffusionDrive · VAD · Senna",
     "venue": "ICLR 2023 · IJCV 2025 · CVPR 2025 · ICCV 2023 · IJCV 2026",
     "org": "Huawei Ascend · Driving SDK",

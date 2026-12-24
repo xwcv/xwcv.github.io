@@ -41,10 +41,10 @@
 <h1>科研影响力</h1>
 <p>精选本人及合作者的研究成果在产业产品、开源工程生态、科研与临床研究中的实际应用，并记录公开可核实的联合研发和专利技术参考。每条案例附原始出处。</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>47</strong><span>公开证据案例</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>50</strong><span>公开证据案例</span></div>
 <div class="impact-stats" aria-label="按证据分类">
 <a href="#impact-0"><strong>14</strong><span>产品与模型集成</span></a>
-<a href="#impact-1"><strong>20</strong><span>工程与科研应用</span></a>
+<a href="#impact-1"><strong>23</strong><span>工程与科研应用</span></a>
 <a href="#impact-2"><strong>1</strong><span>临床转化</span></a>
 <a href="#impact-3"><strong>4</strong><span>产业联合研发</span></a>
 <a href="#impact-4"><strong>8</strong><span>专利技术参考</span></a>
@@ -198,7 +198,37 @@
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">魔搭模型卡 <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope 国际版模型卡 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">原研究项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程与科研应用</h2><span>20</span></div><p>涵盖开发者工具、模型库、参考工程方案及独立科研应用。</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程与科研应用</h2><span>23</span></div><p>涵盖开发者工具、模型库、参考工程方案及独立科研应用。</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-c574c4b2ce8c">
+<div class="impact-card-title"><h3>Baidu Maps · DuMapNet</h3>
+<div class="impact-project">MapTR</div>
+<span class="impact-venue">ICLR 2023</span></div>
+<div class="impact-evidence-visual"><strong>360+</strong><span>Cities · DuMapNet</span></div>
+</div>
+<p>百度地图与清华大学的 KDD 2024 工作 DuMapNet 明确采用 MapTR 的层次匹配机制训练车道要素与车道组多边形，并沿用方向损失。作者报告 DuMapNet 自 2023 年 6 月投入生产，支持 360 多座城市的车道级地图生成，整个系统实现生产效率提升 20 倍、成本降低 95%。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://doi.org/10.1145/3637528.3671579">KDD 2024 论文 <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2406.14255v1#S2.SS6">端到端训练（§2.6） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2406.14255v1#S5">生产应用（§5） <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-d6129ca8eeba">
+<div class="impact-card-title"><h3>NavInfo · Autohome · Baidu</h3>
+<div class="impact-project">MapTR</div>
+<span class="impact-venue">ICLR 2023</span></div>
+<div class="impact-evidence-visual"><strong>10,000</strong><span>Scenes · 6 cities</span></div>
+</div>
+<p>四维图新、北京印刷学院、汽车之家与百度研究人员提出 EGC-VMAP，采用 MapTR 的实例级与点级层次匹配机制，实现城市级众包建图。在覆盖六座城市、1 万个场景的数据集上，将 EGC-VMAP 与 MapTR 结合使 mAP 从 34.35 提升至 38.43（表 I）。作者报告 EGC-VMAP 已部署于四维图新平台，众包建图体系人工标注成本降低 90%。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://arxiv.org/html/2507.08901v1#S4.SS3">层次匹配（§IV-C） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2507.08901v1#S5.SS1">城市级数据集（§V-A） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2507.08901v1#S5.SS2">MapTR 实验（表 I） <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2507.08901v1#S1">部署说明（§I） <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-702ebb958175">
+<div class="impact-card-title"><h3>Huawei MDC610 · In-vehicle study</h3>
+<div class="impact-project">MapTR</div>
+<span class="impact-venue">ICLR 2023</span></div>
+<div class="impact-evidence-visual"><strong>MDC610</strong><span>In-vehicle tests · CCDC 2026</span></div>
+</div>
+<p>CCDC 2026 一项研究报告了基于 MapTR 的车道线检测模型在华为 MDC610 车载计算平台上的部署。研究构建 PyTorch 到 ONNX 再到 OM 的转换流程，解决昇腾算子兼容与混合精度计算问题；道路场景实验和实车测试报告精度与原 PyTorch 模型相当。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://ieeexplore.ieee.org/abstract/document/11560439">IEEE CCDC 2026 论文与摘要 <span aria-hidden="true">↗</span></a><a href="https://doi.org/10.1109/CCDC69976.2026.11560439">论文 DOI <span aria-hidden="true">↗</span></a></div>
+</article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-26bf2e265cfd">
 <div class="impact-card-title"><h3>Huawei Ascend · Driving SDK</h3>

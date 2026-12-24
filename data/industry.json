@@ -397,6 +397,36 @@
   },
   {
     "group": 1,
+    "project": "FairMOT",
+    "venue": "IJCV 2021",
+    "org": "Huawei Ascend · ModelZoo",
+    "en": "Huawei Ascend's official ModelZoo publishes an NPU-adapted FairMOT implementation, referencing the original repository and commit and providing single-card and eight-card training and evaluation scripts. Its documented eight-NPU training result reports 85.2 MOTA after 50 epochs. MindSpore 1.5 also lists FairMOT among its Ascend-supported beta models.",
+    "zh": "华为昇腾官方 ModelZoo 发布 FairMOT 的 NPU 适配实现，明确标注原始代码仓库及提交版本，提供单卡和八卡训练与评测脚本。官方八卡 NPU 训练 50 轮报告 MOTA 85.2。MindSpore 1.5 亦将 FairMOT 列入昇腾适配的 Beta 模型。",
+    "sources": [
+      [
+        "Huawei Ascend official model page (Table 2)",
+        "华为昇腾官方模型页（表2）",
+        "https://www.hiascend.com/software/modelzoo/models/detail/0e80b348e98d45efaebd0e3072fbb34a"
+      ],
+      [
+        "MindSpore 1.5 release notes",
+        "MindSpore 1.5 发布记录",
+        "https://gitee.com/mindspore/mindspore/blob/v2.5.0/RELEASE.md"
+      ],
+      [
+        "FairMOT original repository (referenced commit)",
+        "FairMOT 原始代码（引用版本）",
+        "https://github.com/ifzhang/FairMOT/tree/815d6585344826e0346a01efd57de45498cfe52b"
+      ]
+    ],
+    "media": {
+      "src": "res/proj/fairmot.jpg",
+      "en": "FairMOT research illustration",
+      "zh": "FairMOT 原研究示意图"
+    }
+  },
+  {
+    "group": 1,
     "project": "VAD",
     "venue": "ICCV 2023",
     "org": "Autoware Foundation",
@@ -1082,6 +1112,30 @@
     "media": {
       "headline": "DE102023003834B3",
       "sub": "Mercedes-Benz · 2024-10-10"
+    }
+  },
+  {
+    "group": 4,
+    "project": "MapTR · Lane Graph as Path",
+    "venue": "ICLR 2023 · ECCV 2024",
+    "org": "Huawei Technologies",
+    "en": "Huawei's published US patent application US20260259059A1 and corresponding international application WO2026179032A1 describe prior approaches to online HD map generation, explicitly citing both MapTR's hierarchical queries for instance- and point-level features and Lane Graph as Path's path-level modeling.",
+    "zh": "华为公开的美国专利申请 US20260259059A1 及同族 PCT 国际申请 WO2026179032A1 在在线高精地图生成的技术背景中明确引用 MapTR 的实例级与点级分层查询，以及 Lane Graph as Path 的路径级建模方法。",
+    "sources": [
+      [
+        "US published patent application (MapTR and path modeling)",
+        "美国公开专利申请（MapTR 与路径建模）",
+        "https://patents.google.com/patent/US20260259059A1/en#:~:text=Another%20example%20approach%20that%20employs%20a%20transformer%20encoder"
+      ],
+      [
+        "PCT patent application (same family)",
+        "同族 PCT 国际专利申请",
+        "https://patents.google.com/patent/WO2026179032A1/en"
+      ]
+    ],
+    "media": {
+      "headline": "US20260259059A1",
+      "sub": "Huawei · 2026-09-03"
     }
   },
   {

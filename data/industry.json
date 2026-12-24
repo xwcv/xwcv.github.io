@@ -579,6 +579,45 @@
   },
   {
     "group": 2,
+    "project": "Vision Mamba",
+    "venue": "ICML 2024",
+    "org": "Nature Medicine 2026 · Reti-Pioneer",
+    "en": "The Guangdong Provincial People's Hospital-led Reti-Pioneer study uses the HUSTVL Vim-small+ pretrained checkpoint as one of three frozen visual backbones (with Swin Transformer and RETFound) for retinal screening of six endocrine and metabolic disorders. The complete system was developed on 107,730 fundus photographs and evaluated in a prospective silent trial of 1,017 participants and a clinical pilot of 606 participants.",
+    "zh": "广东省人民医院牵头的 Reti-Pioneer 研究直接复用 HUSTVL 的 Vim-small+ 预训练权重，与 Swin Transformer、RETFound 共同作为三个冻结的视觉骨干网络，用于眼底图像筛查六种内分泌及代谢疾病。整个系统基于 107,730 张眼底照片开发，并完成了 1,017 人的前瞻性静默试验和 606 人的临床试点。",
+    "sources": [
+      [
+        "Nature Medicine paper (2026)",
+        "Nature Medicine 原论文（2026）",
+        "https://doi.org/10.1038/s41591-026-04359-w"
+      ],
+      [
+        "Extended Data Fig. 1: three frozen backbones",
+        "扩展数据图 1：三个冻结骨干网络",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13375548/pdf/#page=14"
+      ],
+      [
+        "Model implementation: Vim-small+ checkpoint",
+        "模型代码：加载 Vim-small+ 权重",
+        "https://github.com/lyhyl/Reti-Pioneer/blob/c22cb4cbe98dcef5f54b8c59a01fa592001862d1/model/base.py#L249-L261"
+      ],
+      [
+        "Screening inference code",
+        "疾病筛查推理代码",
+        "https://github.com/lyhyl/Reti-Pioneer/blob/c22cb4cbe98dcef5f54b8c59a01fa592001862d1/inference.py#L106-L119"
+      ],
+      [
+        "HUSTVL original checkpoint",
+        "HUSTVL 原始预训练权重",
+        "https://huggingface.co/hustvl/Vim-small-midclstok/blob/c1efc7189294f3894aa50cb21692124ae173adaf/vim_s_midclstok_ft_81p6acc.pth"
+      ]
+    ],
+    "media": {
+      "headline": "Nature Medicine",
+      "sub": "2026 · Retinal disease screening"
+    }
+  },
+  {
+    "group": 2,
     "project": "GenDSA-V2",
     "venue": "Nature Medicine 2026",
     "org": "Clinical research partners · Neusoft Medical Systems",

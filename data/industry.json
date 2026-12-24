@@ -1177,6 +1177,40 @@
   },
   {
     "group": 1,
+    "project": "VA-VAE",
+    "venue": "CVPR 2025",
+    "org": "MIT · Generative AI Course 6.S184",
+    "en": "MIT’s 2026 course notes, Introduction to Flow Matching and Diffusion Models, reproduce the rFID–gFID trade-off plot from the VA-VAE paper (Appendix D, Fig. 22, ref. 51) to explain how latent autoencoders and generative models divide the work of reconstruction and generation.",
+    "zh": "MIT 2026 年生成式 AI 课程 6.S184 的正式讲义《Introduction to Flow Matching and Diffusion Models》直接采用 VA-VAE 原论文的 rFID–gFID 权衡图（附录 D，图 22，参考文献 51），阐释潜空间自编码器与生成模型在重建和生成之间的分工。",
+    "sources": [
+      [
+        "MIT 2026 course website",
+        "MIT 2026 课程官网",
+        "https://diffusion.csail.mit.edu/2026/"
+      ],
+      [
+        "Course notes (p. 82, Fig. 22; ref. 51)",
+        "正式课程讲义（第 82 页图 22，参考文献 51）",
+        "https://diffusion.csail.mit.edu/2026/docs/lecture_notes.pdf#page=82"
+      ],
+      [
+        "Appendix D, Fig. 22 (arXiv v3)",
+        "附录 D 图 22（arXiv v3）",
+        "https://arxiv.org/html/2506.02070v3#A4.F22"
+      ],
+      [
+        "VA-VAE original paper",
+        "VA-VAE 原论文",
+        "https://arxiv.org/abs/2501.01423"
+      ]
+    ],
+    "media": {
+      "headline": "MIT 6.S184",
+      "sub": "2026 · Course notes · Fig. 22"
+    }
+  },
+  {
+    "group": 1,
     "project": "ByteTrack",
     "venue": "ECCV 2022",
     "org": "Ma et al. · Cell",

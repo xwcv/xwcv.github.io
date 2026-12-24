@@ -104,7 +104,7 @@ IMPACT_GROUPS = [
     ("Industry research collaborations", "产业联合研发",
      "Joint research projects and publicly released code.", "联合研发项目与公开代码。"),
     ("Patent references", "专利技术参考",
-     "Technical approaches described in granted patent specifications.", "授权专利说明书中列明的技术方案。"),
+     "Technical references in granted patents and published patent applications.", "授权专利及公开专利申请中的技术参考。"),
 ]
 
 
@@ -198,3 +198,4 @@ def sync_chrome_and_sitemap(outputs, config, papers, projects):
         outputs[path] = source
     outputs["sitemap.xml"] = build_sitemap(outputs)
     return outputs
+

@@ -74,6 +74,40 @@
   },
   {
     "group": 1,
+    "project": "CCNet",
+    "venue": "ICCV 2019",
+    "org": "Johns Hopkins University · DeepAb",
+    "en": "In a 2022 Patterns study (Cell Press), Johns Hopkins researchers incorporated recurrent criss-cross attention (CCNet, ref. 42) into all six geometric prediction branches of DeepAb to capture long-range residue-pair dependencies in antibody structures. In an ablation on 92 benchmark targets, adding criss-cross attention on top of LSTM sequence features reduced the average CDR H3 loop RMSD by approximately 0.2 Å (Fig. S2A). DeepAb code and model weights are available through RosettaCommons.",
+    "zh": "约翰斯·霍普金斯大学研究人员在 Cell Press 旗下 Patterns 期刊（2022）发表的 DeepAb 抗体结构预测研究中，将 CCNet 的循环十字交叉注意力（参考文献 42）引入全部六个几何预测分支，建模远距离残基对之间的关联。在 92 个基准测试目标上的消融实验中，在 LSTM 序列特征基础上引入十字交叉注意力后，CDR H3 环平均结构预测 RMSD 进一步降低约 0.2 Å（图 S2A）。DeepAb 通过 RosettaCommons 发布代码和模型。",
+    "sources": [
+      [
+        "Patterns 2022 original article",
+        "Patterns 2022 原论文",
+        "https://doi.org/10.1016/j.patter.2021.100406"
+      ],
+      [
+        "Ablation and attention (Fig. S2A; article p. 5)",
+        "消融实验与注意力分析（图 S2A；正文第 5 页）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8848015/pdf/#page=6"
+      ],
+      [
+        "RCCA architecture (article p. 9)",
+        "RCCA 网络结构（正文第 9 页）",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8848015/pdf/#page=10"
+      ],
+      [
+        "DeepAb official code",
+        "DeepAb 官方代码",
+        "https://github.com/RosettaCommons/DeepAb"
+      ]
+    ],
+    "media": {
+      "headline": "−0.2 Å",
+      "sub": "Patterns 2022 · H3 RMSD"
+    }
+  },
+  {
+    "group": 1,
     "project": "InfiniteVL",
     "venue": "NeurIPS 2026",
     "org": "Ant Group · Shanghai Jiao Tong University",

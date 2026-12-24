@@ -7,7 +7,7 @@
 .impact-total{display:flex;min-width:108px;flex-direction:column;justify-content:center;gap:2px}
 .impact-total strong{font-size:34px;line-height:1;color:var(--primary);font-variant-numeric:tabular-nums}
 .impact-total span{font-size:11px;color:var(--muted)}
-.impact-stats{flex:1;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.impact-stats{flex:1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
 .impact-stats a{padding:8px 9px;border:1px solid var(--border);border-radius:8px;text-decoration:none;color:var(--text-light);display:flex;flex-direction:column;gap:3px;min-width:0;overflow-wrap:anywhere}
 .impact-stats a:hover,.impact-feature:hover{border-color:var(--accent);background:var(--accent-soft)}
 .impact-stats strong{font-size:20px;line-height:1.15;color:var(--accent);font-variant-numeric:tabular-nums}

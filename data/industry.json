@@ -103,7 +103,7 @@
     }
   },
   {
-    "group": 1,
+    "group": 5,
     "project": "YOLO-World",
     "venue": "CVPR 2024",
     "org": "MIT · Computation Design Lab",
@@ -161,9 +161,9 @@
     }
   },
   {
-    "group": 1,
+    "group": 5,
     "project": "CCNet",
-    "venue": "ICCV 2019 / TPAMI 2023",
+    "venue": "ICCV 2019",
     "org": "UC Berkeley · BIOE 145/245",
     "en": "Amy X. Lu’s April 15, 2024 guest lecture for UC Berkeley BIOE 145/245 on AlphaFold explains axial attention in the context of evolutionary sequence modeling. Slide 29 identifies the original CCNet paper, alongside MSA Transformer; slides 30–31 explain row and column attention in Evoformer.",
     "zh": "加州大学伯克利分校 BIOE 145/245 课程 2024 年 4 月 15 日的 AlphaFold 专题讲义（Amy X. Lu 主讲），在第 29 页的 Axial attention: encoding evolution 中列出 CCNet 原论文与 MSA Transformer，随后第 30–31 页讲解 Evoformer 的行与列注意力。",
@@ -185,8 +185,8 @@
     }
   },
   {
-    "group": 1,
-    "project": "4DGS",
+    "group": 5,
+    "project": "4D Gaussian Splatting",
     "venue": "CVPR 2024",
     "org": "National University of Singapore · CP4282",
     "en": "The Gaussian Splatting lecture notes for NUS CP4282, authored by Ooi Wei Tsang, explain the 4D Gaussian Splatting method by Wu et al. in Unit 17. The notes describe the shared deformation field, six spatial and spatiotemporal feature planes, multiscale feature combination and the decoder, and link to the original paper.",
@@ -214,7 +214,7 @@
     }
   },
   {
-    "group": 1,
+    "group": 5,
     "project": "Vision Mamba",
     "venue": "ICML 2024",
     "org": "Dive into Deep Learning · Online textbook",
@@ -1627,7 +1627,7 @@
     }
   },
   {
-    "group": 1,
+    "group": 5,
     "project": "VA-VAE",
     "venue": "CVPR 2025",
     "org": "MIT · Generative AI Course 6.S184",
@@ -1812,6 +1812,102 @@
     "media": {
       "headline": "US12586215B2",
       "sub": "Ford · Vehicle pose"
+    }
+  },
+  {
+    "group": 5,
+    "project": "ByteTrack",
+    "venue": "ECCV 2022",
+    "org": "INRIA · 3IA Côte d’Azur",
+    "en": "The graduate visual computing lecture Object Tracking by François Brémond and Aniruddh Sikdar devotes slides 31–33 to ByteTrack, explaining the loss of occluded objects from low-confidence detection rejection, the high/low-confidence association strategy, two-stage matching pseudocode, and advantages and limitations.",
+    "zh": "INRIA / 3IA Côte d’Azur 的 François Brémond 与 Aniruddh Sikdar 编写的研究生视觉课程讲义《Object Tracking》第 31–33 页专题讲解 ByteTrack：低置信度检测被过滤导致遮挡目标丢失、高低置信度分组关联、两阶段匹配算法伪代码及优缺点。",
+    "sources": [
+      [
+        "Object Tracking lecture slides (pp. 31–33)",
+        "Object Tracking 课程讲义第 31–33 页",
+        "https://www-sop.inria.fr/members/Francois.Bremond/MSclass/deepLearningWinterSchool27/UCA_master/slides_win20/Tracking-stars.pdf#page=31"
+      ]
+    ],
+    "media": {
+      "headline": "INRIA / 3IA",
+      "sub": "Object Tracking · pp. 31–33"
+    }
+  },
+  {
+    "group": 5,
+    "project": "FairMOT",
+    "venue": "IJCV 2021",
+    "org": "INRIA · 3IA Côte d’Azur",
+    "en": "The same graduate Object Tracking lecture devotes slides 40–41 to FairMOT, identifying the original paper, explaining the competing detection and re-identification objectives and anchor-free design, and showing the network architecture.",
+    "zh": "同一研究生课程讲义《Object Tracking》第 40–41 页专题介绍 FairMOT，引用原论文，解析目标检测与重识别之间的竞争关系、无锚框设计，并展示网络架构。",
+    "sources": [
+      [
+        "Object Tracking lecture slides (pp. 40–41)",
+        "Object Tracking 课程讲义第 40–41 页",
+        "https://www-sop.inria.fr/members/Francois.Bremond/MSclass/deepLearningWinterSchool27/UCA_master/slides_win20/Tracking-stars.pdf#page=40"
+      ]
+    ],
+    "media": {
+      "headline": "INRIA / 3IA",
+      "sub": "Object Tracking · pp. 40–41"
+    }
+  },
+  {
+    "group": 5,
+    "project": "4D Gaussian Splatting",
+    "venue": "CVPR 2024",
+    "org": "University of Pennsylvania · CIS 6280",
+    "en": "In the Fall 2026 CIS 6280 World Models course, Jiatao Gu explains 4D Gaussian Splatting as a dynamic 3D representation in Lectures 15 and 16. Lecture 15 (slide 49) diagrams time-conditioned Gaussian deformation and rendering, displaying 4D-GS and TiNeuVox examples annotated 30 FPS and 1 FPS; Lecture 16 (slide 31) distinguishes fitting recorded dynamic scenes from action-conditioned prediction.",
+    "zh": "宾夕法尼亚大学 2026 年秋季 CIS 6280《World Models》课程中，Jiatao Gu 在第 15、16 讲讲解 4D Gaussian Splatting。第 15 讲第 49 页图示时间条件高斯形变与渲染，并用标注为 30 FPS 和 1 FPS 的 4D-GS 与 TiNeuVox 实例展示对比；第 16 讲第 31 页进一步区分动态场景拟合与动作条件预测。",
+    "sources": [
+      [
+        "CIS 6280 course materials",
+        "CIS 6280 课程网站",
+        "https://jiataogu.me/cis6280-world-models/"
+      ],
+      [
+        "Lecture 15, p. 49",
+        "第 15 讲第 49 页",
+        "https://jiataogu.me/cis6280-world-models/lectures/lecture-15-3d-4d-representations.pdf#page=49"
+      ],
+      [
+        "Lecture 16, p. 31",
+        "第 16 讲第 31 页",
+        "https://jiataogu.me/cis6280-world-models/lectures/lecture-16-learning-3d-4d-world-models.pdf#page=31"
+      ]
+    ],
+    "media": {
+      "headline": "UPenn CIS 6280",
+      "sub": "Fall 2026 · 3D & 4D World Models"
+    }
+  },
+  {
+    "group": 5,
+    "project": "TiNeuVox",
+    "venue": "SIGGRAPH Asia 2022",
+    "org": "University of Pennsylvania · CIS 6280",
+    "en": "Lecture 15 of the Fall 2026 CIS 6280 World Models course uses TiNeuVox alongside 4D Gaussian Splatting to teach dynamic 3D scene representation. Slide 49 compares their rendered examples and annotates TiNeuVox at 1 FPS and 4D-GS at 30 FPS, illustrating the development of dynamic-scene rendering.",
+    "zh": "宾夕法尼亚大学 2026 年秋季 CIS 6280《World Models》课程第 15 讲将 TiNeuVox 与 4D Gaussian Splatting 一起用于动态三维场景表征教学。第 49 页对比两种方法的渲染结果，分别标注 TiNeuVox 为 1 FPS、4D-GS 为 30 FPS，展示动态场景渲染方法的发展。",
+    "sources": [
+      [
+        "CIS 6280 course materials",
+        "CIS 6280 课程网站",
+        "https://jiataogu.me/cis6280-world-models/"
+      ],
+      [
+        "Lecture 15, p. 49",
+        "第 15 讲第 49 页",
+        "https://jiataogu.me/cis6280-world-models/lectures/lecture-15-3d-4d-representations.pdf#page=49"
+      ],
+      [
+        "TiNeuVox original paper",
+        "TiNeuVox 原论文",
+        "https://arxiv.org/abs/2205.15285"
+      ]
+    ],
+    "media": {
+      "headline": "UPenn CIS 6280",
+      "sub": "Fall 2026 · Lecture 15"
     }
   }
 ]

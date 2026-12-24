@@ -41,13 +41,13 @@
 <h1>Research Impact</h1>
 <p>Selected examples of how research by my collaborators and me is used in industry, open-source engineering, scientific and clinical research, alongside publicly documented joint research and patent references. Each entry links to its original sources.</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>72</strong><span>Documented cases</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>77</strong><span>Documented cases</span></div>
 <div class="impact-stats" aria-label="Browse by evidence type">
-<a href="#impact-0"><strong>14</strong><span>Product &amp; model integrations</span></a>
-<a href="#impact-1"><strong>32</strong><span>Engineering &amp; research applications</span></a>
+<a href="#impact-0"><strong>15</strong><span>Product &amp; model integrations</span></a>
+<a href="#impact-1"><strong>34</strong><span>Engineering &amp; research applications</span></a>
 <a href="#impact-2"><strong>2</strong><span>Clinical translation</span></a>
 <a href="#impact-3"><strong>4</strong><span>Industry research collaborations</span></a>
-<a href="#impact-4"><strong>9</strong><span>Patent references</span></a>
+<a href="#impact-4"><strong>11</strong><span>Patent references</span></a>
 <a href="#impact-5"><strong>11</strong><span>Textbooks &amp; course materials</span></a>
 </div></div>
 </header>
@@ -57,7 +57,17 @@
 <a class="impact-feature" href="#case-26bf2e265cfd"><span>Huawei Ascend</span><strong>Ascend 950 · MapTRv2</strong><small>Five adapted driving models <span aria-hidden="true">↘</span></small></a>
 <a class="impact-feature" href="#case-84009ea219e9"><span>Microsoft Research</span><strong>LLM2CLIP · EVA-02</strong><small>AAAI 2026 Outstanding Paper <span aria-hidden="true">↘</span></small></a>
 </div></aside>
-<section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><div class="impact-section-head"><h2 id="impact-heading-0">Product &amp; model integrations</h2><span>14</span></div><p>Publicly documented use in a released product or model.</p><div class="impact-grid">
+<section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><div class="impact-section-head"><h2 id="impact-heading-0">Product &amp; model integrations</h2><span>15</span></div><p>Publicly documented use in a released product or model.</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-2fe5aa18857c">
+<div class="impact-card-title"><h3>Hugging Face · Transformers</h3>
+<div class="impact-project">YOLOS</div>
+<span class="impact-venue">NeurIPS 2021</span></div>
+<div class="impact-evidence-visual"><strong>Transformers</strong><span>Native architecture · AutoModel · ONNX</span></div>
+</div>
+<p>Hugging Face Transformers integrated YOLOS as a native model architecture in May 2022. Its official implementation and documentation expose YolosConfig, YolosImageProcessor and YolosForObjectDetection, with Pipeline and AutoModelForObjectDetection examples using HUSTVL checkpoints and support for fine-tuning on custom datasets. The Optimum ONNX integration additionally lists YOLOS among supported export architectures.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://huggingface.co/docs/transformers/main/model_doc/yolos">Transformers official YOLOS architecture documentation <span aria-hidden="true">↗</span></a><a href="https://github.com/huggingface/transformers/blob/6629d716b5f4490320184b0e8190fb780f38852f/docs/source/en/model_doc/yolos.md#L16-L128">Original integration documentation (pinned) <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/docs/optimum-onnx/en/onnx/overview">Optimum ONNX supported architectures <span aria-hidden="true">↗</span></a></div>
+</article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-65ef95024a5c">
 <div class="impact-card-title"><h3>Google DeepMind · AlphaFold 2</h3>
@@ -199,7 +209,27 @@
 <div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope model card <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope international model card <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">Original research project <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">Engineering &amp; research applications</h2><span>32</span></div><p>Documented integrations in developer tools, model libraries, reference pipelines and independent scientific studies.</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">Engineering &amp; research applications</h2><span>34</span></div><p>Documented integrations in developer tools, model libraries, reference pipelines and independent scientific studies.</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-5e45d65fc3a5">
+<div class="impact-card-title"><h3>Apple · Core AI Models</h3>
+<div class="impact-project">YOLOS</div>
+<span class="impact-venue">NeurIPS 2021</span></div>
+<div class="impact-evidence-visual"><strong>Apple Core AI</strong><span>iOS &amp; macOS · YOLOS-Tiny / Base</span></div>
+</div>
+<p>Apple&#x27;s official Core AI Models repository provides a dedicated YOLOS on-device object detection export and inference recipe. It supports HUSTVL&#x27;s YOLOS-Tiny (6.5M parameters) and YOLOS-Base (127M; the default), float16/bfloat16/float32 export, and optional dynamic input shapes including batch sizes 1–64. The documentation provides Swift CoreAIObjectDetector examples for iOS and macOS applications and a macOS command-line runner.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/apple/coreai-models/blob/14b40fd98a998f275e00d8f9027e36d6adf9c08d/models/yolo/README.md#L1-L80">Apple Core AI official YOLOS export and inference guide (pinned) <span aria-hidden="true">↗</span></a><a href="https://github.com/apple/coreai-models">Apple Core AI Models repository <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-a3dafd969f80">
+<div class="impact-card-title"><h3>Five AI · Bosch Group</h3>
+<div class="impact-project">QueryInst</div>
+<span class="impact-venue">ICCV 2021</span></div>
+<div class="impact-evidence-visual"><strong>59.0 AP</strong><span>Five AI MoCaE · COCO test-dev</span></div>
+</div>
+<p>Five AI, a Bosch company, adopts the official Swin-L QueryInst implementation as one of three expert detectors in its MoCaE research, alongside YOLOv7 and ATSS with Dynamic Head. The three-expert calibrated ensemble reaches 59.0 AP on COCO test-dev versus 56.6 for the strongest individual detector (QueryInst alone: 55.7). Five AI&#x27;s US patent application US20260289982A1 describes the same combination and the use of the official QueryInst repository (Table 4 and Further Details).</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://arxiv.org/html/2309.14976v3">Five AI MoCaE paper (Table 6, Appendix B.1) <span aria-hidden="true">↗</span></a><a href="https://github.com/fiveai/MoCaE/tree/10048aa0adfb61cd0064a74c821764abdc6f9ad6">Five AI official code (pinned) <span aria-hidden="true">↗</span></a><a href="https://patents.google.com/patent/US20260289982A1/en">US published patent application (Table 4 and model details) <span aria-hidden="true">↗</span></a><a href="https://www.bosch.co.uk/press/2026/five-ai-press-release/">Bosch official affiliation confirmation <span aria-hidden="true">↗</span></a></div>
+</article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-4e65ee3fc187">
 <div class="impact-card-title"><h3>ETH Zürich · University of Bologna · KU Leuven · IDSIA</h3>
@@ -585,7 +615,27 @@
 <div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://hustvl.github.io/Moebius/">Project and affiliations <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/Moebius">Code <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-4" aria-labelledby="impact-heading-4"><div class="impact-section-head"><h2 id="impact-heading-4">Patent references</h2><span>9</span></div><p>Technical references in granted patents and published patent applications.</p><div class="impact-grid">
+<section class="impact-section" id="impact-4" aria-labelledby="impact-heading-4"><div class="impact-section-head"><h2 id="impact-heading-4">Patent references</h2><span>11</span></div><p>Technical references in granted patents and published patent applications.</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-49dd01a2f6a6">
+<div class="impact-card-title"><h3>Canva · Design Element Grouping</h3>
+<div class="impact-project">YOLOS</div>
+<span class="impact-venue">NeurIPS 2021</span></div>
+<div class="impact-evidence-visual"><strong>Canva</strong><span>US20250335656A1 · Design elements</span></div>
+</div>
+<p>Canva&#x27;s published US patent application US20250335656A1 (October 2025) names YOLOS as an example architecture for a trained vision-transformer detector that identifies and classifies groups of elements in design images. The specification describes training with raster images, annotated regions and element-group types, and gives example model-training hyperparameters. Its Australian counterpart AU2024202684A1 belongs to the same patent family.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://patents.google.com/patent/US20250335656A1/en#:~:text=the%20trained%20machine%20learning%20model%20may%20be%20based">US published patent application (YOLOS training embodiment) <span aria-hidden="true">↗</span></a><a href="https://patents.google.com/patent/AU2024202684A1/en">Australian patent application (same family) <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-0eae69dabe33">
+<div class="impact-card-title"><h3>STMicroelectronics · BAViT</h3>
+<div class="impact-project">YOLOS</div>
+<span class="impact-venue">NeurIPS 2021</span></div>
+<div class="impact-evidence-visual"><strong>25.63%</strong><span>Token reduction · Claims 5 &amp; 14</span></div>
+</div>
+<p>STMicroelectronics&#x27; US published patent application US20260087793A1 (March 2026) expressly identifies YOLOS in claims 5 and 14. The embodiment in Figure 4 and Section 3.5 integrates a two-layer background-aware ViT with YOLOS-Tiny, modifying the detector to skip background-token computation. Table 2 reports that, at 35% sparsity after 30 epochs of fine-tuning, total token count including preprocessing is reduced by 25.63%, with COCO mAP of 26.6 (28.8 without pruning).</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://patents.google.com/patent/US20260087793A1/en">US published patent application (Fig. 4, §§3.5, 4.2, Table 2, claims 5 and 14) <span aria-hidden="true">↗</span></a><a href="https://patents.google.com/patent/EP4715753A1/en">European patent application (same family) <span aria-hidden="true">↗</span></a></div>
+</article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-b67b1569e123">
 <div class="impact-card-title"><h3>Mercedes-Benz Group AG</h3>

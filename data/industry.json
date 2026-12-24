@@ -1,5 +1,140 @@
 [
   {
+    "group": 1,
+    "project": "YOLOS",
+    "venue": "NeurIPS 2021",
+    "org": "Apple · Core AI Models",
+    "en": "Apple's official Core AI Models repository provides a dedicated YOLOS on-device object detection export and inference recipe. It supports HUSTVL's YOLOS-Tiny (6.5M parameters) and YOLOS-Base (127M; the default), float16/bfloat16/float32 export, and optional dynamic input shapes including batch sizes 1–64. The documentation provides Swift CoreAIObjectDetector examples for iOS and macOS applications and a macOS command-line runner.",
+    "zh": "苹果官方 Core AI Models 仓库提供 YOLOS 端侧目标检测的专用导出与推理方案，支持 HUSTVL 的 YOLOS-Tiny（650 万参数）和 YOLOS-Base（1.27 亿参数，默认模型），支持 float16/bfloat16/float32 导出及 batch 1–64 的动态输入形状。官方文档给出了 iOS、macOS 应用中的 Swift CoreAIObjectDetector 调用和 Mac 命令行推理示例。",
+    "sources": [
+      [
+        "Apple Core AI official YOLOS export and inference guide (pinned)",
+        "Apple Core AI 官方 YOLOS 导出与推理文档（固定版本）",
+        "https://github.com/apple/coreai-models/blob/14b40fd98a998f275e00d8f9027e36d6adf9c08d/models/yolo/README.md#L1-L80"
+      ],
+      [
+        "Apple Core AI Models repository",
+        "Apple Core AI Models 官方仓库",
+        "https://github.com/apple/coreai-models"
+      ]
+    ],
+    "media": {
+      "headline": "Apple Core AI",
+      "sub": "iOS & macOS · YOLOS-Tiny / Base"
+    }
+  },
+  {
+    "group": 0,
+    "project": "YOLOS",
+    "venue": "NeurIPS 2021",
+    "org": "Hugging Face · Transformers",
+    "en": "Hugging Face Transformers integrated YOLOS as a native model architecture in May 2022. Its official implementation and documentation expose YolosConfig, YolosImageProcessor and YolosForObjectDetection, with Pipeline and AutoModelForObjectDetection examples using HUSTVL checkpoints and support for fine-tuning on custom datasets. The Optimum ONNX integration additionally lists YOLOS among supported export architectures.",
+    "zh": "Hugging Face Transformers 于 2022 年 5 月正式集成 YOLOS 模型架构，提供 YolosConfig、YolosImageProcessor 和 YolosForObjectDetection 等原生接口，以及基于 HUSTVL 权重的 Pipeline、AutoModelForObjectDetection 推理示例和自定义数据微调支持。Optimum ONNX 官方支持清单还收录了 YOLOS 的模型导出架构。",
+    "sources": [
+      [
+        "Transformers official YOLOS architecture documentation",
+        "Transformers 官方 YOLOS 架构文档",
+        "https://huggingface.co/docs/transformers/main/model_doc/yolos"
+      ],
+      [
+        "Original integration documentation (pinned)",
+        "官方集成文档（固定版本）",
+        "https://github.com/huggingface/transformers/blob/6629d716b5f4490320184b0e8190fb780f38852f/docs/source/en/model_doc/yolos.md#L16-L128"
+      ],
+      [
+        "Optimum ONNX supported architectures",
+        "Optimum ONNX 支持架构清单",
+        "https://huggingface.co/docs/optimum-onnx/en/onnx/overview"
+      ]
+    ],
+    "media": {
+      "headline": "Transformers",
+      "sub": "Native architecture · AutoModel · ONNX"
+    }
+  },
+  {
+    "group": 4,
+    "project": "YOLOS",
+    "venue": "NeurIPS 2021",
+    "org": "Canva · Design Element Grouping",
+    "en": "Canva's published US patent application US20250335656A1 (October 2025) names YOLOS as an example architecture for a trained vision-transformer detector that identifies and classifies groups of elements in design images. The specification describes training with raster images, annotated regions and element-group types, and gives example model-training hyperparameters. Its Australian counterpart AU2024202684A1 belongs to the same patent family.",
+    "zh": "Canva 于 2025 年 10 月公开的美国专利申请 US20250335656A1，在自动识别并分类设计图像中的元素组的具体实施方案中，将 YOLOS 明确列为视觉 Transformer 检测模型的可选架构。说明书进一步描述设计栅格图像、区域及元素组类型标注组成的训练数据，并给出训练超参数示例。同族澳大利亚申请为 AU2024202684A1。",
+    "sources": [
+      [
+        "US published patent application (YOLOS training embodiment)",
+        "美国公开专利申请（YOLOS 训练实施方案）",
+        "https://patents.google.com/patent/US20250335656A1/en#:~:text=the%20trained%20machine%20learning%20model%20may%20be%20based"
+      ],
+      [
+        "Australian patent application (same family)",
+        "澳大利亚公开专利申请（同族）",
+        "https://patents.google.com/patent/AU2024202684A1/en"
+      ]
+    ],
+    "media": {
+      "headline": "Canva",
+      "sub": "US20250335656A1 · Design elements"
+    }
+  },
+  {
+    "group": 1,
+    "project": "QueryInst",
+    "venue": "ICCV 2021",
+    "org": "Five AI · Bosch Group",
+    "en": "Five AI, a Bosch company, adopts the official Swin-L QueryInst implementation as one of three expert detectors in its MoCaE research, alongside YOLOv7 and ATSS with Dynamic Head. The three-expert calibrated ensemble reaches 59.0 AP on COCO test-dev versus 56.6 for the strongest individual detector (QueryInst alone: 55.7). Five AI's US patent application US20260289982A1 describes the same combination and the use of the official QueryInst repository (Table 4 and Further Details).",
+    "zh": "博世集团旗下 Five AI 在 MoCaE 研究中直接采用官方 Swin-L QueryInst 实现，并与 YOLOv7、ATSS Dynamic Head 组成三个专家检测器。经校准的三专家集成在 COCO test-dev 上达到 59.0 AP，超过最优单模型的 56.6 AP（QueryInst 单独为 55.7 AP）。Five AI 的美国公开专利申请 US20260289982A1 也明确披露该组合及 QueryInst 官方代码的使用（表 4 与模型细节）。",
+    "sources": [
+      [
+        "Five AI MoCaE paper (Table 6, Appendix B.1)",
+        "Five AI MoCaE 论文（表 6、附录 B.1）",
+        "https://arxiv.org/html/2309.14976v3"
+      ],
+      [
+        "Five AI official code (pinned)",
+        "Five AI 官方代码（固定版本）",
+        "https://github.com/fiveai/MoCaE/tree/10048aa0adfb61cd0064a74c821764abdc6f9ad6"
+      ],
+      [
+        "US published patent application (Table 4 and model details)",
+        "美国公开专利申请（表 4 及模型细节）",
+        "https://patents.google.com/patent/US20260289982A1/en"
+      ],
+      [
+        "Bosch official affiliation confirmation",
+        "博世官方确认 Five AI 的集团归属",
+        "https://www.bosch.co.uk/press/2026/five-ai-press-release/"
+      ]
+    ],
+    "media": {
+      "headline": "59.0 AP",
+      "sub": "Five AI MoCaE · COCO test-dev"
+    }
+  },
+  {
+    "group": 4,
+    "project": "YOLOS",
+    "venue": "NeurIPS 2021",
+    "org": "STMicroelectronics · BAViT",
+    "en": "STMicroelectronics' US published patent application US20260087793A1 (March 2026) expressly identifies YOLOS in claims 5 and 14. The embodiment in Figure 4 and Section 3.5 integrates a two-layer background-aware ViT with YOLOS-Tiny, modifying the detector to skip background-token computation. Table 2 reports that, at 35% sparsity after 30 epochs of fine-tuning, total token count including preprocessing is reduced by 25.63%, with COCO mAP of 26.6 (28.8 without pruning).",
+    "zh": "意法半导体（STMicroelectronics）2026 年 3 月公开的美国专利申请 US20260087793A1，在权利要求 5 和 14 中明确点名 YOLOS。图 4 与第 3.5 节的实施例将两层背景感知 ViT（BAViT）与 YOLOS-Tiny 结合，并改造检测模型以跳过背景 token 计算。表 2 报告：35% 稀疏度、微调 30 个 epoch 后，计入预处理开销的总 token 数减少 25.63%，COCO mAP 为 26.6（不剪枝时为 28.8）。",
+    "sources": [
+      [
+        "US published patent application (Fig. 4, §§3.5, 4.2, Table 2, claims 5 and 14)",
+        "美国公开专利申请（图 4、第 3.5/4.2 节、表 2、权利要求 5/14）",
+        "https://patents.google.com/patent/US20260087793A1/en"
+      ],
+      [
+        "European patent application (same family)",
+        "欧洲公开专利申请（同族）",
+        "https://patents.google.com/patent/EP4715753A1/en"
+      ]
+    ],
+    "media": {
+      "headline": "25.63%",
+      "sub": "Token reduction · Claims 5 & 14"
+    }
+  },
+  {
     "group": 0,
     "project": "CCNet",
     "venue": "ICCV 2019",

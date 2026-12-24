@@ -4,8 +4,8 @@
     "project": "CCNet",
     "venue": "ICCV 2019",
     "org": "Google DeepMind · AlphaFold 2",
-    "en": "AlphaFold 2 adopts axial attention and explicitly credits CCNet (ref. 31) for this attention mechanism in its 2021 Nature paper, demonstrating the cross-disciplinary impact of criss-cross attention.",
-    "zh": "AlphaFold 2 采用轴向注意力，并在 2021 年 Nature 原论文的方法描述中明确引用 CCNet（参考文献 31）作为该注意力机制的来源，体现了十字交叉注意力的跨领域影响。",
+    "en": "In its 2021 Nature paper, AlphaFold 2 explicitly cites CCNet (ref. 31) for axial attention in the Evoformer pair representation, adding a logit bias from the third edge of the triangle (Fig. 3c).",
+    "zh": "AlphaFold 2 在 2021 年 Nature 原论文中明确引用 CCNet（参考文献 31），在 Evoformer 成对表征的轴向注意力中加入来自三角形第三条边的 logit 偏置（图 3c）。",
     "sources": [
       [
         "AlphaFold original Nature paper (ref. 31)",
@@ -29,8 +29,8 @@
     "project": "ByteTrack",
     "venue": "ECCV 2022",
     "org": "Google Cloud · Vertex AI",
-    "en": "Google Cloud officially lists ByteTrack Video Object Tracking in Vertex AI Model Garden, with a model card and a Colab entry for batch video predictions.",
-    "zh": "Google Cloud 将 ByteTrack Video Object Tracking 正式收录于 Vertex AI Model Garden 官方模型目录，并提供模型卡片和 Colab 入口，支持视频批量预测。",
+    "en": "Google Cloud lists ByteTrack Video Object Tracking among the open-source models supported by Vertex AI Model Garden’s tuning or serving recipes, with a model card and a Colab entry for batch video predictions.",
+    "zh": "Google Cloud 将 ByteTrack Video Object Tracking 列入 Vertex AI Model Garden 支持开源调优或服务方案的模型目录，并提供模型卡片和 Colab 入口，支持视频批量预测。",
     "sources": [
       [
         "Google Cloud official model catalog",
@@ -73,7 +73,7 @@
     }
   },
   {
-    "group": 0,
+    "group": 1,
     "project": "MapTRv2",
     "venue": "IJCV 2025",
     "org": "Samsung Advanced Institute of Technology",
@@ -97,7 +97,7 @@
     }
   },
   {
-    "group": 0,
+    "group": 1,
     "project": "MapTR",
     "venue": "ICLR 2023",
     "org": "Black Sesame Technologies · NTU",
@@ -294,30 +294,6 @@
   },
   {
     "group": 1,
-    "project": "MapTR",
-    "venue": "ICLR 2023",
-    "org": "CCDC 2026 · In-vehicle validation",
-    "en": "A CCDC 2026 study reports deploying a MapTR-based lane detection model on Huawei’s MDC610 automotive computing platform. Its PyTorch-to-ONNX-to-OM workflow addresses Ascend operator compatibility and mixed-precision computation; road-scene experiments and in-vehicle tests report accuracy comparable to the original PyTorch model.",
-    "zh": "CCDC 2026 一项研究报告了基于 MapTR 的车道线检测模型在华为 MDC610 车载计算平台上的部署。研究构建 PyTorch 到 ONNX 再到 OM 的转换流程，解决昇腾算子兼容与混合精度计算问题；道路场景实验和实车测试报告精度与原 PyTorch 模型相当。",
-    "sources": [
-      [
-        "IEEE CCDC 2026 paper and abstract",
-        "IEEE CCDC 2026 论文与摘要",
-        "https://ieeexplore.ieee.org/abstract/document/11560439"
-      ],
-      [
-        "Publication DOI",
-        "论文 DOI",
-        "https://doi.org/10.1109/CCDC69976.2026.11560439"
-      ]
-    ],
-    "media": {
-      "headline": "MDC610",
-      "sub": "In-vehicle tests · CCDC 2026"
-    }
-  },
-  {
-    "group": 1,
     "project": "MapTR · MapTRv2 · DiffusionDrive · VAD · Senna",
     "venue": "ICLR 2023 · IJCV 2025 · CVPR 2025 · ICCV 2023 · IJCV 2026",
     "org": "Huawei Ascend · Driving SDK",
@@ -441,8 +417,8 @@
     ],
     "media": {
       "src": "res/proj/fairmot.jpg",
-      "en": "ByteTrack research illustration",
-      "zh": "ByteTrack 原研究示意图"
+      "en": "FairMOT research illustration",
+      "zh": "FairMOT 原研究示意图"
     }
   },
   {
@@ -939,8 +915,8 @@
     "project": "ByteTrack",
     "venue": "ECCV 2022",
     "org": "Intel · OpenVINO Model Server",
-    "en": "OpenVINO Model Server includes an official preview demo that pairs YOLOX-Tiny with ByteTrack for multi-object tracking on video and RTSP streams. The MediaPipe graph, tracking code, and Python client are part of the merged reference implementation.",
-    "zh": "Intel OpenVINO Model Server 的官方预览示例将 YOLOX-Tiny 与 ByteTrack 结合，用于视频及 RTSP 流的多目标跟踪。已合入主分支的参考实现包含 MediaPipe 图、跟踪代码及 Python 客户端。",
+    "en": "OpenVINO Model Server includes a preview reference demo that pairs YOLOX-Tiny with ByteTrack for video and RTSP streams. The MediaPipe graph, tracking code and Python client were contributed through Google Summer of Code 2026 and merged into the official repository.",
+    "zh": "Intel OpenVINO Model Server 收录了将 YOLOX-Tiny 与 ByteTrack 结合的视频及 RTSP 流多目标跟踪预览示例。该 MediaPipe 图、跟踪代码及 Python 客户端由 Google Summer of Code 2026 项目贡献，并已合入官方仓库。",
     "sources": [
       [
         "OpenVINO official demo index",
@@ -1165,8 +1141,8 @@
     "project": "ByteTrack",
     "venue": "ECCV 2022",
     "org": "Ma et al. · Cell",
-    "en": "In a Cell study on ErbB receptor dynamics, Ma et al. use Piscis to detect and localize fluorescent particles, then ByteTrack to link the detections across frames into single-particle trajectories (STAR Methods, ref. 126).",
-    "zh": "Ma 等在 Cell 正刊的 ErbB 受体动力学研究中，用 Piscis 检测和定位荧光颗粒，再用 ByteTrack 跨帧关联检测结果，生成单粒子轨迹（STAR Methods，参考文献 126）。",
+    "en": "In a Cell study on ErbB receptor dynamics, Ma et al. combine Piscis spot detection and localization with ByteTrack to generate single-particle trajectories for dimerization analysis (STAR Methods, ref. 122 in the published article).",
+    "zh": "Ma 等在 Cell 正刊的 ErbB 受体动力学研究中，结合 Piscis 荧光颗粒检测与定位和 ByteTrack 跨帧关联，生成用于受体二聚化分析的单粒子轨迹（正式发表版 STAR Methods，参考文献 122）。",
     "sources": [
       [
         "Cell paper",
@@ -1174,8 +1150,13 @@
         "https://doi.org/10.1016/j.cell.2026.04.010"
       ],
       [
-        "STAR Methods: single-particle tracking",
-        "STAR Methods：单粒子追踪",
+        "Published STAR Methods: single-particle tracking (ref. 122)",
+        "正式发表版 STAR Methods：单粒子追踪（参考文献 122）",
+        "https://www.sciencedirect.com/science/article/pii/S0092867426003995#:~:text=In%20addition%20to%20SLIMfast2"
+      ],
+      [
+        "Accepted manuscript (ref. 126)",
+        "接收稿（参考文献 126）",
         "https://pmc.ncbi.nlm.nih.gov/articles/PMC13195542/#S30"
       ]
     ],

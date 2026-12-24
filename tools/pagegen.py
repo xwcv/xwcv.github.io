@@ -105,6 +105,8 @@ IMPACT_GROUPS = [
      "Joint research projects and publicly released code.", "联合研发项目与公开代码。"),
     ("Patent references", "专利技术参考",
      "Technical references in granted patents and published patent applications.", "授权专利及公开专利申请中的技术参考。"),
+    ("Textbooks & course materials", "教材与课程讲义",
+     "Published textbooks, lecture notes and official university teaching resources that explain or teach the research.", "教材、课程讲义及高校官方教学资源中对研究成果的讲解或教学实践。"),
 ]
 
 

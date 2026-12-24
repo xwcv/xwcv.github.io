@@ -1909,5 +1909,58 @@
       "headline": "UPenn CIS 6280",
       "sub": "Fall 2026 · Lecture 15"
     }
+  },
+  {
+    "group": 5,
+    "project": "High Quality Object Linking",
+    "venue": "IEEE TPAMI 2020",
+    "org": "Janai et al. · Foundations and Trends in Robotics",
+    "en": "Janai, Güney, Behl and Geiger’s 2020 book Computer Vision for Autonomous Vehicles: Problems, Datasets and State of the Art discusses Tang et al.'s High Quality Object Linking in Section 6.2.4 (p. 74, ref. 641), explaining its object-linking approach and propagation of detection-box scores across video frames within the development of joint detection and tracking methods.",
+    "zh": "Janai、Güney、Behl 与 Andreas Geiger 于 2020 年出版的学术专著《Computer Vision for Autonomous Vehicles: Problems, Datasets and State of the Art》，在第 6.2.4 节（第 74 页，参考文献 641）介绍 High Quality Object Linking，将其目标链接及跨视频帧传播检测框置信度的方法纳入联合检测与跟踪技术发展脉络。",
+    "sources": [
+      [
+        "Published monograph (DOI)",
+        "正式出版专著（DOI）",
+        "https://doi.org/10.1561/0600000079"
+      ],
+      [
+        "Author edition (Section 6.2.4, p. 74)",
+        "作者公开版本（第 6.2.4 节，第 74 页）",
+        "https://www.cvlibs.net/publications/Janai2017ARXIV.pdf#page=74"
+      ],
+      [
+        "Original TPAMI paper",
+        "TPAMI 原论文",
+        "https://doi.org/10.1109/TPAMI.2019.2910529"
+      ]
+    ],
+    "media": {
+      "headline": "Foundations and Trends",
+      "sub": "2020 · Computer Vision for Autonomous Vehicles"
+    }
+  },
+  {
+    "group": 5,
+    "project": "Vision Mamba",
+    "venue": "ICML 2024",
+    "org": "KDD 2025 · Small Language Models Tutorial",
+    "en": "The official KDD 2025 tutorial A Tutorial of Small Language Models in the Era of Large Language Models: Architecture, Capabilities, and Trustworthiness (August 13, 2025) singles out Vim as a bidirectional Mamba architecture for generic vision and discusses its computational and memory efficiency as an alternative to vision Transformers (slide 54; physical PDF page 83).",
+    "zh": "KDD 2025 正式教程《A Tutorial of Small Language Models in the Era of Large Language Models: Architecture, Capabilities, and Trustworthiness》（2025 年 8 月 13 日）第 54 页（PDF 第 83 页）将 Vim 单独列为面向通用视觉任务的双向 Mamba 架构，并评价其作为 Vision Transformer 替代方案在计算量和内存方面的效率优势。",
+    "sources": [
+      [
+        "KDD 2025 tutorial website",
+        "KDD 2025 教程主页",
+        "https://fairyfali.github.io/kdd2025-tutorial/"
+      ],
+      [
+        "Tutorial slides (slide 54; PDF p. 83)",
+        "教程讲义第 54 页（PDF 第 83 页）",
+        "https://fairyfali.github.io/files/SLMs_Survey_Slides_for_KDD_Tutorial.pdf#page=83"
+      ]
+    ],
+    "media": {
+      "headline": "KDD 2025",
+      "sub": "Small Language Models tutorial · Slide 54"
+    }
   }
 ]

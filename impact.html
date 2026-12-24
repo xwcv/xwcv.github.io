@@ -41,10 +41,10 @@
 <h1>Research Impact</h1>
 <p>Selected examples of how research by my collaborators and me is used in industry, open-source engineering, scientific and clinical research, alongside publicly documented joint research and patent references. Each entry links to its original sources.</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>55</strong><span>Documented cases</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>57</strong><span>Documented cases</span></div>
 <div class="impact-stats" aria-label="Browse by evidence type">
-<a href="#impact-0"><strong>12</strong><span>Product &amp; model integrations</span></a>
-<a href="#impact-1"><strong>28</strong><span>Engineering &amp; research applications</span></a>
+<a href="#impact-0"><strong>13</strong><span>Product &amp; model integrations</span></a>
+<a href="#impact-1"><strong>29</strong><span>Engineering &amp; research applications</span></a>
 <a href="#impact-2"><strong>2</strong><span>Clinical translation</span></a>
 <a href="#impact-3"><strong>4</strong><span>Industry research collaborations</span></a>
 <a href="#impact-4"><strong>9</strong><span>Patent references</span></a>
@@ -56,7 +56,7 @@
 <a class="impact-feature" href="#case-26bf2e265cfd"><span>Huawei Ascend</span><strong>Ascend 950 · MapTRv2</strong><small>Five adapted driving models <span aria-hidden="true">↘</span></small></a>
 <a class="impact-feature" href="#case-84009ea219e9"><span>Microsoft Research</span><strong>LLM2CLIP · EVA-02</strong><small>AAAI 2026 Outstanding Paper <span aria-hidden="true">↘</span></small></a>
 </div></aside>
-<section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><div class="impact-section-head"><h2 id="impact-heading-0">Product &amp; model integrations</h2><span>12</span></div><p>Publicly documented use in a released product or model.</p><div class="impact-grid">
+<section class="impact-section" id="impact-0" aria-labelledby="impact-heading-0"><div class="impact-section-head"><h2 id="impact-heading-0">Product &amp; model integrations</h2><span>13</span></div><p>Publicly documented use in a released product or model.</p><div class="impact-grid">
 <article class="impact-card">
 <div class="impact-card-heading" id="case-65ef95024a5c">
 <div class="impact-card-title"><h3>Google DeepMind · AlphaFold 2</h3>
@@ -76,6 +76,16 @@
 </div>
 <p>Google Cloud lists ByteTrack Video Object Tracking among the open-source models supported by Vertex AI Model Garden’s tuning or serving recipes, with a model card and a Colab entry for batch video predictions.</p>
 <div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://docs.cloud.google.com/vertex-ai/generative-ai/docs/model-garden/available-models?hl=zh-cn">Google Cloud official model catalog <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-d34502422290">
+<div class="impact-card-title"><h3>NVIDIA Physical AI Data Factory</h3>
+<div class="impact-project">ByteTrack</div>
+<span class="impact-venue">ECCV 2022</span></div>
+<div class="impact-evidence-visual"><strong>PAIDF</strong><span>NGC v1.0.0 · RF-DETR + ByteTrack</span></div>
+</div>
+<p>NVIDIA’s PAIDF Auto Labeling pipeline includes RF-DETR + ByteTrack as a selectable detection-and-tracking backend (rfdetr-bytetrack). It generates video pseudo-labels with consistent object IDs for downstream physical-AI model training. NVIDIA distributes PAIDF Auto Labeling as a signed NGC container (v1.0.0).</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://catalog.ngc.nvidia.com/orgs/nvidia/-/containers/paidf-auto-labeling/-">NVIDIA NGC official container v1.0.0 <span aria-hidden="true">↗</span></a><a href="https://github.com/NVIDIA/cdf-auto-labeling/blob/main/docs/user-guide/services/detection-and-tracking.md#what-it-does">NVIDIA detection and tracking documentation <span aria-hidden="true">↗</span></a></div>
 </article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-84009ea219e9">
@@ -178,7 +188,17 @@
 <div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope model card <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope international model card <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">Original research project <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">Engineering &amp; research applications</h2><span>28</span></div><p>Documented integrations in developer tools, model libraries, reference pipelines and independent scientific studies.</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">Engineering &amp; research applications</h2><span>29</span></div><p>Documented integrations in developer tools, model libraries, reference pipelines and independent scientific studies.</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-1c6b5a97336a">
+<div class="impact-card-title"><h3>NVIDIA DRIVE · DL4AGX</h3>
+<div class="impact-project">VAD</div>
+<span class="impact-venue">ICCV 2023</span></div>
+<div class="impact-evidence-visual"><strong>90.2 ms</strong><span>DRIVE Orin · VAD-Tiny TensorRT</span></div>
+</div>
+<p>NVIDIA’s official DL4AGX autonomous-driving reference implementation adapts VAD-Tiny with its original HUSTVL checkpoint to TensorRT. It provides ONNX export, custom plugins, benchmarking and a C++ demonstration for DRIVE Orin. NVIDIA reports 90.2 ms inference latency on Orin (FP16 backbone, FP32 head; TensorRT 8.6.13.3).</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://github.com/NVIDIA/DL4AGX/blob/master/AV-Solutions/vad-trt/README.md">NVIDIA official VAD-TensorRT reference <span aria-hidden="true">↗</span></a><a href="https://github.com/NVIDIA/DL4AGX/blob/master/AV-Solutions/vad-trt/README.md#deployment-on-nvidia-drive-orin">DRIVE Orin deployment and demo <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/VAD">VAD original project <span aria-hidden="true">↗</span></a></div>
+</article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-cac5f300a673">
 <div class="impact-card-title"><h3>Johns Hopkins University · DeepAb</h3>
@@ -622,4 +642,3 @@
 <footer class="bottombar"><a href="https://github.com/xwcv/xwcv.github.io">xwcv theme</a> · © 2026 Xinggang Wang · Last updated: December 2026</footer>
 </body>
 </html>
-

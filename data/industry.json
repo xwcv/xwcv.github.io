@@ -45,6 +45,59 @@
   },
   {
     "group": 0,
+    "project": "ByteTrack",
+    "venue": "ECCV 2022",
+    "org": "NVIDIA Physical AI Data Factory",
+    "en": "NVIDIA’s PAIDF Auto Labeling pipeline includes RF-DETR + ByteTrack as a selectable detection-and-tracking backend (rfdetr-bytetrack). It generates video pseudo-labels with consistent object IDs for downstream physical-AI model training. NVIDIA distributes PAIDF Auto Labeling as a signed NGC container (v1.0.0).",
+    "zh": "NVIDIA Physical AI Data Factory 的 PAIDF Auto Labeling 自动标注流水线将 RF-DETR + ByteTrack（rfdetr-bytetrack）纳入可选检测与跟踪后端，为视频生成具备连续目标 ID 的伪标签，用于下游物理 AI 模型训练。NVIDIA 通过 NGC 发布 v1.0.0 签名容器。",
+    "sources": [
+      [
+        "NVIDIA NGC official container v1.0.0",
+        "NVIDIA NGC 官方容器 v1.0.0",
+        "https://catalog.ngc.nvidia.com/orgs/nvidia/-/containers/paidf-auto-labeling/-"
+      ],
+      [
+        "NVIDIA detection and tracking documentation",
+        "NVIDIA 检测与跟踪官方文档",
+        "https://github.com/NVIDIA/cdf-auto-labeling/blob/main/docs/user-guide/services/detection-and-tracking.md#what-it-does"
+      ]
+    ],
+    "media": {
+      "headline": "PAIDF",
+      "sub": "NGC v1.0.0 · RF-DETR + ByteTrack"
+    }
+  },
+  {
+    "group": 1,
+    "project": "VAD",
+    "venue": "ICCV 2023",
+    "org": "NVIDIA DRIVE · DL4AGX",
+    "en": "NVIDIA’s official DL4AGX autonomous-driving reference implementation adapts VAD-Tiny with its original HUSTVL checkpoint to TensorRT. It provides ONNX export, custom plugins, benchmarking and a C++ demonstration for DRIVE Orin. NVIDIA reports 90.2 ms inference latency on Orin (FP16 backbone, FP32 head; TensorRT 8.6.13.3).",
+    "zh": "NVIDIA 官方 DL4AGX 自动驾驶参考实现将 VAD-Tiny 及 HUSTVL 原始模型权重适配至 TensorRT，提供 ONNX 导出、自定义算子插件、性能评测和 DRIVE Orin 的 C++ 演示程序。NVIDIA 报告在 Orin 上的推理延迟为 90.2 ms（骨干 FP16、预测头 FP32；TensorRT 8.6.13.3）。",
+    "sources": [
+      [
+        "NVIDIA official VAD-TensorRT reference",
+        "NVIDIA 官方 VAD-TensorRT 参考实现",
+        "https://github.com/NVIDIA/DL4AGX/blob/master/AV-Solutions/vad-trt/README.md"
+      ],
+      [
+        "DRIVE Orin deployment and demo",
+        "DRIVE Orin 部署与演示",
+        "https://github.com/NVIDIA/DL4AGX/blob/master/AV-Solutions/vad-trt/README.md#deployment-on-nvidia-drive-orin"
+      ],
+      [
+        "VAD original project",
+        "VAD 原项目",
+        "https://github.com/hustvl/VAD"
+      ]
+    ],
+    "media": {
+      "headline": "90.2 ms",
+      "sub": "DRIVE Orin · VAD-Tiny TensorRT"
+    }
+  },
+  {
+    "group": 0,
     "project": "EVA-02",
     "venue": "Image and Vision Computing 2024",
     "org": "Microsoft Research · Tongji University",

@@ -185,6 +185,22 @@ both languages must describe the same verified relationship.
   captures for volatile corporate pages where appropriate; keep snapshots in the
   private archive, not this public website. Do not duplicate durable paper or
   patent PDFs in the repository.
+- **Archive evidence locally for every new or revised case.** Whenever a new
+  Impact entry is found or updated, save a fairly complete local evidence pack
+  under `evidence-local/<case-slug>/`: the case record (`meta.json`), a
+  bilingual source index (`sources.md`), a verification note (`notes.md`) and
+  an offline capture of every source page (HTML plus a plain-text extraction,
+  or the PDF itself). Run `python3 tools/archive_impact_evidence.py` as part of
+  the Impact update workflow — right after editing `data/industry.json`, before
+  or together with regenerating the site. The command is idempotent and
+  incremental (only new, changed or previously failed cases are fetched;
+  failed sources are retried on the next run); use `--all` to force everything,
+  `--case <text>` for a subset, and `--check` to list stale cases. Some
+  corporate sites block crawlers — recorded failures stay pending rather than
+  being silently skipped. `evidence-local/` is git-ignored on purpose —
+  keep the archive on local disk only and **never commit or push it**, so the
+  repository does not balloon in size. The public site keeps only the small
+  source links and the concise description.
 - Before any Impact update, review for duplication, correct project tag and
   group, bilingual source-linked wording and title precision; regenerate
   `impact.html` and `impact_cn.html`; run `python3 tools/build_site.py --check`,

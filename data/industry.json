@@ -70,6 +70,175 @@
   },
   {
     "group": 1,
+    "project": "ByteTrack",
+    "venue": "ECCV 2022",
+    "org": "ETH Zürich · University of Bologna · KU Leuven · IDSIA",
+    "en": "The joint MR2-ByteTrack project received the Best Paper Award at the CVPR 2024 Embedded Vision Workshop. It uses ByteTrack to maintain temporal associations across high- and low-resolution frames for ultra-low-power video object detection. The system reduced latency by 43% on the GAP9 microcontroller compared with full-resolution frame-by-frame inference; the expanded 2026 study reports up to 55% energy savings on GAP9.",
+    "zh": "苏黎世联邦理工学院、博洛尼亚大学、鲁汶大学与 IDSIA 联合提出 MR2-ByteTrack，获 CVPR 2024 Embedded Vision Workshop 最佳论文奖。该方法利用 ByteTrack 在高、低分辨率视频帧之间关联目标，实现超低功耗视频目标检测。与全分辨率逐帧推理相比，系统在 GAP9 微控制器上的延迟降低 43%；2026 年扩展研究报告最高节能 55%。",
+    "sources": [
+      [
+        "ETH Zürich official Best Paper Award announcement",
+        "ETH Zürich 官方最佳论文奖公告",
+        "https://ee.ethz.ch/news-and-events/d-itet-news-channel/2024/07/best-paper-award-at-the-the-20th-embedded-vision-workshop-in-seattle.html"
+      ],
+      [
+        "CVPR 2024 workshop paper",
+        "CVPR 2024 Workshop 原论文",
+        "https://doi.org/10.1109/CVPRW63382.2024.00223"
+      ],
+      [
+        "MR2-ByteTrack 2026 extended study",
+        "MR2-ByteTrack 2026 扩展研究",
+        "https://arxiv.org/html/2605.15423v1"
+      ],
+      [
+        "ByteTrack original paper",
+        "ByteTrack 原论文",
+        "https://arxiv.org/abs/2110.06864"
+      ]
+    ],
+    "media": {
+      "headline": "MR2-ByteTrack",
+      "sub": "CVPR 2024 Workshop · Best Paper Award"
+    }
+  },
+  {
+    "group": 1,
+    "project": "YOLO-World",
+    "venue": "CVPR 2024",
+    "org": "MIT · Computation Design Lab",
+    "en": "MIT's Learning from Design Heritage course (4.550/4.570) lists YOLO-World as a hands-on Colab tutorial for zero-shot object detection in videos under Tutorial 1: Video Semantics Analysis, bringing open-vocabulary detection into computational design and architectural heritage research.",
+    "zh": "MIT 计算设计实验室的课程 Learning from Design Heritage（4.550/4.570）在视频语义分析教程中，将 YOLO-World 的零样本视频目标检测列为 Colab 实践资源，把开放词汇视觉检测引入计算设计与建筑遗产研究。",
+    "sources": [
+      [
+        "MIT official course materials (Tutorial 1, Colab template 3)",
+        "MIT 官方课程资源（Tutorial 1、Colab template 3）",
+        "https://cat2.mit.edu/4.570/"
+      ],
+      [
+        "YOLO-World original paper",
+        "YOLO-World 原论文",
+        "https://arxiv.org/abs/2401.17270"
+      ]
+    ],
+    "media": {
+      "headline": "MIT 4.550 / 4.570",
+      "sub": "Video semantics analysis · Colab"
+    }
+  },
+  {
+    "group": 1,
+    "project": "ByteTrack",
+    "venue": "ECCV 2022",
+    "org": "UC Berkeley · HiPeRLab",
+    "en": "In an ICRA 2025 study on autonomous fruit counting, UC Berkeley's High Performance Robotics Lab adopts ByteTrack to associate fruit detections across orchard video frames, including low-confidence detections, before COLMAP-based 3D landmark reconstruction. In the real orange-tree example, the complete detection, tracking and reconstruction pipeline correctly recovered and counted all 12 fruits (Fig. 8).",
+    "zh": "加州大学伯克利分校 HiPeRLab 在 ICRA 2025 的自主果实计数研究中，以 ByteTrack 关联果园视频中的果实检测结果（包括低置信度目标），为 COLMAP 三维地标重建提供跨帧对应关系。在实际橘树示例中，完整的检测、跟踪与重建流程成功恢复并计数全部 12 个果实（图 8）。",
+    "sources": [
+      [
+        "ICRA 2025 paper (§IV, Fig. 8)",
+        "ICRA 2025 原论文（§IV、图 8）",
+        "https://hiperlab.berkeley.edu/wp-content/uploads/2025/03/Yang_2025_TowardsFruitCounting.pdf"
+      ],
+      [
+        "IEEE publication DOI",
+        "IEEE 正式发表 DOI",
+        "https://doi.org/10.1109/ICRA55743.2025.11127839"
+      ],
+      [
+        "UC Berkeley HiPeRLab publications",
+        "UC Berkeley HiPeRLab 论文列表",
+        "https://hiperlab.berkeley.edu/publications/"
+      ],
+      [
+        "ByteTrack original paper",
+        "ByteTrack 原论文",
+        "https://arxiv.org/abs/2110.06864"
+      ]
+    ],
+    "media": {
+      "headline": "ICRA 2025",
+      "sub": "Orchard fruit counting · 12 / 12"
+    }
+  },
+  {
+    "group": 1,
+    "project": "CCNet",
+    "venue": "ICCV 2019 / TPAMI 2023",
+    "org": "UC Berkeley · BIOE 145/245",
+    "en": "Amy X. Lu’s April 15, 2024 guest lecture for UC Berkeley BIOE 145/245 on AlphaFold explains axial attention in the context of evolutionary sequence modeling. Slide 29 identifies the original CCNet paper, alongside MSA Transformer; slides 30–31 explain row and column attention in Evoformer.",
+    "zh": "加州大学伯克利分校 BIOE 145/245 课程 2024 年 4 月 15 日的 AlphaFold 专题讲义（Amy X. Lu 主讲），在第 29 页的 Axial attention: encoding evolution 中列出 CCNet 原论文与 MSA Transformer，随后第 30–31 页讲解 Evoformer 的行与列注意力。",
+    "sources": [
+      [
+        "Guest lecture slides (pp. 29–31)",
+        "专题讲义（第 29–31 页）",
+        "https://amyx.lu/data/alphafold.pdf#page=29"
+      ],
+      [
+        "Lecturer’s teaching and talks",
+        "讲者课程与报告记录",
+        "https://amyx.lu/"
+      ]
+    ],
+    "media": {
+      "headline": "UC Berkeley",
+      "sub": "BIOE 145/245 · AlphaFold lecture"
+    }
+  },
+  {
+    "group": 1,
+    "project": "4DGS",
+    "venue": "CVPR 2024",
+    "org": "National University of Singapore · CP4282",
+    "en": "The Gaussian Splatting lecture notes for NUS CP4282, authored by Ooi Wei Tsang, explain the 4D Gaussian Splatting method by Wu et al. in Unit 17. The notes describe the shared deformation field, six spatial and spatiotemporal feature planes, multiscale feature combination and the decoder, and link to the original paper.",
+    "zh": "新加坡国立大学 CP4282 Gaussian Splatting 课程中，Ooi Wei Tsang 教授编写的公开讲义第 17 单元系统讲解 Wu 等人的 4D Gaussian Splatting 方法，包括共享形变场、六个空间及时空特征平面、多尺度特征融合及解码器，并链接原始论文。",
+    "sources": [
+      [
+        "Gaussian Splatting course notes, Unit 17",
+        "Gaussian Splatting 课程讲义，第 17 单元",
+        "https://weitsang.github.io/gaussian-splatting-notes/unit-17/#a-shared-deformation-field"
+      ],
+      [
+        "NUS course schedule (CP4282)",
+        "NUS 教学安排（CP4282）",
+        "https://www.comp.nus.edu.sg/cug/soc-sched/"
+      ],
+      [
+        "Course instructor",
+        "课程教师主页",
+        "https://www.comp.nus.edu.sg/cs/people/ooiwt/"
+      ]
+    ],
+    "media": {
+      "headline": "NUS CP4282",
+      "sub": "Gaussian Splatting · Unit 17"
+    }
+  },
+  {
+    "group": 1,
+    "project": "Vision Mamba",
+    "venue": "ICML 2024",
+    "org": "Dive into Deep Learning · Online textbook",
+    "en": "The updated online edition of Dive into Deep Learning discusses Vision Mamba (Zhu et al., 2024) in Section 12.9.4, Beyond Language. The textbook describes bidirectional image-patch scanning as an extension of state space sequence modeling to vision and cites the original Vision Mamba paper.",
+    "zh": "《动手学深度学习》（Dive into Deep Learning）在线更新版第 12.9.4 节 Beyond Language 介绍 Vision Mamba（Zhu 等，2024），讲解通过双向图像块扫描将状态空间序列建模拓展至视觉，并引用 Vision Mamba 原论文。",
+    "sources": [
+      [
+        "Online textbook §12.9.4: Beyond Language",
+        "在线教材第 12.9.4 节 Beyond Language",
+        "https://d2l.ai/chapter_recurrent-modern/further-reading.html#beyond-language"
+      ],
+      [
+        "Textbook bibliography",
+        "在线教材参考文献",
+        "https://d2l.ai/references.html"
+      ]
+    ],
+    "media": {
+      "headline": "Dive into Deep Learning",
+      "sub": "Online textbook · §12.9.4"
+    }
+  },
+  {
+    "group": 1,
     "project": "OVIS",
     "venue": "IJCV 2022 · NeurIPS 2021",
     "org": "Meta AI · SAM 1 / 2 / 3",

@@ -2097,5 +2097,39 @@
       "headline": "KDD 2025",
       "sub": "Small Language Models tutorial · Slide 54"
     }
+  },
+  {
+    "group": 5,
+    "project": "Mask Scoring R-CNN",
+    "venue": "CVPR 2019",
+    "org": "Lobachevsky University · Intel-supported course",
+    "en": "In the 2020 course Modern Methods and Technologies of Deep Learning in Computer Vision at Lobachevsky State University of Nizhny Novgorod, supported by Intel as stated on the lecture cover, Svetlana Nosova devotes three slides (pp. 38–40) to Mask Scoring R-CNN: the mismatch between classification confidence and mask quality, the architecture of the MaskIoU head, and mask-score calibration. Slide 68 compares instance segmentation models; slide 71 lists the paper among the principal references.",
+    "zh": "俄罗斯下诺夫哥罗德国立罗巴切夫斯基大学 2020 年《计算机视觉中的现代深度学习方法与技术》课程（讲义封面注明由 Intel 支持）中，Svetlana Nosova 用三页（第 38–40 页）专门讲解 Mask Scoring R-CNN，包括分类置信度与掩码质量不匹配的原理、MaskIoU 分支结构与掩码置信度校准。第 68 页对比实例分割模型，第 71 页将该论文列为主要参考文献。",
+    "sources": [
+      [
+        "Course lecture cover (Intel support)",
+        "讲义封面（Intel 支持）",
+        "https://hpc-education.unn.ru/files/courses/intel-dl-cv-course-2/Rus/Lectures/Presentations/08_InstanceSegmentation_Rus_pptx.pdf#page=1"
+      ],
+      [
+        "Dedicated lecture slides, pp. 38–40",
+        "专门讲解页（第 38–40 页）",
+        "https://hpc-education.unn.ru/files/courses/intel-dl-cv-course-2/Rus/Lectures/Presentations/08_InstanceSegmentation_Rus_pptx.pdf#page=38"
+      ],
+      [
+        "Architecture diagram, p. 39",
+        "网络结构图（第 39 页）",
+        "https://hpc-education.unn.ru/files/courses/intel-dl-cv-course-2/Rus/Lectures/Presentations/08_InstanceSegmentation_Rus_pptx.pdf#page=39"
+      ],
+      [
+        "Original CVPR 2019 paper",
+        "CVPR 2019 原论文",
+        "https://arxiv.org/abs/1903.00241"
+      ]
+    ],
+    "media": {
+      "headline": "Lobachevsky University",
+      "sub": "Intel-supported course · 2020 · Slides 38–40"
+    }
   }
 ]

@@ -2349,5 +2349,29 @@
       "headline": "Lobachevsky University",
       "sub": "Intel-supported course · 2020 · Slides 38–40"
     }
+  },
+  {
+    "group": 5,
+    "project": "JudgeLM",
+    "venue": "ICLR 2025 Spotlight",
+    "org": "KAUST Academy · Advanced LLM Research",
+    "en": "In the 2026 course materials Advanced LLM Research and Next-Generation NLP, prepared by KAUST Academy for Tahakom’s LLM research team, Day 5 lecture Emerging Research Frontiers in NLP (slide 67) presents JudgeLM alongside Prometheus as an early example of trained LLM judges. The lecture explains how JudgeLM was validated through agreement with its GPT-4 teacher and discusses the distinction between teacher agreement and objective correctness, including limitations in out-of-domain generalization.",
+    "zh": "KAUST Academy（阿卜杜拉国王科技大学学院）面向 Tahakom 大语言模型研究团队编制的 2026 年高阶课程《Advanced LLM Research and Next-Generation NLP》中，第 5 天讲义《Emerging Research Frontiers in NLP》第 67 页将 JudgeLM 与 Prometheus 并列为训练型大语言模型评判器的早期代表，介绍 JudgeLM 与 GPT-4 教师模型的一致性验证，并讨论教师一致性与客观正确性的区别及域外泛化局限。",
+    "sources": [
+      [
+        "KAUST Academy official course repository",
+        "KAUST Academy 官方课程仓库",
+        "https://github.com/KAUST-Academy/2026_Tahakom_Advanced_LLM_Research"
+      ],
+      [
+        "Day 5 lecture, slide 67: trained LLM judges",
+        "第 5 天讲义第 67 页：训练型大语言模型评判器",
+        "https://kaust-academy.github.io/2026_Tahakom_Advanced_LLM_Research/Slides/Day_5/01_Emerging_Research_Frontiers.pdf#page=67"
+      ]
+    ],
+    "media": {
+      "headline": "KAUST Academy · 2026",
+      "sub": "Advanced LLM Research · Slide 67"
+    }
   }
 ]

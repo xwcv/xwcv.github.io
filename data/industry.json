@@ -1,6 +1,45 @@
 [
   {
     "group": 1,
+    "project": "VADv2 · EVA-02",
+    "venue": "ICLR 2026 · IMAVIS 2024",
+    "org": "NVIDIA Research · Hydra-MDP",
+    "en": "NVIDIA Research and university collaborators’ Hydra-MDP explicitly follows VADv2 to construct a fixed planning vocabulary for multimodal trajectory prediction. Its final competition ensemble also includes an EVA-02-initialized ViT-L branch. Hydra-MDP won the CVPR 2024 NAVSIM End-to-End Driving Challenge with a PDMS of 92.7. NVIDIA’s published U.S. patent application US20250381989A1 (December 18, 2025) and related PCT publication WO2025255804A1 explicitly describe VADv2 as an example for constructing the planning vocabulary in the trajectory decoder (Fig. 3).",
+    "zh": "NVIDIA Research 与高校团队的 Hydra-MDP 明确沿用 VADv2 的固定规划词表进行多模态轨迹预测，最终参赛集成模型还包含一个基于 EVA-02 预训练的 ViT-L 视觉骨干分支。Hydra-MDP 以 92.7 PDMS 获得 CVPR 2024 NAVSIM 端到端驾驶挑战赛冠军。NVIDIA 的美国公开专利申请 US20250381989A1（2025 年 12 月 18 日）及同族国际公开申请 WO2025255804A1，在图 3 的轨迹解码器实施方案中明确将 VADv2 列为构建规划词表的方法示例。",
+    "sources": [
+      [
+        "Hydra-MDP paper, Section 2.2: VADv2 planning vocabulary",
+        "Hydra-MDP 论文第 2.2 节：VADv2 规划词表",
+        "https://arxiv.org/html/2406.06978v4#S2.SS2"
+      ],
+      [
+        "Table 2 and Section 3.4: EVA-02 branch and ensemble",
+        "表 2 与第 3.4 节：EVA-02 骨干及集成模型",
+        "https://arxiv.org/html/2406.06978v4#S3.SS4"
+      ],
+      [
+        "NeurIPS NAVSIM challenge results, Table 6 (PDF p. 9)",
+        "NeurIPS NAVSIM 官方竞赛结果表 6（PDF 第 9 页）",
+        "https://papers.nips.cc/paper_files/paper/2024/file/32768f7faf1995026ef9821c696f3404-Supplemental-Datasets_and_Benchmarks_Track.pdf#page=9"
+      ],
+      [
+        "U.S. published patent application US20250381989A1, Fig. 3",
+        "美国公开专利申请 US20250381989A1（图 3 实施方案）",
+        "https://patents.google.com/patent/US20250381989A1/en"
+      ],
+      [
+        "Related PCT publication WO2025255804A1, Fig. 3",
+        "同族国际公开申请 WO2025255804A1（图 3）",
+        "https://patents.google.com/patent/WO2025255804A1/en"
+      ]
+    ],
+    "media": {
+      "headline": "92.7 PDMS · 1st",
+      "sub": "Hydra-MDP · CVPR 2024 NAVSIM Challenge"
+    }
+  },
+  {
+    "group": 1,
     "project": "ReCogDrive",
     "venue": "ICLR 2026",
     "org": "Torc Robotics · Daimler Truck",

@@ -1,5 +1,63 @@
 [
   {
+    "group": 1,
+    "project": "ReCogDrive",
+    "venue": "ICLR 2026",
+    "org": "Torc Robotics · Daimler Truck",
+    "en": "In DriveTutor (December 2026), Torc Robotics, an independent subsidiary of Daimler Truck, and academic collaborators directly fine-tune ReCogDrive-VLM-2B as a student policy using teacher trajectories and accompanying reasoning generated in closed-loop simulation. On 155 held-out HUGSIM scenarios its HD-Score rises from 27.4 to 51.2; on 441 held-out AlpaSim scenes its score rises from 53.9 to 63.6, ahead of the evaluated Alpamayo models. The student runs without the frontier-model teacher at inference.",
+    "zh": "戴姆勒卡车旗下 Torc Robotics 与高校团队于 2026 年 12 月发布 DriveTutor，直接采用 ReCogDrive-VLM-2B 作为学生驾驶策略，用闭环仿真中教师模型生成的轨迹及推理标注进行微调。155 个独立 HUGSIM 测试场景的 HD-Score 从 27.4 提升至 51.2；441 个 AlpaSim 测试场景的得分从 53.9 提升至 63.6，超过所评测的 Alpamayo 模型。学生模型推理时无需前沿大模型教师。",
+    "sources": [
+      [
+        "Torc Robotics official DriveTutor project and evaluation",
+        "Torc Robotics 官方 DriveTutor 项目与实验结果",
+        "https://torc-ai.github.io/DriveTutor/"
+      ],
+      [
+        "Paper, Section 5.2: Teacher and student performance",
+        "论文第 5.2 节：教师与学生模型性能",
+        "https://arxiv.org/html/2612.30158v1#S5.SS2"
+      ],
+      [
+        "Daimler Truck official subsidiary announcement",
+        "戴姆勒卡车官方子公司信息",
+        "https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-subsidiary-torc-robotics-opens-technology-and-development-center-in-stuttgart-germany-51913046"
+      ]
+    ],
+    "media": {
+      "headline": "27.4 → 51.2",
+      "sub": "DriveTutor · HUGSIM HD-Score"
+    }
+  },
+  {
+    "group": 1,
+    "project": "ReCogDrive",
+    "venue": "ICLR 2026",
+    "org": "NVIDIA Research · VFlash",
+    "en": "NVIDIA Research's VFlash (November 2026) explicitly derives its autonomous-driving diffusion action head from ReCogDrive for NAVSIM and Waymo. With a frozen planning VLM and reinforcement fine-tuning of the action head, VFlash reaches 90.7 PDMS on NAVSIM and 7.86 RFS on Waymo. Its parallel visual-plan decoding delivers over 3× faster NAVSIM model-pipeline inference than autoregressive decoding on Jetson Thor and DGX Spark at batch size one.",
+    "zh": "NVIDIA Research 于 2026 年 11 月发布 VFlash，明确基于 ReCogDrive 的扩散动作头设计其 NAVSIM 与 Waymo 自动驾驶策略。冻结规划 VLM、对动作头进行强化学习微调后，VFlash 在 NAVSIM 上取得 90.7 PDMS，在 Waymo 上取得 7.86 RFS。其并行视觉规划解码在 Jetson Thor 和 DGX Spark 上（batch size=1）实现超过 3 倍的 NAVSIM 模型推理流程加速（相对自回归解码）。",
+    "sources": [
+      [
+        "NVIDIA Research official VFlash project (Autonomous driving)",
+        "NVIDIA Research 官方 VFlash 项目（自动驾驶）",
+        "https://research.nvidia.com/labs/lpr/vflash/"
+      ],
+      [
+        "Paper, autonomous driving and Table 8 (PDF p. 9)",
+        "论文自动驾驶实验与表 8（PDF 第 9 页）",
+        "https://research.nvidia.com/labs/lpr/vflash/assets/paper/vflash.pdf#page=9"
+      ],
+      [
+        "Paper, appendix: ReCogDrive-derived trajectory head (PDF p. 22)",
+        "论文附录：基于 ReCogDrive 的轨迹头（PDF 第 22 页）",
+        "https://research.nvidia.com/labs/lpr/vflash/assets/paper/vflash.pdf#page=22"
+      ]
+    ],
+    "media": {
+      "headline": "90.7 PDMS",
+      "sub": "VFlash · NAVSIM · ReCogDrive-derived head"
+    }
+  },
+  {
     "group": 4,
     "project": "SparseInst",
     "venue": "CVPR 2022",

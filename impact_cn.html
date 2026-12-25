@@ -41,10 +41,10 @@
 <h1>科研影响力</h1>
 <p>精选本人及合作者的研究成果在产业产品、开源工程生态、科研与临床研究中的实际应用，并记录公开可核实的联合研发和专利技术参考。每条案例附原始出处。</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>80</strong><span>公开证据案例</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>82</strong><span>公开证据案例</span></div>
 <div class="impact-stats" aria-label="按证据分类">
 <a href="#impact-0"><strong>15</strong><span>产品与模型集成</span></a>
-<a href="#impact-1"><strong>35</strong><span>工程与科研应用</span></a>
+<a href="#impact-1"><strong>37</strong><span>工程与科研应用</span></a>
 <a href="#impact-2"><strong>2</strong><span>临床转化</span></a>
 <a href="#impact-3"><strong>4</strong><span>产业联合研发</span></a>
 <a href="#impact-4"><strong>12</strong><span>专利技术参考</span></a>
@@ -209,7 +209,27 @@
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">魔搭模型卡 <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope 国际版模型卡 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">原研究项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程与科研应用</h2><span>35</span></div><p>涵盖开发者工具、模型库、参考工程方案及独立科研应用。</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程与科研应用</h2><span>37</span></div><p>涵盖开发者工具、模型库、参考工程方案及独立科研应用。</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-f341e2138879">
+<div class="impact-card-title"><h3>Torc Robotics · Daimler Truck</h3>
+<div class="impact-project">ReCogDrive</div>
+<span class="impact-venue">ICLR 2026</span></div>
+<div class="impact-evidence-visual"><strong>27.4 → 51.2</strong><span>DriveTutor · HUGSIM HD-Score</span></div>
+</div>
+<p>戴姆勒卡车旗下 Torc Robotics 与高校团队于 2026 年 12 月发布 DriveTutor，直接采用 ReCogDrive-VLM-2B 作为学生驾驶策略，用闭环仿真中教师模型生成的轨迹及推理标注进行微调。155 个独立 HUGSIM 测试场景的 HD-Score 从 27.4 提升至 51.2；441 个 AlpaSim 测试场景的得分从 53.9 提升至 63.6，超过所评测的 Alpamayo 模型。学生模型推理时无需前沿大模型教师。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://torc-ai.github.io/DriveTutor/">Torc Robotics 官方 DriveTutor 项目与实验结果 <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2612.30158v1#S5.SS2">论文第 5.2 节：教师与学生模型性能 <span aria-hidden="true">↗</span></a><a href="https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-subsidiary-torc-robotics-opens-technology-and-development-center-in-stuttgart-germany-51913046">戴姆勒卡车官方子公司信息 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-52c52423bce4">
+<div class="impact-card-title"><h3>NVIDIA Research · VFlash</h3>
+<div class="impact-project">ReCogDrive</div>
+<span class="impact-venue">ICLR 2026</span></div>
+<div class="impact-evidence-visual"><strong>90.7 PDMS</strong><span>VFlash · NAVSIM · ReCogDrive-derived head</span></div>
+</div>
+<p>NVIDIA Research 于 2026 年 11 月发布 VFlash，明确基于 ReCogDrive 的扩散动作头设计其 NAVSIM 与 Waymo 自动驾驶策略。冻结规划 VLM、对动作头进行强化学习微调后，VFlash 在 NAVSIM 上取得 90.7 PDMS，在 Waymo 上取得 7.86 RFS。其并行视觉规划解码在 Jetson Thor 和 DGX Spark 上（batch size=1）实现超过 3 倍的 NAVSIM 模型推理流程加速（相对自回归解码）。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://research.nvidia.com/labs/lpr/vflash/">NVIDIA Research 官方 VFlash 项目（自动驾驶） <span aria-hidden="true">↗</span></a><a href="https://research.nvidia.com/labs/lpr/vflash/assets/paper/vflash.pdf#page=9">论文自动驾驶实验与表 8（PDF 第 9 页） <span aria-hidden="true">↗</span></a><a href="https://research.nvidia.com/labs/lpr/vflash/assets/paper/vflash.pdf#page=22">论文附录：基于 ReCogDrive 的轨迹头（PDF 第 22 页） <span aria-hidden="true">↗</span></a></div>
+</article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-535b6072be79">
 <div class="impact-card-title"><h3>MathWorks · MATLAB EXPO Korea</h3>

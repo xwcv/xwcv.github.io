@@ -41,10 +41,10 @@
 <h1>Research Impact</h1>
 <p>Selected examples of how research by my collaborators and me is used in industry, open-source engineering, scientific and clinical research, alongside publicly documented joint research and patent references. Each entry links to its original sources.</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>80</strong><span>Documented cases</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>82</strong><span>Documented cases</span></div>
 <div class="impact-stats" aria-label="Browse by evidence type">
 <a href="#impact-0"><strong>15</strong><span>Product &amp; model integrations</span></a>
-<a href="#impact-1"><strong>35</strong><span>Engineering &amp; research applications</span></a>
+<a href="#impact-1"><strong>37</strong><span>Engineering &amp; research applications</span></a>
 <a href="#impact-2"><strong>2</strong><span>Clinical translation</span></a>
 <a href="#impact-3"><strong>4</strong><span>Industry research collaborations</span></a>
 <a href="#impact-4"><strong>12</strong><span>Patent references</span></a>
@@ -209,7 +209,27 @@
 <div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope model card <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope international model card <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">Original research project <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">Engineering &amp; research applications</h2><span>35</span></div><p>Documented integrations in developer tools, model libraries, reference pipelines and independent scientific studies.</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">Engineering &amp; research applications</h2><span>37</span></div><p>Documented integrations in developer tools, model libraries, reference pipelines and independent scientific studies.</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-f341e2138879">
+<div class="impact-card-title"><h3>Torc Robotics · Daimler Truck</h3>
+<div class="impact-project">ReCogDrive</div>
+<span class="impact-venue">ICLR 2026</span></div>
+<div class="impact-evidence-visual"><strong>27.4 → 51.2</strong><span>DriveTutor · HUGSIM HD-Score</span></div>
+</div>
+<p>In DriveTutor (December 2026), Torc Robotics, an independent subsidiary of Daimler Truck, and academic collaborators directly fine-tune ReCogDrive-VLM-2B as a student policy using teacher trajectories and accompanying reasoning generated in closed-loop simulation. On 155 held-out HUGSIM scenarios its HD-Score rises from 27.4 to 51.2; on 441 held-out AlpaSim scenes its score rises from 53.9 to 63.6, ahead of the evaluated Alpamayo models. The student runs without the frontier-model teacher at inference.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://torc-ai.github.io/DriveTutor/">Torc Robotics official DriveTutor project and evaluation <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2612.30158v1#S5.SS2">Paper, Section 5.2: Teacher and student performance <span aria-hidden="true">↗</span></a><a href="https://www.daimlertruck.com/en/newsroom/pressrelease/daimler-truck-subsidiary-torc-robotics-opens-technology-and-development-center-in-stuttgart-germany-51913046">Daimler Truck official subsidiary announcement <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-52c52423bce4">
+<div class="impact-card-title"><h3>NVIDIA Research · VFlash</h3>
+<div class="impact-project">ReCogDrive</div>
+<span class="impact-venue">ICLR 2026</span></div>
+<div class="impact-evidence-visual"><strong>90.7 PDMS</strong><span>VFlash · NAVSIM · ReCogDrive-derived head</span></div>
+</div>
+<p>NVIDIA Research&#x27;s VFlash (November 2026) explicitly derives its autonomous-driving diffusion action head from ReCogDrive for NAVSIM and Waymo. With a frozen planning VLM and reinforcement fine-tuning of the action head, VFlash reaches 90.7 PDMS on NAVSIM and 7.86 RFS on Waymo. Its parallel visual-plan decoding delivers over 3× faster NAVSIM model-pipeline inference than autoregressive decoding on Jetson Thor and DGX Spark at batch size one.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://research.nvidia.com/labs/lpr/vflash/">NVIDIA Research official VFlash project (Autonomous driving) <span aria-hidden="true">↗</span></a><a href="https://research.nvidia.com/labs/lpr/vflash/assets/paper/vflash.pdf#page=9">Paper, autonomous driving and Table 8 (PDF p. 9) <span aria-hidden="true">↗</span></a><a href="https://research.nvidia.com/labs/lpr/vflash/assets/paper/vflash.pdf#page=22">Paper, appendix: ReCogDrive-derived trajectory head (PDF p. 22) <span aria-hidden="true">↗</span></a></div>
+</article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-535b6072be79">
 <div class="impact-card-title"><h3>MathWorks · MATLAB EXPO Korea</h3>

@@ -41,10 +41,10 @@
 <h1>Research Impact</h1>
 <p>Selected examples of how research by my collaborators and me is used in industry, open-source engineering, scientific and clinical research, alongside publicly documented joint research and patent references. Each entry links to its original sources.</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>83</strong><span>Documented cases</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>85</strong><span>Documented cases</span></div>
 <div class="impact-stats" aria-label="Browse by evidence type">
 <a href="#impact-0"><strong>15</strong><span>Product &amp; model integrations</span></a>
-<a href="#impact-1"><strong>38</strong><span>Engineering &amp; research applications</span></a>
+<a href="#impact-1"><strong>40</strong><span>Engineering &amp; research applications</span></a>
 <a href="#impact-2"><strong>2</strong><span>Clinical translation</span></a>
 <a href="#impact-3"><strong>4</strong><span>Industry research collaborations</span></a>
 <a href="#impact-4"><strong>12</strong><span>Patent references</span></a>
@@ -203,7 +203,27 @@
 <div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope model card <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope international model card <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">Original research project <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">Engineering &amp; research applications</h2><span>38</span></div><p>Documented integrations in developer tools, model libraries, reference pipelines and independent scientific studies.</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">Engineering &amp; research applications</h2><span>40</span></div><p>Documented integrations in developer tools, model libraries, reference pipelines and independent scientific studies.</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-31aa827c0f15">
+<div class="impact-card-title"><h3>Google · Google DeepMind · Vanderbilt University</h3>
+<div class="impact-project">JudgeLM</div>
+<span class="impact-venue">ICLR 2025 Spotlight</span></div>
+<div class="impact-evidence-visual"><strong>~110K preference annotations</strong><span>JudgeLM-derived data · EMNLP 2026</span></div>
+</div>
+<p>In Judging with Confidence (Findings of EMNLP 2026), Vanderbilt University, Google, Google DeepMind and collaborators build a preference-distribution dataset on the JudgeLM corpus. They sample approximately 5,000 prompt-response pairs for supervised fine-tuning and 50,000 for reinforcement learning, obtaining around 110,000 preference annotations from Gemini 2.5 Flash including validation. The derived dataset is publicly released. Their Qwen2.5-7B SFT+CoT autorater achieves an F1 score of 64.17% on the human-annotated PandaLM benchmark.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://research.google/pubs/judging-with-confidence-calibrating-autoraters-to-preference-distributions/">Google Research publication <span aria-hidden="true">↗</span></a><a href="https://aclanthology.org/2026.findings-emnlp.2093.pdf#page=4">EMNLP paper, Section 4 (PDF p. 4): JudgeLM data <span aria-hidden="true">↗</span></a><a href="https://aclanthology.org/2026.findings-emnlp.2093.pdf#page=7">Table 3 (PDF p. 7): PandaLM results <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/datasets/CalibratingAutorater/judgelm-preference-distributions">Released preference-distribution dataset <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-af76e463ddb9">
+<div class="impact-card-title"><h3>Microsoft · KAIST</h3>
+<div class="impact-project">JudgeLM</div>
+<span class="impact-venue">ICLR 2025 Spotlight</span></div>
+<div class="impact-evidence-visual"><strong>42.5% → 65.5%</strong><span>Flex-Judge · pairwise evaluation without ties</span></div>
+</div>
+<p>Microsoft and KAIST researchers’ Flex-Judge (NeurIPS 2025) construct reasoning traces from JudgeLM-100K prompts and response pairs, filter them against the original ratings and select 1,000 text-only training examples (500 single-response and 500 pairwise). This text-only fine-tuning enables zero-shot multimodal evaluation: on the MLLM-as-a-Judge pairwise benchmark excluding ties, the average accuracy of Qwen2.5-VL-7B increases from 42.5% to 65.5% with Flex-Judge.</p>
+<div class="impact-links"><span class="impact-source-label">Evidence</span><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/9c7eeda2dc98e61baa9a5884afd231bc-Abstract-Conference.html">NeurIPS 2025 official proceedings: Flex-Judge <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2505.18601v4#S2.SS2">Paper, Section 2.2: JudgeLM-100K <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2505.18601v4#A2.SS1">Appendix B.1: training data selection <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2505.18601v4#S3.SS2">Table 1: MLLM-as-a-Judge benchmark <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/collections/jongwooko/flex-judge">Flex-Judge released models <span aria-hidden="true">↗</span></a></div>
+</article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-e3e6e13486e3">
 <div class="impact-card-title"><h3>NVIDIA Research · Hydra-MDP</h3>

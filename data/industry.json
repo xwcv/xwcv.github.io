@@ -1,6 +1,79 @@
 [
   {
     "group": 1,
+    "project": "JudgeLM",
+    "venue": "ICLR 2025 Spotlight",
+    "org": "Google · Google DeepMind · Vanderbilt University",
+    "en": "In Judging with Confidence (Findings of EMNLP 2026), Vanderbilt University, Google, Google DeepMind and collaborators build a preference-distribution dataset on the JudgeLM corpus. They sample approximately 5,000 prompt-response pairs for supervised fine-tuning and 50,000 for reinforcement learning, obtaining around 110,000 preference annotations from Gemini 2.5 Flash including validation. The derived dataset is publicly released. Their Qwen2.5-7B SFT+CoT autorater achieves an F1 score of 64.17% on the human-annotated PandaLM benchmark.",
+    "zh": "Vanderbilt University（范德堡大学）、Google、Google DeepMind 等合作发表于 Findings of EMNLP 2026 的 Judging with Confidence 以 JudgeLM 语料为基础构建偏好分布数据集，抽取约 5,000 对用于监督微调、约 50,000 对用于强化学习，以 Gemini 2.5 Flash 获得约 11 万次偏好标注（含验证），并公开衍生数据集。其 Qwen2.5-7B SFT+CoT 自动评判模型在人工标注的 PandaLM 基准上取得 64.17% 的 F1。",
+    "sources": [
+      [
+        "Google Research publication",
+        "Google Research 官方论文页面",
+        "https://research.google/pubs/judging-with-confidence-calibrating-autoraters-to-preference-distributions/"
+      ],
+      [
+        "EMNLP paper, Section 4 (PDF p. 4): JudgeLM data",
+        "EMNLP 论文第 4 节（PDF 第 4 页）：JudgeLM 数据来源",
+        "https://aclanthology.org/2026.findings-emnlp.2093.pdf#page=4"
+      ],
+      [
+        "Table 3 (PDF p. 7): PandaLM results",
+        "表 3（PDF 第 7 页）：PandaLM 评测结果",
+        "https://aclanthology.org/2026.findings-emnlp.2093.pdf#page=7"
+      ],
+      [
+        "Released preference-distribution dataset",
+        "公开偏好分布数据集",
+        "https://huggingface.co/datasets/CalibratingAutorater/judgelm-preference-distributions"
+      ]
+    ],
+    "media": {
+      "headline": "~110K preference annotations",
+      "sub": "JudgeLM-derived data · EMNLP 2026"
+    }
+  },
+  {
+    "group": 1,
+    "project": "JudgeLM",
+    "venue": "ICLR 2025 Spotlight",
+    "org": "Microsoft · KAIST",
+    "en": "Microsoft and KAIST researchers’ Flex-Judge (NeurIPS 2025) construct reasoning traces from JudgeLM-100K prompts and response pairs, filter them against the original ratings and select 1,000 text-only training examples (500 single-response and 500 pairwise). This text-only fine-tuning enables zero-shot multimodal evaluation: on the MLLM-as-a-Judge pairwise benchmark excluding ties, the average accuracy of Qwen2.5-VL-7B increases from 42.5% to 65.5% with Flex-Judge.",
+    "zh": "Microsoft 与 KAIST 研究人员的 Flex-Judge（NeurIPS 2025）利用 JudgeLM-100K 的提示词与回答对构建推理轨迹，依据原始评分筛选，最终选出 1,000 条纯文本训练样本（单回答与成对比较各 500 条）。通过纯文本微调实现零样本多模态评判：在 MLLM-as-a-Judge 无平局的成对比较评测中，Qwen2.5-VL-7B 经 Flex-Judge 微调后的平均准确率由 42.5% 提升至 65.5%。",
+    "sources": [
+      [
+        "NeurIPS 2025 official proceedings: Flex-Judge",
+        "NeurIPS 2025 正式论文：Flex-Judge",
+        "https://proceedings.neurips.cc/paper_files/paper/2025/hash/9c7eeda2dc98e61baa9a5884afd231bc-Abstract-Conference.html"
+      ],
+      [
+        "Paper, Section 2.2: JudgeLM-100K",
+        "论文第 2.2 节：JudgeLM-100K 数据",
+        "https://arxiv.org/html/2505.18601v4#S2.SS2"
+      ],
+      [
+        "Appendix B.1: training data selection",
+        "附录 B.1：训练数据筛选",
+        "https://arxiv.org/html/2505.18601v4#A2.SS1"
+      ],
+      [
+        "Table 1: MLLM-as-a-Judge benchmark",
+        "表 1：MLLM-as-a-Judge 评测",
+        "https://arxiv.org/html/2505.18601v4#S3.SS2"
+      ],
+      [
+        "Flex-Judge released models",
+        "Flex-Judge 公开模型",
+        "https://huggingface.co/collections/jongwooko/flex-judge"
+      ]
+    ],
+    "media": {
+      "headline": "42.5% → 65.5%",
+      "sub": "Flex-Judge · pairwise evaluation without ties"
+    }
+  },
+  {
+    "group": 1,
     "project": "VADv2 · EVA-02",
     "venue": "ICLR 2026 · IMAVIS 2024",
     "org": "NVIDIA Research · Hydra-MDP",

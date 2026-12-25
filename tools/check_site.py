@@ -303,6 +303,7 @@ def main():
         source = (ROOT / path).read_text(encoding="utf-8")
         report(source.count('<article class="impact-card">') == len(cases),
                path + ": all industry evidence records render")
+        report('impact-featured' not in source, path + ": no curated highlights section")
         report('res/impact.js?v=' in source and 'res/impact.css?v=' in source, path + ": shared impact filter assets are loaded")
         nav = re.search(r'<nav class="topnav".*?</nav>', source, re.S).group(0)
         report('aria-current="page"' not in nav, path + ": impact retains the original main navigation")

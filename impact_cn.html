@@ -41,10 +41,10 @@
 <h1>科研影响力</h1>
 <p>精选本人及合作者的研究成果在产业产品、开源工程生态、科研与临床研究中的实际应用，并记录公开可核实的联合研发和专利技术参考。每条案例附原始出处。</p>
 <!-- IMPACT:START -->
-<div class="impact-overview"><div class="impact-total"><strong>83</strong><span>公开证据案例</span></div>
+<div class="impact-overview"><div class="impact-total"><strong>85</strong><span>公开证据案例</span></div>
 <div class="impact-stats" aria-label="按证据分类">
 <a href="#impact-0"><strong>15</strong><span>产品与模型集成</span></a>
-<a href="#impact-1"><strong>38</strong><span>工程与科研应用</span></a>
+<a href="#impact-1"><strong>40</strong><span>工程与科研应用</span></a>
 <a href="#impact-2"><strong>2</strong><span>临床转化</span></a>
 <a href="#impact-3"><strong>4</strong><span>产业联合研发</span></a>
 <a href="#impact-4"><strong>12</strong><span>专利技术参考</span></a>
@@ -203,7 +203,27 @@
 <div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://modelscope.cn/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">魔搭模型卡 <span aria-hidden="true">↗</span></a><a href="https://www.modelscope.ai/models/Damo_XR_Lab/4DGaussian_Splatting_for_Real-Time_Dynamic_Scene_Rendering">ModelScope 国际版模型卡 <span aria-hidden="true">↗</span></a><a href="https://github.com/hustvl/4DGaussians">原研究项目 <span aria-hidden="true">↗</span></a></div>
 </article>
 </div></section>
-<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程与科研应用</h2><span>38</span></div><p>涵盖开发者工具、模型库、参考工程方案及独立科研应用。</p><div class="impact-grid">
+<section class="impact-section" id="impact-1" aria-labelledby="impact-heading-1"><div class="impact-section-head"><h2 id="impact-heading-1">工程与科研应用</h2><span>40</span></div><p>涵盖开发者工具、模型库、参考工程方案及独立科研应用。</p><div class="impact-grid">
+<article class="impact-card">
+<div class="impact-card-heading" id="case-31aa827c0f15">
+<div class="impact-card-title"><h3>Google · Google DeepMind · Vanderbilt University</h3>
+<div class="impact-project">JudgeLM</div>
+<span class="impact-venue">ICLR 2025 Spotlight</span></div>
+<div class="impact-evidence-visual"><strong>~110K preference annotations</strong><span>JudgeLM-derived data · EMNLP 2026</span></div>
+</div>
+<p>Vanderbilt University（范德堡大学）、Google、Google DeepMind 等合作发表于 Findings of EMNLP 2026 的 Judging with Confidence 以 JudgeLM 语料为基础构建偏好分布数据集，抽取约 5,000 对用于监督微调、约 50,000 对用于强化学习，以 Gemini 2.5 Flash 获得约 11 万次偏好标注（含验证），并公开衍生数据集。其 Qwen2.5-7B SFT+CoT 自动评判模型在人工标注的 PandaLM 基准上取得 64.17% 的 F1。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://research.google/pubs/judging-with-confidence-calibrating-autoraters-to-preference-distributions/">Google Research 官方论文页面 <span aria-hidden="true">↗</span></a><a href="https://aclanthology.org/2026.findings-emnlp.2093.pdf#page=4">EMNLP 论文第 4 节（PDF 第 4 页）：JudgeLM 数据来源 <span aria-hidden="true">↗</span></a><a href="https://aclanthology.org/2026.findings-emnlp.2093.pdf#page=7">表 3（PDF 第 7 页）：PandaLM 评测结果 <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/datasets/CalibratingAutorater/judgelm-preference-distributions">公开偏好分布数据集 <span aria-hidden="true">↗</span></a></div>
+</article>
+<article class="impact-card">
+<div class="impact-card-heading" id="case-af76e463ddb9">
+<div class="impact-card-title"><h3>Microsoft · KAIST</h3>
+<div class="impact-project">JudgeLM</div>
+<span class="impact-venue">ICLR 2025 Spotlight</span></div>
+<div class="impact-evidence-visual"><strong>42.5% → 65.5%</strong><span>Flex-Judge · pairwise evaluation without ties</span></div>
+</div>
+<p>Microsoft 与 KAIST 研究人员的 Flex-Judge（NeurIPS 2025）利用 JudgeLM-100K 的提示词与回答对构建推理轨迹，依据原始评分筛选，最终选出 1,000 条纯文本训练样本（单回答与成对比较各 500 条）。通过纯文本微调实现零样本多模态评判：在 MLLM-as-a-Judge 无平局的成对比较评测中，Qwen2.5-VL-7B 经 Flex-Judge 微调后的平均准确率由 42.5% 提升至 65.5%。</p>
+<div class="impact-links"><span class="impact-source-label">来源证据</span><a href="https://proceedings.neurips.cc/paper_files/paper/2025/hash/9c7eeda2dc98e61baa9a5884afd231bc-Abstract-Conference.html">NeurIPS 2025 正式论文：Flex-Judge <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2505.18601v4#S2.SS2">论文第 2.2 节：JudgeLM-100K 数据 <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2505.18601v4#A2.SS1">附录 B.1：训练数据筛选 <span aria-hidden="true">↗</span></a><a href="https://arxiv.org/html/2505.18601v4#S3.SS2">表 1：MLLM-as-a-Judge 评测 <span aria-hidden="true">↗</span></a><a href="https://huggingface.co/collections/jongwooko/flex-judge">Flex-Judge 公开模型 <span aria-hidden="true">↗</span></a></div>
+</article>
 <article class="impact-card">
 <div class="impact-card-heading" id="case-e3e6e13486e3">
 <div class="impact-card-title"><h3>NVIDIA Research · Hydra-MDP</h3>

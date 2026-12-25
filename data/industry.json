@@ -1,5 +1,53 @@
 [
   {
+    "group": 4,
+    "project": "SparseInst",
+    "venue": "CVPR 2022",
+    "org": "Qualcomm",
+    "en": "Qualcomm’s US patent US12573185B2, granted on March 10, 2026, describes adaptive human instance segmentation with stereo-view consistency. Figure 3 explicitly implements the segmentation model using Cheng et al.’s SparseInst architecture, including instance activation maps and the mask and instance branches. Granted claims 8 and 15 specifically name SparseInst as the segmentation architecture.",
+    "zh": "高通于 2026 年 3 月 10 日获得授权的美国专利 US12573185B2 提出基于双目视图一致性的人体自适应实例分割方案。图 3 明确采用 Cheng 等人的 SparseInst 架构实现分割模型，包含实例激活图及掩码、实例分支；授权权利要求第 8、15 项均明确指定 SparseInst 架构。",
+    "sources": [
+      [
+        "Granted US patent (Figure 3; claims 8 and 15)",
+        "美国授权专利（图 3、权利要求第 8 和 15 项）",
+        "https://patents.google.com/patent/US12573185B2/en"
+      ],
+      [
+        "Full patent text (Figure 3 and granted claims)",
+        "授权专利全文（图 3 与授权权利要求）",
+        "https://patents.justia.com/patent/12573185"
+      ]
+    ],
+    "media": {
+      "headline": "US12573185B2",
+      "sub": "Qualcomm · Granted claims 8 & 15"
+    }
+  },
+  {
+    "group": 1,
+    "project": "SparseInst",
+    "venue": "CVPR 2022",
+    "org": "MathWorks · MATLAB EXPO Korea",
+    "en": "At MATLAB EXPO Korea 2024, MathWorks Korea’s technical presentation on edge-GPU on-device AI highlights the SparseInst architecture and original CVPR 2022 paper in its instance segmentation demonstration section (PDF p. 13). The demonstration workflow (PDF p. 11) uses ONNX, MATLAB Deep Learning Toolbox and GPU Coder for NVIDIA Jetson deployment.",
+    "zh": "MathWorks 韩国团队在 2024 年 MATLAB EXPO Korea 的端侧 GPU AI 技术演示中，专门介绍 SparseInst 网络结构并标注 CVPR 2022 原论文（PDF 第 13 页）。其实例分割演示部分（PDF 第 11 页）展示了从 ONNX 经 MATLAB Deep Learning Toolbox、GPU Coder 到 NVIDIA Jetson 的部署流程。",
+    "sources": [
+      [
+        "Official MATLAB EXPO presentation, SparseInst architecture (PDF p. 13)",
+        "MATLAB EXPO 官方讲义：SparseInst 架构（PDF 第 13 页）",
+        "https://www.matlabexpo.com/content/dam/mathworks/mathworks-dot-com/company/events/conferences/matlab-expo-korea/2024/kr-expo-2024-demo-ai-gpu-nvidia.pdf#page=13"
+      ],
+      [
+        "Instance segmentation workflow (PDF p. 11)",
+        "实例分割演示流程（PDF 第 11 页）",
+        "https://www.matlabexpo.com/content/dam/mathworks/mathworks-dot-com/company/events/conferences/matlab-expo-korea/2024/kr-expo-2024-demo-ai-gpu-nvidia.pdf#page=11"
+      ]
+    ],
+    "media": {
+      "headline": "MATLAB EXPO 2024",
+      "sub": "MathWorks · Edge GPU AI demo"
+    }
+  },
+  {
     "group": 1,
     "project": "YOLOS",
     "venue": "NeurIPS 2021",

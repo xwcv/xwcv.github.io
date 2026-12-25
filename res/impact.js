@@ -6,7 +6,6 @@
     const zh = /^zh/i.test(document.documentElement.lang || '');
     const local = (en, cn) => zh ? cn : en;
     const sections = Array.from(document.querySelectorAll('.impact-section'));
-    const featured = document.querySelector('.impact-featured');
     const normalize = text => text.normalize('NFKC').toLowerCase();
     const records = cards.map(card => {
         const title = card.querySelector('.impact-project');
@@ -125,7 +124,6 @@
                 stat.setAttribute('aria-disabled', hits ? 'false' : 'true');
             }
         });
-        if (featured) featured.hidden = filtering;
         chips.forEach((button, work) => {
             const on = work === active;
             button.classList.toggle('proj-tag-on', on);

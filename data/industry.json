@@ -2484,5 +2484,49 @@
       "headline": "ONYX Ai Matte",
       "sub": "Commercial OFX plugin · ViTMatte refiner"
     }
+  },
+  {
+    "group": 1,
+    "project": "YOLO-World · ByteTrack",
+    "venue": "CVPR 2024 · ECCV 2022",
+    "org": "University of Michigan · WorldScribe",
+    "en": "WorldScribe, an ACM UIST 2024 Best Paper, uses YOLO-World for open-vocabulary object recognition and ByteTrack for tracking in a live visual-description system for blind and low-vision users. YOLO-World provides initial object labels in about 0.1 s, followed by richer descriptions from Moondream and GPT-4v. The iPhone-based prototype was evaluated with six blind or low-vision participants and reported 1.44 s overall latency. The WorldScribe research project subsequently received a USD 75,000 Google Academic Research Award.",
+    "zh": "密歇根大学的 WorldScribe（ACM UIST 2024 最佳论文）采用 YOLO-World 进行开放词汇目标识别、ByteTrack 进行目标跟踪，为盲人和低视力人士提供实时环境视觉描述。YOLO-World 约 0.1 秒输出初步目标标签，再由 Moondream 与 GPT-4v 提供更详细描述。基于 iPhone 的研究原型由 6 名盲人或低视力参与者进行测试，报告整系统平均时延 1.44 秒。WorldScribe 后续获 Google Academic Research Awards 7.5 万美元研究资助。",
+    "sources": [
+      [
+        "WorldScribe paper §4.8 (implementation and latency)",
+        "WorldScribe 原论文第 4.8 节（实现与时延）",
+        "https://arxiv.org/html/2408.06627v1#S4.SS8"
+      ],
+      [
+        "ACM UIST Best Papers archive",
+        "ACM UIST 最佳论文官方历年名单",
+        "https://uist.acm.org/2026/archive/"
+      ],
+      [
+        "University of Michigan research news",
+        "密歇根大学官方研究报道",
+        "https://ece.engin.umich.edu/stories/real-time-visual-description-program-for-people-with-low-vision-wins-best-paper-at-uist-2024"
+      ],
+      [
+        "Google official research award recipients",
+        "Google 官方研究资助名单",
+        "https://research.google/programs-and-events/society-centered-ai/google-society-centered-ai-research-awardees/"
+      ],
+      [
+        "University of Michigan grant announcement",
+        "密歇根大学资助公告",
+        "https://cse.engin.umich.edu/stories/anhong-guo-receives-google-funding-for-live-visual-description-platform-for-blind-people"
+      ],
+      [
+        "WorldScribe project",
+        "WorldScribe 项目主页",
+        "https://worldscribe.org/"
+      ]
+    ],
+    "media": {
+      "headline": "UIST 2024 Best Paper",
+      "sub": "WorldScribe · Assistive visual understanding"
+    }
   }
 ]

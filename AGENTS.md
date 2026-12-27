@@ -166,6 +166,12 @@ both languages must describe the same verified relationship.
   verify the patent document's actual embodiment and named party, and distinguish
   granted patents from published applications. Group related family members
   instead of counting them twice.
+- **Research selections & coverage is reserved for reporting directly on the
+  owner’s own research** (independent technical features, interviews, or
+  editorial selections). A report about a downstream application that uses
+  the owner’s research is supporting evidence for that application, not a
+  separate media coverage case. Classify by the actual use and avoid duplicate
+  cards.
 - For actual research use, locate the exact method, code, figure, table, claim
   or patent paragraph establishing the role of the owner's work. Verify original
   work author attribution as well (do not assign unrelated namesake methods or

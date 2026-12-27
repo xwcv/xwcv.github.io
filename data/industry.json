@@ -2397,5 +2397,92 @@
       "headline": "26 papers",
       "sub": "Turing Post · 2026 year-end selection"
     }
+  },
+  {
+    "group": 6,
+    "project": "MoDA",
+    "venue": "arXiv 2026 · Technical feature",
+    "org": "Turing Post",
+    "en": "In its March 25, 2026 technical feature on Transformer depth, Turing Post compares Mixture-of-Depths Attention (MoDA) with the Kimi team's Attention Residuals. The article explains MoDA’s retrieval of earlier-layer keys and values inside attention, its GPU-friendly implementation and memory–compute trade-offs, identifying learnable access to layer history as a direction for Transformer architecture design.",
+    "zh": "Turing Post 于 2026 年 3 月 25 日发表关于 Transformer 深度建模的技术专题，将 Mixture-of-Depths Attention（MoDA）与 Kimi 团队的 Attention Residuals 并列分析，深入介绍 MoDA 在注意力中检索前层 KV 的机制、GPU 高效实现及显存与计算量的权衡，指出可学习的层历史访问是 Transformer 架构设计的重要发展方向。",
+    "sources": [
+      [
+        "Turing Post technical feature (March 25, 2026)",
+        "Turing Post 技术专题（2026 年 3 月 25 日）",
+        "https://www.turingpost.com/p/transformersdepth"
+      ],
+      [
+        "MoDA original paper (v1)",
+        "MoDA 原论文（v1）",
+        "https://arxiv.org/abs/2603.15619v1"
+      ]
+    ],
+    "media": {
+      "headline": "Turing Post",
+      "sub": "Transformer depth · Technical feature"
+    }
+  },
+  {
+    "group": 1,
+    "project": "YOLO-World",
+    "venue": "CVPR 2024",
+    "org": "Salesforce Research · ProVision / VentureBeat",
+    "en": "Salesforce Research’s ProVision scene-graph generation pipeline uses YOLO-World as its object detector. Applied to approximately 120,000 DataComp images, the pipeline generated 2.3 million single-image and 4.2 million multi-image instruction examples for multimodal model training. VentureBeat reported on the framework and ProVision-10M dataset on January 10, 2025.",
+    "zh": "Salesforce Research 的 ProVision 场景图生成流水线采用 YOLO-World 进行目标检测，基于约 12 万张 DataComp 图像生成 230 万条单图与 420 万条多图指令数据，用于多模态大模型训练。VentureBeat 于 2025 年 1 月 10 日专题报道该框架和 ProVision-10M 数据集。",
+    "sources": [
+      [
+        "ProVision paper §2.2: object detection",
+        "ProVision 原论文第 2.2 节：目标检测",
+        "https://arxiv.org/html/2412.07012v3#S2.SS2"
+      ],
+      [
+        "ProVision paper §3.1: dataset construction",
+        "ProVision 原论文第 3.1 节：数据集构建",
+        "https://arxiv.org/html/2412.07012v3#S3.SS1"
+      ],
+      [
+        "Salesforce ProVision-10M dataset",
+        "Salesforce ProVision-10M 数据集",
+        "https://huggingface.co/datasets/Salesforce/ProVision-10M"
+      ],
+      [
+        "VentureBeat report (January 10, 2025)",
+        "VentureBeat 报道（2025 年 1 月 10 日）",
+        "https://venturebeat.com/ai/breaking-the-data-bottleneck-salesforces-provision-speeds-multimodal-ai-training-with-image-scene-graphs"
+      ]
+    ],
+    "media": {
+      "headline": "6.5M instructions",
+      "sub": "ProVision · DataComp branch"
+    }
+  },
+  {
+    "group": 0,
+    "project": "ViTMatte",
+    "venue": "Information Fusion 2024",
+    "org": "ONYX Ai Matte · CG Channel",
+    "en": "Independent VFX developer Evgeniy Shatskiy’s commercial ONYX Ai Matte OFX plugin offers ViTMatte as an optional separately installed alpha-matte refiner for hair, fur and translucent edges. Official version 4.1.0 documentation describes ONNX deployment on Windows/Linux and Core ML on macOS. CG Channel’s March 24, 2026 report on version 2.5 covers its use of SAM 3 and ViTMatte in video matting for tools such as Nuke and DaVinci Resolve.",
+    "zh": "独立影视特效工具开发者 Evgeniy Shatskiy 的商业 OFX 插件 ONYX Ai Matte 将 ViTMatte 作为可选、独立安装的 Alpha 蒙版精修模型，用于头发、毛发及半透明边缘。官方 4.1.0 文档提供 Windows/Linux 的 ONNX 和 macOS 的 Core ML 安装方式。专业影视特效媒体 CG Channel 于 2026 年 3 月 24 日报道 2.5 版本采用 SAM 3 与 ViTMatte，为 Nuke、DaVinci Resolve 等软件提供视频抠图功能。",
+    "sources": [
+      [
+        "ONYX official documentation · Matte Output / refiners",
+        "ONYX 官方文档：蒙版输出及精修模型",
+        "https://onyxofx.com/docs/"
+      ],
+      [
+        "CG Channel report (March 24, 2026)",
+        "CG Channel 报道（2026 年 3 月 24 日）",
+        "https://www.cgchannel.com/2026/03/onyx-ai-matte-automatically-generates-masks-from-video-footage/"
+      ],
+      [
+        "ViTMatte original project",
+        "ViTMatte 原项目",
+        "https://github.com/hustvl/ViTMatte"
+      ]
+    ],
+    "media": {
+      "headline": "ONYX Ai Matte",
+      "sub": "Commercial OFX plugin · ViTMatte refiner"
+    }
   }
 ]

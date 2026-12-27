@@ -2373,5 +2373,29 @@
       "headline": "KAUST Academy · 2026",
       "sub": "Advanced LLM Research · Slide 67"
     }
+  },
+  {
+    "group": 6,
+    "project": "MoLT",
+    "venue": "arXiv 2026 · Year-end selection",
+    "org": "Turing Post",
+    "en": "Turing Post selected Mixture-of-Loops Transformer (MoLT) as one of its 26 featured AI research papers of 2026 (entry 17, published December 26). The editors highlight MoLT-KV’s reuse of earlier-token KV memory across loops and U-MoLT’s separation of memory construction from token prediction to skip unnecessary decoder passes. The article includes an interview with first author Lianghui Zhu on latency-aware compute allocation.",
+    "zh": "Turing Post 将 Mixture-of-Loops Transformer（MoLT）选入 2026 年度 26 篇 AI 研究论文精选（12 月 26 日发布，条目 17），重点介绍 MoLT-KV 跨循环复用历史 token 的 KV 记忆，以及 U-MoLT 将记忆构建与 token 预测分离、跳过不必要解码循环的机制，并专访第一作者朱良辉，讨论面向时延预算的计算分配。",
+    "sources": [
+      [
+        "The Best AI Research Papers of 2026 · Section IV, entry 17",
+        "2026 年度最佳 AI 研究论文精选 · 第 IV 节，条目 17",
+        "https://www.turingpost.com/p/best-ai-research-papers-2026"
+      ],
+      [
+        "MoLT paper (arXiv:2611.34923v1)",
+        "MoLT 原论文（arXiv:2611.34923v1）",
+        "https://arxiv.org/abs/2611.34923v1"
+      ]
+    ],
+    "media": {
+      "headline": "26 papers",
+      "sub": "Turing Post · 2026 year-end selection"
+    }
   }
 ]

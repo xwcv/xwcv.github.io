@@ -108,7 +108,7 @@ IMPACT_GROUPS = [
     ("Textbooks & course materials", "教材与课程讲义",
      "Published textbooks, lecture notes and official university teaching resources that explain or teach the research.", "教材、课程讲义及高校官方教学资源中对研究成果的讲解或教学实践。"),
     ("Research selections & coverage", "学术精选与报道",
-     "Independent editorial selections, interviews and substantive research coverage.", "独立编辑精选、研究者专访及实质性学术研究报道。"),
+     "Independent editorial selections, interviews and substantive coverage of the original research.", "直接针对本研究成果的独立编辑精选、研究者专访及实质性报道。"),
 ]
 
 

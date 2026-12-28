@@ -1,6 +1,50 @@
 [
   {
     "group": 1,
+    "project": "OICR · PCL",
+    "venue": "CVPR 2017 · TPAMI 2020",
+    "org": "NVIDIA Research · MIST",
+    "en": "NVIDIA Research, UIUC and UC Davis researchers' MIST (CVPR 2020) explicitly follows OICR and PCL to stack successive student blocks with iterative pseudo-label refinement. They reproduce OICR as a baseline and extend it with multi-instance self-training, box regression and Concrete DropBlock. On PASCAL VOC 2007 with VGG16, detection AP50 improves from 42.5% for their reproduced OICR to 54.9% for the full method (Table 5). The authors released Wetectron through NVlabs. NVIDIA's U.S. granted patent US12456055B2 (October 28, 2025) cites both papers, and the related European grant EP3754560B1 cites OICR in its description.",
+    "zh": "NVIDIA Research、伊利诺伊大学香槟分校与加州大学戴维斯分校合作的 MIST（CVPR 2020），明确沿用 OICR 与 PCL 的多阶段学生分支及迭代伪标签细化机制。在复现 OICR 基线的基础上，加入多实例自训练、边界框回归和 Concrete DropBlock；在 PASCAL VOC 2007 的 VGG16 设置下，目标检测 AP50 从复现 OICR 的 42.5% 提升至完整方法的 54.9%（表 5），并通过 NVlabs 开源 Wetectron。NVIDIA 美国授权专利 US12456055B2（2025 年 10 月 28 日）引用这两篇论文，同族欧洲授权专利 EP3754560B1 的说明书也引用 OICR。",
+    "sources": [
+      [
+        "NVIDIA Research official publication",
+        "NVIDIA Research 官方论文页面",
+        "https://research.nvidia.com/publication/2020-06_instance-aware-context-focused-and-memory-efficient-weakly-supervised-object"
+      ],
+      [
+        "MIST paper, Section 4.1: OICR / PCL refinement",
+        "MIST 论文第 4.1 节：OICR / PCL 细化机制",
+        "https://arxiv.org/html/2004.04725v3#S4.SS1"
+      ],
+      [
+        "Table 5: ablation with reproduced OICR",
+        "表 5：复现 OICR 与消融实验",
+        "https://arxiv.org/html/2004.04725v3#S5.SS3"
+      ],
+      [
+        "NVlabs Wetectron open-source implementation (pinned)",
+        "NVlabs Wetectron 开源实现（固定版本）",
+        "https://github.com/NVlabs/wetectron/tree/44e6fa95aee07d6722a62af56f016a3ae99bd8a6"
+      ],
+      [
+        "U.S. granted patent US12456055B2: non-patent citations",
+        "美国授权专利 US12456055B2：非专利文献引用",
+        "https://patents.google.com/patent/US12456055B2/en"
+      ],
+      [
+        "European granted patent EP3754560B1: description",
+        "同族欧洲授权专利 EP3754560B1：说明书",
+        "https://patents.google.com/patent/EP3754560B1/en"
+      ]
+    ],
+    "media": {
+      "headline": "42.5% → 54.9%",
+      "sub": "Full MIST method · VOC 2007 AP50"
+    }
+  },
+  {
+    "group": 1,
     "project": "JudgeLM",
     "venue": "ICLR 2025 Spotlight",
     "org": "Google · Google DeepMind · Vanderbilt University",

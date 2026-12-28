@@ -966,6 +966,36 @@ document.addEventListener('DOMContentLoaded', function () {
     icons.insertBefore(pop, btn.nextSibling);
   });
 
+  /* 11. Impact line inside the interests tile: the full case pool ships as
+         JSON; each load shuffles it and shows 3 random "method × org" links
+         inline. The generator's static default list is the no-JS fallback. */
+  document.querySelectorAll('.impact-list').forEach(function (list) {
+    var poolScript = list.parentNode.querySelector('.impact-pool');
+    if (!poolScript) return;
+    var pool;
+    try { pool = JSON.parse(poolScript.textContent); } catch (e) { return; }
+    if (!pool || !pool.length) return;
+    for (var i = pool.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = pool[i];
+      pool[i] = pool[j];
+      pool[j] = tmp;
+    }
+    list.textContent = '';
+    var fullText = [];
+    pool.slice(0, Math.min(3, pool.length)).forEach(function (item, idx) {
+      if (idx) list.appendChild(document.createTextNode(' · '));
+      var a = document.createElement('a');
+      a.href = item.u;
+      a.title = item.org;
+      a.textContent = item.t;
+      list.appendChild(a);
+      fullText.push(item.t);
+    });
+    /* the line is clamped to one row with ellipsis; keep the full text on hover */
+    list.parentNode.title = fullText.join(' · ');
+  });
+
   /* 10. Project gallery (homepage): the 2-row card track scrolls natively
          (touch swipe / trackpad / drag); JS only adds prev/next buttons and
          the dot pagination below the track. Both stay hidden when the track

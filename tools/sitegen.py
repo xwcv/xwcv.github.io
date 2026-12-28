@@ -357,9 +357,33 @@ def render_pubs(source, lang, papers):
     return source
 
 
-def render_home(source, lang, papers, projects):
+def render_impact_strip(source, lang, cases):
+    from pagegen import impact_id
+
+    cn = lang == "cn"
+    target = "impact_cn.html" if cn else "impact.html"
+    items = []
+    for case in cases:
+        segments = [s.strip() for s in case["org"].split("·") if s.strip()]
+        org_short = segments[-1] if len(segments) <= 2 else segments[0] + " et al."
+        items.append({
+            "t": case["project"] + " × " + org_short,
+            "u": target + "#" + impact_id(case),
+            "org": case["org"],
+        })
+    static = " · ".join(
+        '<a href="' + item["u"] + '" title="' + escape(item["org"]) + '">' + escape(item["t"]) + "</a>"
+        for item in items[:3]
+    )
+    source = replace_inner(source, r'<span class="impact-list"[^>]*>', "</span>", static)
+    pool = json.dumps(items, ensure_ascii=False)
+    return replace_inner(source, r'<script class="impact-pool"[^>]*>', "</script>", pool)
+
+
+def render_home(source, lang, papers, projects, cases):
     cards = "\n".join(render_gallery_card(project, papers, lang) for project in projects)
     source = replace_inner(source, r'<div class="gal-track"[^>]*>', "</div>", cards)
+    source = render_impact_strip(source, lang, cases)
     return re.sub(r"<!-- DIRECTIONS:START -->.*?<!-- DIRECTIONS:END -->\s*", "", source, flags=re.S)
 
 
@@ -373,13 +397,14 @@ def build_outputs():
     papers = load("papers.json")
     projects = load("projects.json")
     config = load("site.json")
+    cases = load("industry.json")
     paper_map = {paper["id"]: paper for paper in papers}
     outputs = {}
     for lang, suffix in (("en", ""), ("cn", "_cn")):
         outputs["pubs" + suffix + ".html"] = sync_assets(render_pubs(read("pubs" + suffix + ".html"), lang, papers), config)
         grid = "\n".join(render_project_card(project, paper_map, lang) for project in projects)
         outputs["projs" + suffix + ".html"] = sync_assets(replace_inner(read("projs" + suffix + ".html"), r'<ol class="proj-grid"[^>]*>', "</ol>", grid), config)
-        outputs["index" + suffix + ".html"] = sync_assets(render_home(read("index" + suffix + ".html"), lang, papers, projects), config)
+        outputs["index" + suffix + ".html"] = sync_assets(render_home(read("index" + suffix + ".html"), lang, papers, projects, cases), config)
     from pagegen import sync_chrome_and_sitemap
     return sync_chrome_and_sitemap(outputs, config, papers, projects)
 

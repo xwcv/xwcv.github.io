@@ -234,11 +234,24 @@ metadata; papers without a topic simply carry an empty topic list.
 
 ## Browser and layout invariants
 
-- The homepage profile keeps `.profile-content` at **3fr : 1fr**, equal-height
-  columns, and the English research-interests tile at exactly two lines. Keep
-  `gs-citations` / `gs-hindex` and the portrait/stats structure. On mobile the
-  wrappers use `display: contents` for the established reflow. The Scholar
+- The homepage profile keeps `.profile-content` at **3fr : 1fr** with both
+  wrappers as `display: contents` and four named rows
+  (`intro photo / affil photo / icons photo / interests stats`): the portrait
+  spans rows 1-3, and the research-interests tile and the Google Scholar tile
+  share the bottom row, so they are always exactly equal height with tops and
+  bottoms aligned. The English interests text stays at exactly two lines and
+  the impact line at exactly one line, so that row height is stable. Keep
+  `gs-citations` / `gs-hindex` and the portrait/stats structure. The Scholar
   tile's background is a pseudo-element and must not add layout height.
+- Inside the research-interests tile, `.impact-line` adds a single line after
+  the interests text: a `Research impact` heading link (the single
+  `href="impact.html"` allowed outside the nav; the CN page uses
+  `impact_cn.html`) plus 3 compact `method × org` links separated by ` · `.
+  The generator renders a static default of 3 items and the full case pool as
+  JSON in `<script class="impact-pool">`; `res/site.js` shuffles the pool and
+  re-picks 3 items per load, each linking to `impact.html#case-…` /
+  `impact_cn.html#case-…` anchors. Keep the line compact so the left column
+  bottom stays aligned with the portrait + Scholar tile.
 - The homepage gallery always contains **all** projects, never just a curated
   subset. Keep the 2-row swipeable track and its external links.
 - Keep `ol > li.year-heading` and `main section h2[id]` for the publications

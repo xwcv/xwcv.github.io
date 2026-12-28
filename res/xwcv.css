@@ -190,37 +190,24 @@ body.scrolled .topnav {
 .profile-content {
     display: grid;
     grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
-    /* the interests tile lives inside .profile-main on desktop (filling the
-       left column); on mobile .profile-main is display:contents and the tile
-       lands in the full-width "interests" row via its grid-area */
-    grid-template-areas: "main side";
+    /* the wrappers are display:contents: the left stack (intro/affil/icons)
+       shares rows 1-3 with the portrait, and the bottom row holds the
+       interests tile and the Scholar tile side by side — always equal
+       height, tops and bottoms aligned */
+    grid-template-areas:
+        "intro photo"
+        "affil photo"
+        "icons photo"
+        "interests stats";
     gap: 24px 24px;
-    /* default stretch: both columns share the row height, and the side
-       column's space-between pins the Scholar tile to the bottom */
 }
 
-/* left-hand column of the bento: name, affiliation, contact icons flowing
-   as one tight stack (flex gap keeps the rhythm even when the right column
-   is taller). On mobile .profile-main becomes display:contents so the three
-   blocks turn back into independent grid cells */
-.profile-main {
-    grid-area: main;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    min-width: 0;
-}
-
-/* right-hand column of the bento: portrait on top, Scholar stats below.
-   On mobile .profile-side becomes display:contents so the two tiles turn
-   back into independent grid cells (photo beside the name, stats full width) */
+/* both wrappers are transparent to the grid: their children place
+   themselves directly into the named areas above (same on mobile, where
+   the media query re-templates the areas) */
+.profile-main,
 .profile-side {
-    grid-area: side;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    gap: 24px;
-    min-width: 0;
+    display: contents;
 }
 
 .profile-text {
@@ -269,9 +256,46 @@ body.scrolled .topnav {
 
 .research-interests {
     grid-area: interests;
+    /* stretch the visible callout to the full row height so its painted
+       background stays exactly level with the Scholar tile beside it */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Research impact line: compact random evidence items inside the interests tile */
+.impact-line {
+    display: block;
+    margin-top: 6px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: var(--text-light);
+    /* always exactly one line — random item lengths never change the tile height */
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.impact-heading {
+    font-weight: 600;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.impact-heading:hover {
+    color: var(--accent);
+}
+
+.impact-list a {
+    color: var(--accent);
+    text-decoration: none;
+}
+
+.impact-list a:hover {
+    text-decoration: underline;
 }
 
 .research-interests p {
+    flex: 1;
     margin: 0;
     font-size: 14px;
     background: var(--accent-soft);
